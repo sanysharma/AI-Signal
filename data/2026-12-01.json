@@ -1,0 +1,256 @@
+{
+  "date": "2026-12-01",
+  "engine_version": "editorial-v1",
+  "status": "draft",
+  "stories": [
+    {
+      "id": "2026-12-01-amazon-launches-ergo-open-weight-model-to-protect-enterprise",
+      "status": "draft",
+      "category": "design_tools",
+      "tags": [
+        "code-prototyping",
+        "agents-in-tools",
+        "design-systems"
+      ],
+      "title": "Amazon launches Ergo open-weight model to protect enterprise workflows",
+      "summary": "AWS released its first internally developed open-weight model called Ergo. The model is designed to protect enterprises from sharing proprietary prompts and internal data with external model makers.",
+      "key_facts": [
+        "AWS's first internal open-weight model",
+        "Designed to protect enterprise data and prompt exhaust",
+        "Intended as a domestic alternative to foreign proprietary models"
+      ],
+      "design_implication": "When an internal enterprise tool transmits proprietary design systems or user research to external APIs, compliance reviews stall design velocity. Operating an open-weight model locally changes data boundaries, allowing product teams to process sensitive feedback and design tokens on-premise without exposing private workflows. Start by auditing your internal prototyping tools to identify which third-party model endpoints currently receive unmasked company data.",
+      "implication_lens": "trust_and_risk",
+      "visual_need": "none",
+      "source_name": "TechCrunch (AI)",
+      "source_url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "source_date": "2026-12-01T17:45:00.000Z",
+      "evidence": [
+        {
+          "claim": "Amazon released Ergo as its first open-weight model to protect enterprise data.",
+          "quote": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers."
+        }
+      ],
+      "scores": {
+        "relevance": 3,
+        "novelty": 3,
+        "concreteness": 2,
+        "source_quality": 2,
+        "design_leverage": 3,
+        "total": 13
+      },
+      "related_sources": [
+        "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/"
+      ],
+      "source_tier": 2,
+      "word_count": 98,
+      "discovered_date": "2026-12-01",
+      "visual_type": "none",
+      "visual_url": null,
+      "visual_credit": null,
+      "visual_source_url": null,
+      "visual_license": null
+    },
+    {
+      "id": "2026-12-01-vercel-egress-firewall-brings-centralized-security-control-f",
+      "status": "draft",
+      "category": "design_impact",
+      "tags": [
+        "permissions-and-identity",
+        "trust_and_risk",
+        "agents-as-users"
+      ],
+      "title": "Vercel Egress Firewall brings centralized security control for agents",
+      "summary": "Vercel released Egress Firewall in private beta, giving teams centralized control over where applications and AI agents send data. It allows teams to define reusable security policies enforced across functions and sandboxes.",
+      "key_facts": [
+        "Available in private beta on Vercel",
+        "Enforces reusable data egress policies",
+        "Integrates with Secure Compute for outbound traffic routing"
+      ],
+      "design_implication": "Configuring permission boundaries for autonomous design agents often happens ad hoc inside component libraries, making enterprise security audits difficult. With centralized egress rules governing outbound traffic from sandboxed prototypes, designers can establish strict data boundaries before deploying agentic plugins. Start by mapping all external API integrations used by your design system tools to align with upcoming egress governance policies.",
+      "implication_lens": "trust_and_risk",
+      "visual_need": "illustrate",
+      "source_name": "Vercel Blog",
+      "source_url": "https://vercel.com/changelog/vercel-egress-firewall-is-available-in-private-beta",
+      "source_date": "2026-12-01T00:00:00.000Z",
+      "evidence": [
+        {
+          "claim": "Vercel released Egress Firewall in private beta for centralized data control.",
+          "quote": "Vercel Egress Firewall is available in private beta... giving teams centralized control over where their applications and AI agents can send data."
+        }
+      ],
+      "scores": {
+        "relevance": 2,
+        "novelty": 2,
+        "concreteness": 3,
+        "source_quality": 3,
+        "design_leverage": 2,
+        "total": 12
+      },
+      "related_sources": [],
+      "source_tier": 1,
+      "word_count": 100,
+      "discovered_date": "2026-12-01",
+      "visual_type": "source_image",
+      "visual_url": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/4dAWRcmD2pTqfiWxl31WHz/5e63862eda8e0f96423d2f62d64c4fac/Pasted_2026-11-24_at_11.47.24_AM.png",
+      "visual_credit": "Image: Vercel",
+      "visual_source_url": "https://vercel.com/changelog/vercel-egress-firewall-is-available-in-private-beta",
+      "visual_license": "official_with_credit"
+    }
+  ],
+  "review": {
+    "model": "gemini-3.5-flash-lite",
+    "candidates_reviewed": 82,
+    "held": [
+      {
+        "source_url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+        "reason": "below_bar"
+      }
+    ],
+    "consolidated": [],
+    "rejected": [
+      {
+        "source_url": "https://www.figma.com/blog/australia-team-collaboration-ai-adoption/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://openai.com/index/openai-aws-reinvent-2026",
+        "reason": "out_of_scope"
+      }
+    ],
+    "patterns": [],
+    "feed_health": [
+      {
+        "source": "Figma Blog",
+        "ok": true,
+        "items": 782,
+        "fresh": 4
+      },
+      {
+        "source": "OpenAI News",
+        "ok": true,
+        "items": 1434,
+        "fresh": 6
+      },
+      {
+        "source": "Google DeepMind Blog",
+        "ok": true,
+        "items": 100,
+        "fresh": 6
+      },
+      {
+        "source": "Google AI Blog",
+        "ok": true,
+        "items": 20,
+        "fresh": 6
+      },
+      {
+        "source": "Microsoft Design",
+        "ok": true,
+        "items": 10,
+        "fresh": 0
+      },
+      {
+        "source": "Microsoft Research Blog",
+        "ok": true,
+        "items": 10,
+        "fresh": 1
+      },
+      {
+        "source": "Apple Machine Learning Research",
+        "ok": true,
+        "items": 10,
+        "fresh": 1
+      },
+      {
+        "source": "GitHub Blog",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "Vercel Blog",
+        "ok": true,
+        "items": 100,
+        "fresh": 6
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "ok": true,
+        "items": 20,
+        "fresh": 5
+      },
+      {
+        "source": "arXiv cs.HC",
+        "ok": true,
+        "items": 62,
+        "fresh": 5
+      },
+      {
+        "source": "MIT Technology Review",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "The Verge (AI)",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "TechCrunch (AI)",
+        "ok": true,
+        "items": 20,
+        "fresh": 6
+      },
+      {
+        "source": "Wired (AI)",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "Design Week",
+        "ok": false,
+        "error": "Status code 403"
+      },
+      {
+        "source": "Smashing Magazine",
+        "ok": true,
+        "items": 40,
+        "fresh": 2
+      },
+      {
+        "source": "Ars Technica",
+        "ok": true,
+        "items": 20,
+        "fresh": 6
+      },
+      {
+        "source": "UX Collective",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "Product Hunt",
+        "ok": true,
+        "items": 50,
+        "fresh": 5
+      }
+    ],
+    "visual_log": [
+      {
+        "story": "2026-12-01-amazon-launches-ergo-open-weight-model-to-protect-enterprise",
+        "title": "Amazon launches Ergo open-weight model to protect enterprise workflows",
+        "source": "TechCrunch (AI)",
+        "reason": "source policy is \"never\""
+      }
+    ]
+  }
+}
