@@ -1,0 +1,667 @@
+{
+  "date": "2026-12-03",
+  "engine_version": "editorial-v1",
+  "status": "draft",
+  "stories": [
+    {
+      "id": "2026-12-03-figma-details-multiplayer-sandboxing-and-scoped-authority-fo",
+      "status": "draft",
+      "category": "design_tools",
+      "tags": [
+        "agents-in-tools",
+        "permissions-and-identity",
+        "design-tools"
+      ],
+      "title": "Figma details multiplayer sandboxing and scoped authority for canvas agents",
+      "summary": "Figma published its security architecture for Figma Make and the Figma agent. The company outlines how it isolates untrusted agent code and restricts authority when agents execute actions on behalf of users in shared multiplayer files.",
+      "key_facts": [
+        "Isolates and sandboxes execution in Figma Make and Figma agent.",
+        "Limits agent authority to act on behalf of shared file users."
+      ],
+      "design_implication": "When multiple designers share a live canvas, an autonomous agent making edits introduces the danger of unvetted changes across shared components. By binding agent actions to restricted execution sandboxes and scoped user authority, system safety shifts from post-hoc file restores to runtime boundaries. Audit team workspace permissions to identify which canvas operations require explicit human confirmation before agents execute them.",
+      "implication_lens": "trust_and_risk",
+      "visual_need": "illustrate",
+      "source_name": "Figma Blog",
+      "source_url": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/",
+      "source_date": "2026-12-02",
+      "evidence": [
+        {
+          "claim": "Figma isolates and limits agents acting on behalf of users in multiplayer files.",
+          "quote": "giving it authority to act on behalf of a user in a shared file isn’t. Here’s how we isolate and limit agents in Figma Make and the Figma agent."
+        }
+      ],
+      "scores": {
+        "relevance": 3,
+        "novelty": 2,
+        "concreteness": 3,
+        "source_quality": 3,
+        "design_leverage": 2,
+        "total": 13
+      },
+      "related_sources": [],
+      "source_tier": 1,
+      "word_count": 106,
+      "discovered_date": "2026-12-03",
+      "visual_type": "generated",
+      "visual_url": null,
+      "visual_credit": "Illustration: AI Signal",
+      "visual_source_url": null,
+      "visual_license": "original"
+    },
+    {
+      "id": "2026-12-03-openai-expands-proactive-dots-agents-to-chatgpt-plus-worldwi",
+      "status": "draft",
+      "category": "design_trends",
+      "tags": [
+        "agentic-ux",
+        "conversational-ui",
+        "embedded-ui"
+      ],
+      "title": "OpenAI expands proactive Dots agents to ChatGPT Plus worldwide",
+      "summary": "OpenAI launched its proactive Dots AI agents to ChatGPT Plus subscribers globally. Dots handle tasks across applications for everyday personal and work workflows, expanding beyond previous Pro and Enterprise availability.",
+      "key_facts": [
+        "Dots are now available worldwide for ChatGPT Plus tiers.",
+        "Supports proactive task handling across connected work and home apps.",
+        "Expands access beyond earlier Pro and Enterprise tiers."
+      ],
+      "design_implication": "A product designer reviewing user journeys has typically treated chat sessions as ephemeral and user-prompted. With proactive agents running continuously across personal applications, digital touchpoints shift from on-demand reactive forms to background delegations that report back autonomously. Add persistent status indicators and asynchronous approval handoffs to ensure external agent tasks can be monitored and verified without blocking the primary interface.",
+      "implication_lens": "pattern",
+      "visual_need": "illustrate",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "source_date": "2026-12-02",
+      "evidence": [
+        {
+          "claim": "Dots are now available to Plus subscribers to handle cross-app tasks proactively.",
+          "quote": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps"
+        }
+      ],
+      "scores": {
+        "relevance": 3,
+        "novelty": 2,
+        "concreteness": 3,
+        "source_quality": 3,
+        "design_leverage": 2,
+        "total": 13
+      },
+      "related_sources": [
+        "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+        "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+      ],
+      "source_tier": 1,
+      "word_count": 99,
+      "discovered_date": "2026-12-03",
+      "visual_type": "generated",
+      "visual_url": null,
+      "visual_credit": "Illustration: AI Signal",
+      "visual_source_url": null,
+      "visual_license": "original"
+    },
+    {
+      "id": "2026-12-03-google-decouples-ai-model-training-opt-outs-from-personal-se",
+      "status": "draft",
+      "category": "design_impact",
+      "tags": [
+        "permissions-and-identity",
+        "trust-and-risk",
+        "regulation-ux"
+      ],
+      "title": "Google decouples AI model training opt-outs from personal search history",
+      "summary": "Google rolled out a new privacy setting for Search Services History. The control allows users to opt out of AI model training while preserving their search, Maps, and Shopping history for personal features.",
+      "key_facts": [
+        "Allows opting out of AI training without losing account history.",
+        "Covers activity across Google Search, Maps, and Shopping.",
+        "Available now in Google account data management settings."
+      ],
+      "design_implication": "In privacy and onboarding settings, teams have routinely tied service personalization to mandatory training data donation. Decoupling model training consent from functional data retention means interfaces must separate utility benefits from corporate data harvesting without degrading user history. Audit product preference panels to offer explicit, standalone toggles for model training that do not disable saved user history or active customization.",
+      "implication_lens": "trust_and_risk",
+      "visual_need": "none",
+      "source_name": "Google AI Blog",
+      "source_url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "source_date": "2026-11-30",
+      "evidence": [
+        {
+          "claim": "A new setting enables users to opt out of AI training while preserving search, maps, and shopping history.",
+          "quote": "new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history."
+        }
+      ],
+      "scores": {
+        "relevance": 2,
+        "novelty": 2,
+        "concreteness": 3,
+        "source_quality": 3,
+        "design_leverage": 2,
+        "total": 12
+      },
+      "related_sources": [
+        "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
+      ],
+      "source_tier": 1,
+      "word_count": 103,
+      "discovered_date": "2026-12-03",
+      "visual_type": "none",
+      "visual_url": null,
+      "visual_credit": null,
+      "visual_source_url": null,
+      "visual_license": null
+    },
+    {
+      "id": "2026-12-03-google-gemini-4-live-introduces-proactive-video-and-screen-c",
+      "status": "draft",
+      "category": "design_trends",
+      "tags": [
+        "conversational-ui",
+        "multimodal",
+        "agentic-ux"
+      ],
+      "title": "Google Gemini 4 Live introduces proactive video and screen change alerts",
+      "summary": "Google launched Gemini 4 Live, reporting response speeds three times faster than its prior generation. The update adds proactive video capabilities for developers, enabling the model to monitor live cameras or screens and alert users when changes occur.",
+      "key_facts": [
+        "Responds three times faster than previous voice model generation.",
+        "Adds proactive video mode to monitor camera feeds and screens.",
+        "Alerts users unprompted when visual states or conditions change."
+      ],
+      "design_implication": "Voice interface design has long operated on rigid turn-taking initiated exclusively by wake words or taps. With models capable of continuously inspecting screens or live feeds to speak unprompted, conversational design shifts from reactive answering to ambient visual monitoring. Start defining interruption budgets and threshold rules to prevent proactive audio alerts from breaking concentration during critical user workflows.",
+      "implication_lens": "pattern",
+      "visual_need": "illustrate",
+      "source_name": "The Verge (AI)",
+      "source_url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "source_date": "2026-12-02",
+      "evidence": [
+        {
+          "claim": "Gemini 4 Live provides proactive video alerting users when visual input changes.",
+          "quote": "rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen and alert users when something changes"
+        }
+      ],
+      "scores": {
+        "relevance": 2,
+        "novelty": 3,
+        "concreteness": 2,
+        "source_quality": 2,
+        "design_leverage": 2,
+        "total": 11
+      },
+      "related_sources": [],
+      "source_tier": 2,
+      "word_count": 107,
+      "discovered_date": "2026-12-03",
+      "visual_type": "generated",
+      "visual_url": null,
+      "visual_credit": "Illustration: AI Signal",
+      "visual_source_url": null,
+      "visual_license": "original"
+    }
+  ],
+  "review": {
+    "model": "gemini-3.7-flash",
+    "candidates_reviewed": 79,
+    "held": [
+      {
+        "source_url": "https://uxdesign.cc/the-designer-you-cant-afford-to-cut-fee56bbb4beb?source=rss----138adf9c44c---4",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://uxdesign.cc/why-japan-has-started-asking-you-not-to-eat-while-walking-1820fd19f1fe?source=rss----138adf9c44c---4",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://uxdesign.cc/say-it-out-loud-the-answer-to-one-of-designs-most-pressing-problems-02fc2fa913bb?source=rss----138adf9c44c---4",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://uxdesign.cc/youre-living-in-a-networking-event-that-never-ends-66f3d4f9d1bb?source=rss----138adf9c44c---4",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://uxdesign.cc/charting-media-literacy-on-color-contrast-how-few-are-few-barriers-d2b04d2ac8c9?source=rss----138adf9c44c---4",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://uxdesign.cc/do-ai-models-design-apps-that-look-native-321a88574a6a?source=rss----138adf9c44c---4",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/hobcrew",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/snuggly",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/permit-io",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/phanera",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/rebound-3",
+        "reason": "needs_primary_source"
+      }
+    ],
+    "consolidated": [
+      {
+        "source_url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+        "reason": "duplicate"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+        "reason": "duplicate"
+      },
+      {
+        "source_url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+        "reason": "duplicate"
+      }
+    ],
+    "rejected": [
+      {
+        "source_url": "https://www.figma.com/blog/australia-team-collaboration-ai-adoption/",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://openai.com/business/customer-stories/leave-a-nest",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://openai.com/index/expanding-our-salesforce-partnership",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://openai.com/index/openai-aws-reinvent-2026",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://openai.com/business/customer-stories/netomi-2026",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/efficiency-structured-pruning",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://vercel.com/changelog/subq-savant-1-4-now-available-on-ai-gateway",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://vercel.com/changelog/vercel-ci-now-supports-public-github-repositories",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://vercel.com/changelog/new-domain-pages-for-setup-traffic-and-dns",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://vercel.com/changelog/claude-issued-enterprise-managed-auth-for-vercel-mcp",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-full/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-us-b/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.nngroup.com/articles/usability-testing-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://www.nngroup.com/articles/qual-research-methods/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://www.nngroup.com/training/nov-asia-au/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arxiv.org/abs/2612.00115",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arxiv.org/abs/2612.00116",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://arxiv.org/abs/2612.00233",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arxiv.org/abs/2612.00283",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://arxiv.org/abs/2612.00309",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
+        "reason": "out_of_scope"
+      }
+    ],
+    "patterns": [
+      {
+        "id": "delegated-authority-controls",
+        "name": "Delegated authority controls for autonomous agents",
+        "description": "Platforms are introducing runtime sandboxing, enterprise authorization, and scoped authority models to manage agents acting on behalf of users in shared environments.",
+        "source_urls": [
+          "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/",
+          "https://vercel.com/changelog/vercel-egress-firewall-is-available-in-private-beta",
+          "https://openai.com/index/introducing-chatgpt-wallet"
+        ],
+        "confidence": "established"
+      }
+    ],
+    "feed_health": [
+      {
+        "source": "Figma Blog",
+        "ok": true,
+        "items": 783,
+        "fresh": 4
+      },
+      {
+        "source": "OpenAI News",
+        "ok": true,
+        "items": 1438,
+        "fresh": 6
+      },
+      {
+        "source": "Google DeepMind Blog",
+        "ok": false,
+        "error": "Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
+      },
+      {
+        "source": "Google AI Blog",
+        "ok": true,
+        "items": 20,
+        "fresh": 6
+      },
+      {
+        "source": "Microsoft Design",
+        "ok": true,
+        "items": 10,
+        "fresh": 0
+      },
+      {
+        "source": "Microsoft Research Blog",
+        "ok": true,
+        "items": 10,
+        "fresh": 1
+      },
+      {
+        "source": "Apple Machine Learning Research",
+        "ok": true,
+        "items": 10,
+        "fresh": 2
+      },
+      {
+        "source": "GitHub Blog",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "Vercel Blog",
+        "ok": true,
+        "items": 100,
+        "fresh": 6
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "ok": true,
+        "items": 20,
+        "fresh": 6
+      },
+      {
+        "source": "arXiv cs.HC",
+        "ok": true,
+        "items": 44,
+        "fresh": 5
+      },
+      {
+        "source": "MIT Technology Review",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "The Verge (AI)",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "TechCrunch (AI)",
+        "ok": true,
+        "items": 20,
+        "fresh": 6
+      },
+      {
+        "source": "Wired (AI)",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "Design Week",
+        "ok": false,
+        "error": "Status code 403"
+      },
+      {
+        "source": "Smashing Magazine",
+        "ok": true,
+        "items": 40,
+        "fresh": 2
+      },
+      {
+        "source": "Ars Technica",
+        "ok": true,
+        "items": 20,
+        "fresh": 6
+      },
+      {
+        "source": "UX Collective",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "Product Hunt",
+        "ok": true,
+        "items": 50,
+        "fresh": 5
+      }
+    ],
+    "visual_log": [
+      {
+        "story": "2026-12-03-figma-details-multiplayer-sandboxing-and-scoped-authority-fo",
+        "title": "Figma details multiplayer sandboxing and scoped authority for canvas agents",
+        "source": "Figma Blog",
+        "reason": "image host not allowed (cdn.sanity.io). If this is the company's own image server, add \"sanity.io\" to image_hosts for Figma Blog in sources.json",
+        "image": "https://cdn.sanity.io/images/599r6htc/regionalized/88e8f17e4688cf012e6797d62355ac99d8d4049c-3264x1836.jpg?w=1200&amp;q=70&amp;fit=max&amp;auto=format"
+      },
+      {
+        "story": "2026-12-03-openai-expands-proactive-dots-agents-to-chatgpt-plus-worldwi",
+        "title": "OpenAI expands proactive Dots agents to ChatGPT Plus worldwide",
+        "source": "OpenAI News",
+        "reason": "image host not allowed (images.ctfassets.net). If this is the company's own image server, add \"ctfassets.net\" to image_hosts for OpenAI News in sources.json",
+        "image": "https://images.ctfassets.net/kftzwdyauwt9/5Nf5FAzYqmj5rzIShrUEd0/2f12133e0414e412e9894da98bc095bb/SEO_card.png?w=1600&amp;h=900&amp;fit=fill"
+      },
+      {
+        "story": "2026-12-03-google-decouples-ai-model-training-opt-outs-from-personal-se",
+        "title": "Google decouples AI model training opt-outs from personal search history",
+        "source": "Google AI Blog",
+        "reason": "image host not allowed (storage.googleapis.com). If this is the company's own image server, add \"googleapis.com\" to image_hosts for Google AI Blog in sources.json",
+        "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-1440x810.png"
+      },
+      {
+        "story": "2026-12-03-google-gemini-4-live-introduces-proactive-video-and-screen-c",
+        "title": "Google Gemini 4 Live introduces proactive video and screen change alerts",
+        "source": "The Verge (AI)",
+        "reason": "source policy is \"never\""
+      }
+    ]
+  }
+}
