@@ -95,9 +95,6 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 .seg button{position:relative;z-index:1;padding:6px 12px;font-size:.8rem;font-weight:500;border-radius:999px;color:var(--muted);transition:color .25s}
 .seg button[aria-pressed="true"]{color:var(--text)}
 .seg .thumb{position:absolute;top:3px;bottom:3px;border-radius:999px;background:var(--surface);box-shadow:0 1px 3px rgba(0,0,0,.15);transition:left .35s cubic-bezier(.3,1.4,.5,1),width .35s}
-.ring{width:34px;height:34px;position:relative;display:grid;place-items:center}
-.ring svg{position:absolute;inset:0;transform:rotate(-90deg)}
-.ring span{font-family:var(--mono);font-size:.62rem;font-variant-numeric:tabular-nums}
 .icon-btn{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);color:var(--muted)}
 .icon-btn:hover{color:var(--text);border-color:var(--muted)}
 .view{flex:1;min-height:0;position:relative}
@@ -115,7 +112,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 .cbody{flex:1;min-height:0;overflow-y:auto;padding:18px 22px 16px;display:flex;flex-direction:column;gap:12px}
 .meta{display:flex;align-items:center;gap:10px;flex-wrap:wrap;color:var(--muted)}
 .chip{font-family:var(--mono);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;padding:4px 9px;border-radius:999px;font-weight:500}
-.card h2,.dg h3{font-family:var(--display);font-weight:600;letter-spacing:-.02em;text-wrap:balance;margin:0}
+.card h2{font-family:var(--display);font-weight:600;letter-spacing:-.02em;text-wrap:balance;margin:0}
 .card h2{font-size:clamp(1.3rem,4.6vw,1.6rem);line-height:1.15}
 .summary{margin:0;color:var(--text);max-width:62ch}
 .impl{border-radius:12px;padding:12px 14px;font-size:.9rem;line-height:1.5;position:relative}
@@ -142,34 +139,11 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 .btn:hover{transform:translateY(-1px)}
 .btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
 
-/* ---------- digest (expand/collapse) mode ---------- */
-.digest{height:100%;overflow-y:auto;padding:22px 16px 40px}
-.dwrap{max-width:980px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
-.dhead{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap}
-.dhead h1{font-family:var(--display);font-weight:800;font-size:clamp(1.8rem,5vw,2.6rem);letter-spacing:-.035em;line-height:1;margin:0}
-.dhead h1 em{font-style:normal;color:var(--accent)}
-.grid{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;align-items:start}
-.dg{grid-column:span 3;background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;opacity:0;transform:translateY(14px);animation:rise .6s cubic-bezier(.2,.8,.2,1) forwards;position:relative}
-.dg.lead{grid-column:span 6;display:grid;grid-template-columns:1.1fr 1fr}
-.dg.third{grid-column:span 2}
 @keyframes rise{to{opacity:1;transform:none}}
-.dg .art{flex:none;height:150px;min-height:0}
-.dg.lead .art{height:auto;min-height:260px}
-.dtoggle{display:flex;flex-direction:column;gap:10px;text-align:left;padding:16px 18px;width:100%}
-.dg h3{font-size:1.14rem;line-height:1.2}
-.dg.lead h3{font-size:clamp(1.4rem,3vw,1.9rem)}
-.drow{display:flex;justify-content:space-between;align-items:center;gap:10px;color:var(--muted);font-size:.8rem}
+/* expanders (Learn glossary) */
 .chev{width:26px;height:26px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:transform .4s cubic-bezier(.3,1.4,.5,1),background .3s}
-.dg.open .chev{transform:rotate(180deg);background:var(--accent);border-color:var(--accent);color:#fff}
 .panel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s cubic-bezier(.2,.8,.2,1)}
-.dg.open .panel{grid-template-rows:1fr}
 .panel>div{overflow:hidden}
-.pin{padding:0 18px 16px;display:flex;flex-direction:column;gap:12px;opacity:0;transform:translateY(-6px);transition:opacity .3s .05s,transform .35s .05s}
-.dg.open .pin{opacity:1;transform:none}
-.dg .corner{position:absolute;width:7px;height:7px;border:1.5px solid var(--accent);background:var(--surface);opacity:0;transition:opacity .2s;z-index:2}
-.dg:hover .corner,.dg.open .corner{opacity:1}
-.corner.tl{top:-1px;left:-1px}.corner.tr{top:-1px;right:-1px}.corner.bl{bottom:-1px;left:-1px}.corner.br{bottom:-1px;right:-1px}
-.dg:hover,.dg.open{border-color:var(--accent)}
 .note{font-size:.78rem;color:var(--muted);text-align:center;padding-top:6px}
 
 /* ---------- splash ---------- */
@@ -185,17 +159,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 .sp-cta{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
 .sp-cta .btn{background:var(--splash-text);color:var(--splash-bg);padding:15px 24px;font-size:1rem}
 .sp-cta small{color:var(--splash-muted);font-size:.8rem}
-.picker{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;position:relative;z-index:2}
-.picker .mono{color:var(--splash-muted);margin-right:4px}
-.picker button{padding:6px 12px;border-radius:999px;border:1px solid #2E323A;color:var(--splash-muted);font-size:.78rem}
-.picker button[aria-pressed="true"]{border-color:var(--splash-text);color:var(--splash-text)}
 
-/* A: count */
-.big{font-family:var(--display);font-weight:800;letter-spacing:-.05em;line-height:.88;font-size:clamp(4.6rem,22vw,11rem);font-variant-numeric:tabular-nums}
-.vA h1{font-family:var(--display);font-weight:600;font-size:clamp(1.6rem,6vw,2.6rem);line-height:1.08;letter-spacing:-.025em;margin:0;max-width:18ch;text-wrap:balance}
-.vA h1 span{color:#8193FF}
-.teaser{border-left:2px solid #F0442F;padding-left:12px;color:var(--splash-muted);font-size:.9rem;max-width:44ch}
-.teaser b{color:var(--splash-text);font-weight:500;display:block}
 /* B: signal */
 .vB canvas{width:100%;height:clamp(140px,30vh,240px);display:block}
 .vB h1{font-family:var(--display);font-weight:800;font-size:clamp(2.2rem,9vw,4.4rem);line-height:.95;letter-spacing:-.04em;margin:0}
@@ -220,15 +184,6 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 .sp-stay u{text-underline-offset:3px}
 .sp-stay:hover{color:var(--splash-text)}
 @media (max-height:700px){.vB canvas{display:none}.sp-ticker li:nth-child(3){display:none}}
-/* C: reel */
-.reel{display:flex;flex-direction:column;gap:10px;transform:rotate(-4deg);margin-inline:-40px}
-.strip{white-space:nowrap;font-family:var(--display);font-weight:600;font-size:clamp(1.3rem,5vw,2.2rem);letter-spacing:-.02em;display:flex;gap:28px;width:max-content;animation:marq 26s linear infinite}
-.strip:nth-child(2){animation-direction:reverse;animation-duration:32s;color:var(--splash-muted)}
-.strip:nth-child(3){animation-duration:38s}
-.strip span{display:inline-flex;align-items:center;gap:28px}
-.strip span::after{content:"";width:10px;height:10px;transform:rotate(45deg);border:2px solid #8193FF}
-@keyframes marq{to{transform:translateX(-50%)}}
-.vC h1{font-family:var(--display);font-weight:600;font-size:clamp(1.5rem,5.5vw,2.3rem);letter-spacing:-.025em;line-height:1.1;margin:0;max-width:20ch}
 
 /* entrance choreography for splash pieces */
 .in{opacity:0;transform:translateY(18px);animation:rise .8s cubic-bezier(.2,.8,.2,1) forwards}
@@ -248,16 +203,12 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 .view>section.off{opacity:0;transform:scale(.98);pointer-events:none}
 
 @media (max-width:760px){
-  .grid{grid-template-columns:1fr}
-  .dg,.dg.lead,.dg.third{grid-column:auto}
-  .dg.lead{display:flex}
-  .dg.lead .art{min-height:0;height:170px}
   .brand small{display:none}
 }
 @media (max-width:380px){.seg button{padding:6px 9px}}
 @media (prefers-reduced-motion: reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
-  .in,.dg{opacity:1;transform:none}
+  .in{opacity:1;transform:none}
 }
 
 /* ---------- v5: filters, saved drawer, retention ---------- */
@@ -314,10 +265,6 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 .chan[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
 .fine{font-size:.72rem;color:var(--muted);margin:0}
 .card.endcard{overflow-y:auto;padding:24px 22px;justify-content:flex-start}
-.dg-end{grid-column:1/-1;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px}
-.dg-end .retain{display:grid;grid-template-columns:1fr 1fr;gap:22px 28px}
-.dg-end .retain>.full{grid-column:1/-1}
-@media (max-width:760px){.dg-end .retain{display:flex}}
 .swing{animation:swing 3.2s ease-in-out infinite}
 @keyframes swing{50%{transform:rotate(14deg)}}
 
@@ -339,9 +286,6 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 .radar i{position:absolute;inset:0;border:1.5px solid var(--accent);border-radius:50%;opacity:0;animation:ping 3s ease-out infinite}
 .radar i:nth-child(2){animation-delay:1s}.radar i:nth-child(3){animation-delay:2s}
 @keyframes ping{0%{transform:scale(.2);opacity:.9}100%{transform:scale(1);opacity:0}}
-.dg-div{grid-column:1/-1;display:flex;flex-direction:column;gap:4px;padding:22px 4px 4px;border-top:1.5px dashed var(--accent);margin-top:8px}
-.dg-div h2{font-family:var(--display);font-weight:600;font-size:clamp(1.3rem,3.2vw,1.7rem);letter-spacing:-.025em;margin:0}
-.dg-div .sm{font-size:.82rem;color:var(--muted)}
 .sx{position:fixed;inset:0;z-index:40;background:rgba(7,8,10,.55);display:grid;place-items:center;padding:16px;opacity:0;transition:opacity .3s}
 .sx.open{opacity:1}
 .sx-panel{position:relative;width:min(460px,100%);max-height:100%;overflow-y:auto;background:var(--splash-bg);color:var(--splash-text);border-radius:22px;padding:24px;transform:translateY(20px) scale(.97);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
@@ -441,7 +385,6 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 .art.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .art .credit{position:absolute;left:10px;bottom:8px;font:500 .62rem var(--mono);letter-spacing:.04em;background:rgba(10,12,16,.62);color:#fff;padding:3px 7px;border-radius:6px;text-decoration:none;z-index:2}
 .card .art.none{flex:0 0 52px;min-height:52px}
-.dg .art.none{height:40px}
 .sitem .thumbart svg{position:absolute;inset:0}
 
 .newdot{position:absolute;top:4px;right:6px;width:7px;height:7px;border-radius:50%;background:var(--redline);animation:pulse 2s ease-in-out infinite}
@@ -516,7 +459,6 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 .qa dd.eg{border-radius:0 0 8px 8px;padding-bottom:10px}
 @media (max-width:860px){.gloss{grid-template-columns:1fr 1fr}}
 @media (max-width:760px){.levels,.gloss{grid-template-columns:1fr}.cmeta a{margin-left:0}}
-@media (max-width:440px){#ring{display:none}}
 
 /* ---------- story layout v2 (5 Oct): no card. Image on top, the story below, the design implication as the hero ---------- */
 .slide{padding:0;place-items:stretch}
@@ -606,10 +548,6 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
         <button id="t-news" aria-pressed="true">News</button>
         <button id="t-learn" aria-pressed="false">Learn<i class="newdot" id="learn-dot" aria-label="New"></i></button>
       </div>
-      <div class="ring" id="ring" title="Stories read in this brief" hidden>
-        <svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="14" fill="none" stroke="var(--line)" stroke-width="3"/><circle id="ring-arc" cx="17" cy="17" r="14" fill="none" stroke="var(--accent)" stroke-width="3" stroke-linecap="round" stroke-dasharray="88" stroke-dashoffset="88" style="transition:stroke-dashoffset .5s"/></svg>
-        <span id="ring-txt">0/0</span>
-      </div>
       <div class="badge-wrap" hidden>
         <button class="icon-btn" id="open-saved" title="Saved stories" aria-label="Saved stories">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4z"/></svg>
@@ -622,10 +560,6 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
     </div>
   </header>
   <div class="filters" hidden>
-    <div class="seg2" role="group" aria-label="Reading mode">
-      <button id="m-swipe" aria-pressed="true" title="Swipe one story at a time"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="6" y="3" width="12" height="18" rx="3"/></svg>Swipe</button>
-      <button id="m-digest" aria-pressed="false" title="Scan all stories"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="18" height="8" rx="2"/><rect x="3" y="14" width="8" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>Digest</button>
-    </div>
     <span class="vdiv" aria-hidden="true" hidden></span>
     <label class="sr" for="day">Brief date</label>
     <select id="day" class="daysel" hidden></select>
@@ -636,10 +570,6 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
   </div>
   <main class="view">
     <section id="stack-view"><div class="stack" id="stack"></div><div class="hint" id="hint" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg><span id="hint-txt">Swipe up for the next story</span></div></section>
-    <section id="digest-view" class="off"><div class="digest"><div class="dwrap">
-      <div class="dhead"><h1 id="dg-title">Today's <em>signal</em>, in one scan</h1><span class="mono" style="color:var(--muted)" id="dg-date"></span></div>
-      <div class="grid" id="grid"></div>
-    </div></div></section>
     <section id="learn-view" class="off"><div class="learn"><div class="lwrap">
       <div class="lhero">
         <span class="mono" style="color:var(--accent)">Learn</span>
@@ -678,21 +608,12 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 <div class="splash" id="splash">
   <div class="sp-top"><span class="logo"><i aria-hidden="true"></i>AI Signal</span><span class="mono" id="sp-date"></span></div>
   <div class="stage">
-    <div class="variant vA" id="vA">
-      <div class="big in d1" id="count">0</div>
-      <h1 class="in d2">AI updates shipped this week. <span id="sp-cut">7 are worth your morning.</span></h1>
-      <div class="teaser in d3"><span class="mono">Leading today</span><b id="lead-title"></b></div>
-    </div>
-    <div class="variant vB" id="vB" hidden>
+    <div class="variant vB" id="vB">
       <span class="mono sp-hello in d1" id="sp-hello"></span>
       <canvas id="wave" class="in d1" aria-hidden="true"></canvas>
       <h1 class="in d2"><span class="noise">Less noise.</span><br>More signal.</h1>
       <p class="sp-stat in d3"><b id="sp-n">0</b> <span id="sp-n-txt">stories that change how designers work</span><span class="sp-min" id="sp-min"></span></p>
       <ol class="sp-ticker" id="sp-ticker" aria-label="Top stories"></ol>
-    </div>
-    <div class="variant vC" id="vC" hidden>
-      <h1 class="in d1">Your 4-minute morning brief on how AI is changing design work.</h1>
-      <div class="reel in d2" id="reel" aria-hidden="true"></div>
     </div>
   </div>
   <div class="sp-cta in d4" style="max-width:760px;width:100%;margin:0 auto 18px">
@@ -700,11 +621,6 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></button>
     <small id="sp-meta"></small>
     <button class="sp-stay" id="sp-stay" type="button">Opens in <span id="sp-sec">5</span>s · <u>Stay here</u></button>
-  </div>
-  <div class="picker" hidden><span class="mono">Hook layout</span>
-    <button data-v="A" aria-pressed="true">A · The count</button>
-    <button data-v="B" aria-pressed="false">B · Noise → signal</button>
-    <button data-v="C" aria-pressed="false">C · Headline reel</button>
   </div>
 </div>
 
@@ -855,7 +771,7 @@ const ICON_SHARE='<svg width="14" height="14" viewBox="0 0 24 24" fill="none" st
 const ICON_SEARCH='<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>';
 const tLabel = id => (ALLT.find(t=>t.id===id)||{label:id}).label;
 /* ---------- state ---------- */
-let dayIdx=0, topic='all', mode='swipe';
+let dayIdx=0, topic='all';
 const read=new Set(jget('ain-read',[])), saved=new Set(jget('ain-saved',[]));
 const readBefore=new Set(read); /* stories read on earlier visits get a quiet “Read” tag */
 const feedOpen=()=>{ const sp=document.getElementById('splash'); return !sp || sp.hidden || sp.classList.contains('leave'); };
@@ -866,13 +782,8 @@ const topicCount = t => DAYS[dayIdx].stories.filter(s=>t==='all'||s.topic===t).l
 const iso = d => d.toISOString().slice(0,10);
 
 
-function updateRing(){
-  const list=current(), n=list.filter(s=>read.has(s.id)).length, t=list.length||1;
-  document.getElementById('ring-txt').textContent=`${n}/${list.length}`;
-  document.getElementById('ring-arc').style.strokeDashoffset = 88 - 88*n/t;
-}
 let sessionReads=0, toastShown=false;
-function markRead(id){ if(read.has(id))return; read.add(id); store.set('ain-read',JSON.stringify([...read])); updateRing();
+function markRead(id){ if(read.has(id))return; read.add(id); store.set('ain-read',JSON.stringify([...read]));
   ++sessionReads; /* share toast hidden: sharing lives on each story and the last slide */ }
 function showToast(){const t=document.getElementById('toast'); t.hidden=false; requestAnimationFrame(()=>t.classList.add('show')); setTimeout(hideToast,9000);}
 function hideToast(){const t=document.getElementById('toast'); t.classList.remove('show'); setTimeout(()=>t.hidden=true,400);}
@@ -1068,46 +979,13 @@ stack.addEventListener('scroll',e=>{ const pg=e.target; if(!pg.classList?.contai
     if(pg.scrollLeft > pg.clientWidth/2 && !detailSeen.has(id)){ detailSeen.add(id); const st=byId(id); track('story_detail_viewed',{story_url:st?.url, title:st?.title}); } },150); }, true);
 addEventListener('keydown',e=>{
   if(e.key==='Escape') closeSaved();
-  if(mode!=='swipe'||!splash.hidden||drawer.classList.contains('open')||e.target.closest('select'))return;
+  if(!splash.hidden||drawer.classList.contains('open')||e.target.closest('select'))return;
   const cur=slides.findIndex(s=>!s.classList.contains('away'));
   if(['ArrowDown','j'].includes(e.key)){e.preventDefault();go(cur+1)}
   if(['ArrowUp','k'].includes(e.key)){e.preventDefault();go(cur-1)}
   if(['ArrowRight','ArrowLeft'].includes(e.key)){ const pg=slides[cur]?.querySelector('.pager'); if(pg){e.preventDefault();pageTo(pg, e.key==='ArrowRight'?1:0);} }
 });
 
-/* ---------- digest mode ---------- */
-const grid=document.getElementById('grid');
-function renderGrid(){
-  const list=current();
-  const ff=list.findIndex(s=>s.found), bl=ff<0?list.length:ff, fl=list.length-bl;
-  const span = i => i===0 ? 'lead' : i<bl ? ((bl-1)%2===1 && i===bl-1 ? 'lead' : '') : ((fl%2===1 && i===list.length-1) ? 'lead' : '');
-  document.getElementById('dg-title').innerHTML = dayIdx===0 ? "The latest <em>signal</em>, in one scan" : `The <em>${esc(DAYS[dayIdx].label)}</em> brief`;
-  document.getElementById('dg-date').textContent = `${list.length} ${list.length===1?'story':'stories'}${topic!=='all'?' · '+TOPICS.find(t=>t.id===topic).label:''}`;
-  const firstFound=list.findIndex(s=>s.found);
-  grid.innerHTML = list.map((s,i)=>(i===firstFound?`<div class="dg-div"><span class="mono" style="color:var(--accent)">Beyond the brief</span><h2>Found by a fresh search at ${lastSearch}</h2><span class="sm">${list.length-firstFound} more ${topic!=='all'?'on '+esc(tLabel(topic)):'across topics'} · not in today’s brief</span></div>`:'')+`
-  <article class="dg ${span(i)}${i===0?' open':''}" style="animation-delay:${60+i*60}ms" data-id="${s.id}">
-    <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
-    ${artHTML(s)}
-    <div>
-      <button class="dtoggle" aria-expanded="${i===0}" aria-controls="p-${s.id}">
-        <div class="meta">${chip(s)}<span style="font-size:.78rem">${esc(s.date)}</span>${s.found?'<span class="newtag">New</span>':''}</div>
-        <h3>${esc(s.title)}</h3>
-        <div class="drow"><span>${esc(s.src)}</span><span class="chev"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span></div>
-      </button>
-      <div class="panel" id="p-${s.id}"><div><div class="pin">
-        <p class="summary" style="font-size:.93rem">${esc(s.summary)}</p>${implBox(s)}
-        <div class="cfoot">${srcLink(s, 'Read at '+esc(s.src))}${actions(s)}</div>
-      </div></div></div>
-    </div>
-  </article>`).join('') + `<div class="dg-end">${retainHTML()}</div>`;
-  if(mode==='digest' && list[0]) markRead(list[0].id);
-}
-grid.addEventListener('click',e=>{
-  const t=e.target.closest('.dtoggle'); if(!t)return;
-  const card=t.closest('.dg'), open=!card.classList.contains('open');
-  card.classList.toggle('open',open); t.setAttribute('aria-expanded',open);
-  if(open) markRead(card.dataset.id);
-});
 
 /* ---------- filters ---------- */
 const daySel=document.getElementById('day'), topicsEl=document.getElementById('topics');
@@ -1118,7 +996,7 @@ function renderTopics(){
 function renderFindBtn(){const b=document.getElementById('find-more');
   if(topic==='all'){b.innerHTML=ICON_SEARCH+'Find more';b.disabled=false;return}
   const left=MORE[topic].length-revealed[topic]; b.disabled=!left; b.innerHTML=ICON_SEARCH+(left?'Find more on '+tLabel(topic):'No more new stories');}
-function renderAll(){ renderTopics(); renderFindBtn(); renderStack(); renderGrid(); updateRing(); document.querySelector('.digest').scrollTop=0; }
+function renderAll(){ renderTopics(); renderFindBtn(); renderStack(); }
 function setDay(i){ dayIdx=i; daySel.value=i; if(topic!=='all'&&!topicCount(topic)) topic='all'; renderAll(); }
 function setTopic(t){ topic=t; renderAll(); }
 daySel.onchange=()=>setDay(+daySel.value);
@@ -1161,16 +1039,6 @@ document.addEventListener('click',e=>{
     document.querySelectorAll(`[data-chan="${id}"]`).forEach(b=>b.setAttribute('aria-pressed',on));}
 });
 
-/* ---------- mode switch ---------- */
-function setMode(m){
-  mode=m; store.set('ain-mode',m);
-  document.getElementById('m-swipe').setAttribute('aria-pressed',m==='swipe');
-  document.getElementById('m-digest').setAttribute('aria-pressed',m==='digest');
-  if(m==='digest'){ const f=current()[0]; if(f) markRead(f.id); }
-  setTab('news');
-}
-document.getElementById('m-swipe').onclick=()=>setMode('swipe');
-document.getElementById('m-digest').onclick=()=>setMode('digest');
 addEventListener('resize',placeThumb);
 
 /* ---------- splash ---------- */
@@ -1178,8 +1046,6 @@ const splash=document.getElementById('splash');
 const today=new Date().toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'});
 const todays=DAYS[0].stories;
 document.getElementById('sp-date').textContent=today;
-document.getElementById('lead-title').textContent=todays[0]?.title||'';
-document.getElementById('sp-cut').textContent=`${todays.length} are worth your morning.`;
 { const unread=todays.filter(s=>!read.has(s.id)).length, returning=todays.some(s=>read.has(s.id)), n=todays.length;
   const fresh=DAYS[0].newestLabel==='Today';
   document.getElementById('start-txt').textContent = !n ? 'Open AI Signal' : returning ? (unread ? `Read ${unread} new ${unread===1?'story':'stories'}` : `Revisit the latest ${n}`) : 'Start reading';
@@ -1194,14 +1060,8 @@ document.getElementById('sp-cut').textContent=`${todays.length} are worth your m
   const words = todays.reduce((a,s)=>a+String(s.title+' '+s.impl+' '+(s.summary||'')).split(/\s+/).length,0);
   document.getElementById('sp-min').textContent = n ? `${Math.max(1,Math.round(words/200))} min read` : '';
   document.getElementById('sp-ticker').innerHTML = todays.slice(0,3).map((s,i)=>`<li style="animation-delay:${1.1+i*.7}s">${esc(s.title)}</li>`).join(''); }
-document.getElementById('reel').innerHTML=[0,1,2].map(r=>{
-  const items=todays.slice(r*2).concat(todays).slice(0,5).map(s=>`<span>${esc(s.title)}</span>`).join('');
-  return `<div class="strip">${items}${items}</div>`}).join('');
 
-let variant='B', raf; /* A (count) and C (reel) kept in code, hidden for now */
-function countUp(){const el=document.getElementById('count'), target=1284, t0=performance.now();
-  if(reduce){el.textContent=target.toLocaleString('en-IN');return}
-  const tick=t=>{const p=Math.min(1,(t-t0-150)/1600), e=1-Math.pow(1-Math.max(0,p),4); el.textContent=Math.round(target*e).toLocaleString('en-IN'); if(p<1)requestAnimationFrame(tick)}; requestAnimationFrame(tick);}
+let raf;
 function wave(){
   const cv=document.getElementById('wave'), ctx=cv.getContext('2d'), dpr=devicePixelRatio||1, t0=performance.now();
   cv.width=cv.clientWidth*dpr; cv.height=cv.clientHeight*dpr;
@@ -1224,14 +1084,7 @@ function wave(){
   requestAnimationFrame(draw);
 }
 function restartAnims(el){el.querySelectorAll('.in, .sp-ticker li').forEach(n=>{n.style.animation='none';void n.offsetWidth;n.style.animation=''})}
-function showVariant(v){
-  variant=v; store.set('ain-splash',v);
-  ['A','B','C'].forEach(x=>document.getElementById('v'+x).hidden=x!==v);
-  document.querySelectorAll('.picker button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v));
-  restartAnims(splash);
-  if(v==='A')countUp(); if(v==='B')wave();
-}
-document.querySelector('.picker').addEventListener('click',e=>{const b=e.target.closest('[data-v]'); if(b)showVariant(b.dataset.v)});
+function showSplash(){ restartAnims(splash); wave(); }
 /* auto start: the splash opens the feed by itself after 5 s. The fill on the button shows the countdown;
    "Stay here" cancels it. Uses animation frames, so it also pauses while the tab is in the background. */
 const AUTO_MS=5000; let autoRaf=0, autoOn=false;
@@ -1254,9 +1107,9 @@ function closeSplash(){
   splash.classList.add('leave');
   setTimeout(()=>{splash.hidden=true;cancelAnimationFrame(raf)}, reduce?0:800);
   setDay(0); placeThumb();
-  if(mode==='swipe') setTimeout(nudge, reduce?0:900);
+  setTimeout(nudge, reduce?0:900);
 }
-function openSplash(){splash.hidden=false;splash.classList.remove('leave');showVariant(variant);startAuto()}
+function openSplash(){splash.hidden=false;splash.classList.remove('leave');showSplash();startAuto()}
 document.getElementById('start').onclick=closeSplash;
 document.getElementById('replay').onclick=openSplash;
 
@@ -1333,8 +1186,7 @@ async function runSearch(t){
   const firstNew=FOUND.length-take;
   renderAll();
   // jump to the new results
-  setTimeout(()=>{ if(mode==='swipe'){const i=slides.findIndex(sl=>sl.dataset.id===FOUND[firstNew].id); go(Math.max(0,i-1));}
-    else {document.querySelector('.dg-div')?.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});} },80);
+  setTimeout(()=>{ const i=slides.findIndex(sl=>sl.dataset.id===FOUND[firstNew].id); go(Math.max(0,i-1)); },80);
 }
 document.getElementById('find-more').onclick=()=>topic==='all'?openPicker():runSearch(topic);
 document.addEventListener('click',e=>{const f=e.target.closest('[data-find]'); if(f&&!f.disabled) runSearch(f.dataset.find);
@@ -1468,8 +1320,7 @@ function setTab(t){
   tab=t; store.set('ain-tab',t);
   document.getElementById('t-news').setAttribute('aria-pressed',t==='news');
   document.getElementById('t-learn').setAttribute('aria-pressed',t==='learn');
-  document.getElementById('stack-view').classList.toggle('off', !(t==='news'&&mode==='swipe'));
-  document.getElementById('digest-view').classList.toggle('off', !(t==='news'&&mode==='digest'));
+  document.getElementById('stack-view').classList.toggle('off', t!=='news');
   document.getElementById('learn-view').classList.toggle('off', t!=='learn');
   placeThumb();
 }
@@ -1479,9 +1330,8 @@ if(store.get('ain-learn-seen')) document.getElementById('learn-dot').hidden=true
 renderLearn();
 
 renderAll(); renderSaved();
-mode='swipe'; setMode(mode); /* Digest hidden for now */
 setTab(store.get('ain-tab')==='learn'?'learn':'news');
-showVariant(variant); startAuto();
+showSplash(); startAuto();
 document.fonts?.ready.then(placeThumb);
 /* ---------- analytics events (PostHog) ---------- */
 track('app_opened',{brief:DAYS[0]?.iso, stories:DAYS[0]?.stories.length||0});

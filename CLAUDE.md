@@ -59,6 +59,5 @@ The next audience is **product managers**. The opening screen will later ask a f
 
 ## Known leftovers (cleanup candidates; ask before removing)
 - Old card styles that the newer layout overrides (the card v1 rules near the top of the CSS)
-- The topic chips and the reading ring: built in code but always hidden
+- The topic chips: built in code but always hidden (they sit in a hidden bar with the date picker, Find more and Share)
 - Colour tokens named after old areas (`--c-cloud` is used for Design tools, `--c-iam` for Design impact)
-- Digest mode and splash variants A and C: in the code but switched off
