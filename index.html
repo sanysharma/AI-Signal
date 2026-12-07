@@ -1150,10 +1150,9 @@ function openShare(st){
       <a data-channel="x" href="https://twitter.com/intent/tweet?text=${E(text)}&url=${E(link)}" target="_blank" rel="noopener"><b>X</b>X</a>
       <button type="button" id="sx-copy" data-channel="copy"><b>⧉</b>Copy link</button>
     </div>
-    ${st?`<a class="sx-read" data-sheet-src="${st.id}" href="${esc(st.url)}" target="_blank" rel="noopener">Read the full story on ${esc(st.src)} ${EXT}</a>`:''}
-    <label class="mono" for="sx-link" style="color:var(--splash-muted)">Link</label><input id="sx-link" class="sx-linkbox" readonly value="${esc(st?st.url:APP_URL)}">`;
-  document.getElementById('sx-copy').onclick=()=>{const b=document.getElementById('sx-copy'), inp=document.getElementById('sx-link');
-    (navigator.clipboard?navigator.clipboard.writeText(full):Promise.reject()).then(()=>{b.lastChild.textContent='Copied';}).catch(()=>{inp.select();b.lastChild.textContent='Press Ctrl+C';});};
+    ${st?`<a class="sx-read" data-sheet-src="${st.id}" href="${esc(st.url)}" target="_blank" rel="noopener">Read the full story on ${esc(st.src)} ${EXT}</a>`:''}`;
+  document.getElementById('sx-copy').onclick=()=>{const b=document.getElementById('sx-copy');
+    (navigator.clipboard?navigator.clipboard.writeText(full):Promise.reject()).then(()=>{b.lastChild.textContent='Copied';}).catch(()=>{b.lastChild.textContent='Couldn’t copy';});};
   showSearch();
 }
 function showSearch(){searchEl.hidden=false;requestAnimationFrame(()=>searchEl.classList.add('open'));searchEl.inert=false;}
