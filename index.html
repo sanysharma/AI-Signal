@@ -269,23 +269,6 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 @keyframes swing{50%{transform:rotate(14deg)}}
 
 
-/* ---------- Find more / search ---------- */
-.findbtn{flex:none;display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border-radius:999px;border:1.5px dashed var(--accent);color:var(--accent);font-size:.8rem;font-weight:600;transition:background .2s,transform .2s}
-.findbtn:hover:not(:disabled){background:var(--accent-soft);transform:translateY(-1px)}
-.findbtn.solid{border-style:solid;background:var(--accent);color:#fff}
-.findbtn.solid:hover:not(:disabled){background:var(--accent);filter:brightness(1.08)}
-.findbtn:disabled{opacity:.45;cursor:default;border-style:solid;border-color:var(--line);color:var(--muted);background:none}
-.newtag{font-family:var(--mono);font-size:.62rem;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:2px 7px;animation:pop .5s}
-.beyond{padding:14px;border-radius:14px;border:1.5px dashed var(--accent)}
-.divcard{justify-content:center;align-items:flex-start;padding:30px 26px;gap:12px;background:var(--text);color:var(--bg);border:0;position:relative;overflow:hidden}
-.divcard h2{font-size:clamp(1.8rem,7vw,2.4rem)!important;line-height:1.05}
-.divcard p{margin:0;opacity:.75;max-width:34ch}
-.divcard .hint2{margin-top:14px;font-size:.8rem;display:inline-flex;gap:6px;align-items:center;opacity:.8}
-.divcard .hint2::after{content:"↑";animation:nudge 1.4s ease-in-out infinite;display:inline-block}
-.radar{position:absolute;right:-60px;top:-60px;width:260px;height:260px;pointer-events:none}
-.radar i{position:absolute;inset:0;border:1.5px solid var(--accent);border-radius:50%;opacity:0;animation:ping 3s ease-out infinite}
-.radar i:nth-child(2){animation-delay:1s}.radar i:nth-child(3){animation-delay:2s}
-@keyframes ping{0%{transform:scale(.2);opacity:.9}100%{transform:scale(1);opacity:0}}
 .sx{position:fixed;inset:0;z-index:40;background:rgba(7,8,10,.55);display:grid;place-items:center;padding:16px;opacity:0;transition:opacity .3s}
 .sx.open{opacity:1}
 .sx-panel{position:relative;width:min(460px,100%);max-height:100%;overflow-y:auto;background:var(--splash-bg);color:var(--splash-text);border-radius:22px;padding:24px;transform:translateY(20px) scale(.97);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
@@ -293,30 +276,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 .sx-close{position:absolute;top:14px;right:14px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;color:var(--splash-muted);border:1px solid #2E323A}
 .sx-body{display:flex;flex-direction:column;gap:12px}
 .sx-body h2{font-family:var(--display);font-weight:600;font-size:1.6rem;letter-spacing:-.025em;margin:0;line-height:1.1;padding-right:36px}
-.sx-sub{margin:0;color:var(--splash-muted);font-size:.9rem}
-.sx-pick{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}
-.sx-pick button{text-align:left;padding:14px;border:1px solid #2E323A;border-radius:14px;display:flex;flex-direction:column;gap:4px;transition:border-color .2s,background .2s}
-.sx-pick button:hover:not(:disabled){border-color:#8193FF;background:rgba(129,147,255,.08)}
-.sx-pick button:disabled{opacity:.4;cursor:default}
-.sx-pick b{font-family:var(--display);font-size:1.05rem;font-weight:600}
-.sx-pick small{color:var(--splash-muted);font-size:.74rem}
-.sx-orbit{position:relative;height:120px;margin:4px 0}
-.sx-orbit .core{position:absolute;left:50%;top:50%;width:18px;height:18px;margin:-9px;border-radius:50%;background:#8193FF;box-shadow:0 0 0 0 rgba(129,147,255,.6);animation:core 1.2s ease-out infinite}
 @keyframes core{to{box-shadow:0 0 0 28px rgba(129,147,255,0)}}
-.sx-orbit .dot{position:absolute;left:50%;top:50%;width:8px;height:8px;margin:-4px;border-radius:50%;background:var(--splash-text);transform:rotate(var(--a)) translateX(54px);animation:suck 1.6s var(--d) ease-in infinite}
 @keyframes suck{0%{transform:rotate(var(--a)) translateX(54px);opacity:1}80%{opacity:.8}100%{transform:rotate(calc(var(--a) + 90deg)) translateX(4px);opacity:0}}
-.sx-src{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
-.sx-src li{font-size:.72rem;padding:4px 9px;border-radius:999px;border:1px solid #2E323A;color:var(--splash-muted);transition:all .3s}
-.sx-src li.done{border-color:#8193FF;color:var(--splash-text)}
-.sx-src li.done::before{content:"✓ ";color:#8193FF}
-.sx-bar{height:4px;border-radius:2px;background:#22252C;overflow:hidden}
-.sx-bar i{display:block;height:100%;background:#8193FF;transform-origin:left;transform:scaleX(0)}
-.sx-stats{display:flex;gap:16px;flex-wrap:wrap;font-size:.76rem;color:var(--splash-muted)}
-.sx-stats b{color:var(--splash-text);font-family:var(--display);font-size:1.1rem;margin-right:3px;font-variant-numeric:tabular-nums}
-.sx-steps{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:4px;font-size:.84rem;color:#5B6270}
-.sx-steps li{transition:color .3s}
-.sx-steps li.on{color:var(--splash-text)}
-.sx-steps li.done{color:var(--splash-muted);text-decoration:line-through;text-decoration-color:#8193FF}
 .sx-note{margin:4px 0 0;font-size:.72rem;color:var(--splash-muted);border-top:1px dashed #2E323A;padding-top:10px}
 
 
@@ -330,10 +291,6 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 .sx-share a:hover,.sx-share button:hover{border-color:#8193FF;background:rgba(129,147,255,.08)}
 .sx-share b{width:34px;height:34px;border-radius:50%;background:#8193FF;color:#0F1115;display:grid;place-items:center;font:700 .8rem var(--mono)}
 .sx-linkbox{width:100%;background:#1A1D23;border:1px solid #2E323A;border-radius:10px;color:var(--splash-text);padding:9px 11px;font:.78rem var(--mono)}
-.sx-other{display:flex;flex-direction:column;gap:6px;margin-top:6px}
-.sx-other div{display:flex;gap:8px}
-.sx-other input{flex:1;min-width:0;background:#1A1D23;border:1px solid #2E323A;border-radius:999px;color:var(--splash-text);padding:10px 14px;font:.9rem var(--body)}
-.sx-other .btn{background:var(--splash-text);color:var(--splash-bg);padding:10px 16px}
 .toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 18px);transform:translate(-50%,30px);opacity:0;z-index:35;display:flex;align-items:center;gap:10px;padding:10px 10px 10px 16px;border-radius:999px;background:var(--text);color:var(--bg);box-shadow:var(--shadow);transition:transform .45s cubic-bezier(.3,1.4,.5,1),opacity .3s;width:max-content;max-width:calc(100% - 32px);font-size:.84rem}
 .toast.show{transform:translate(-50%,0);opacity:1}
 .toast .btn{padding:7px 14px;font-size:.8rem}
@@ -483,7 +440,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 .card.tighter .art:not(.none){height:72px}
 .card.tighter .summary{font-size:.84rem}
 .card.tighter .impl p{font-size:1rem}
-.endcard,.divcard{justify-content:center}
+.endcard{justify-content:center}
 
 /* ---------- story layout v3 (13 Oct): two pages per story, swipe sideways for what happened ---------- */
 .pager{height:100%;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
@@ -565,7 +522,6 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
     <select id="day" class="daysel" hidden></select>
     <span class="vdiv" aria-hidden="true" hidden></span>
     <div id="topics" role="group" aria-label="Topics" style="display:flex;gap:8px" hidden></div>
-    <button class="findbtn solid" id="find-more" hidden></button>
     <button class="sharepill" data-share-app><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7M16 6l-4-4-4 4M12 2v13"/></svg>Share</button>
   </div>
   <main class="view">
@@ -627,9 +583,6 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 <script type="module">
 /* ---------- content: real stories, grouped by brief date ---------- */
 const TOPICS = [{id:'all', label:'All'},{id:'design', label:'Design'}];
-/* Topics outside design are never in the daily feed. They are searched only when a reader asks. */
-const EXPLORE = [{id:'labs', label:'AI labs'},{id:'robo', label:'Robotics'},{id:'aero', label:'Aerospace'}];
-const ALLT = TOPICS.concat(EXPLORE);
 const APP_URL = 'https://sanysharma.github.io/AI-Signal/';
 const U = {
   report:'https://stateofaidesign.com/', tools:'https://stateofaidesign.com/chapters/tools',
@@ -693,19 +646,7 @@ const relDay = d => { if(!d) return ''; const t=new Date(), today=Date.UTC(t.get
 })();
 const ALL = DAYS.flatMap(d=>d.stories);
 
-/* ---------- "Find more": stories the engine finds on a fresh search, per topic ----------
-   Prototype: these were found by a real search on 28 Sep and are revealed in batches.
-   Live: the same UI would call the search endpoint and render what it returns. */
-const MORE = {design:[], labs:[], robo:[], aero:[]}; /* live build: filled later by the pipeline's overflow pool */
-const SOURCES = {
-  design:['Figma Blog','AI in Design Report','Adobe Newsroom','Smashing Magazine','UX Collective','Nielsen Norman Group','Framer Blog','Sidebar'],
-  labs:['Anthropic','OpenAI','Google DeepMind','Meta AI','Mistral','TechCrunch AI','The Verge AI','Releasebot'],
-  robo:['IEEE Spectrum','The Robot Report','Humanoids Daily','TechCrunch Robotics','Objectways','Robot Magazine'],
-  aero:['Aerospace America','AIAA News','Aviation Week','SpaceNews','NASA News','Simple Flying'],
-};
-let fid=0; Object.entries(MORE).forEach(([t,l])=>l.forEach(s=>{s.topic=t;s.found=true;s.id='f'+(fid++)}));
-const FOUND=[]; const revealed=Object.fromEntries(Object.keys(MORE).map(k=>[k,0])); let lastSearch='';
-const byId = id => ALL.find(s=>s.id===id) || Object.values(MORE).flat().find(s=>s.id===id);
+const byId = id => ALL.find(s=>s.id===id);
 
 /* analytics: sends every event to PostHog and Google Analytics 4 when their snippets are on the page; no-op otherwise */
 const track = (event, props={}) => {
@@ -768,15 +709,13 @@ function illo(s){
 }
 
 const ICON_SHARE='<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7M16 6l-4-4-4 4M12 2v13"/></svg>';
-const ICON_SEARCH='<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>';
-const tLabel = id => (ALLT.find(t=>t.id===id)||{label:id}).label;
 /* ---------- state ---------- */
 let dayIdx=0, topic='all';
 const read=new Set(jget('ain-read',[])), saved=new Set(jget('ain-saved',[]));
 const readBefore=new Set(read); /* stories read on earlier visits get a quiet “Read” tag */
 const feedOpen=()=>{ const sp=document.getElementById('splash'); return !sp || sp.hidden || sp.classList.contains('leave'); };
-const current = () => DAYS[dayIdx].stories.filter(s=>topic==='all'||s.topic===topic).concat(FOUND.filter(s=>topic==='all'||s.topic===topic));
-const topicCount = t => DAYS[dayIdx].stories.filter(s=>t==='all'||s.topic===t).length + FOUND.filter(s=>t==='all'||s.topic===t).length;
+const current = () => DAYS[dayIdx].stories.filter(s=>topic==='all'||s.topic===topic);
+const topicCount = t => DAYS[dayIdx].stories.filter(s=>t==='all'||s.topic===t).length;
 
 /* streak: consecutive days with a visit, stored per browser */
 const iso = d => d.toISOString().slice(0,10);
@@ -843,7 +782,6 @@ function retainHTML(){
       <button class="morelink" data-go-learn>Learn AI for designers <small>courses · AI terms</small></button>
       <button class="morelink" data-open-saved>Your saved stories <b>${saved.size}</b></button>
       ${others.length?`<details class="moredet"><summary>${DAYS[dayIdx].latest?'Older stories':'More stories'}</summary>${others.map(({d,i})=>`<button class="dayrow" data-goto-day="${i}"><span class="dd">${d.short[0]}<b>${d.short[1]}</b></span><span class="dt">${d.latest?'Latest stories':esc(d.stories[0].title)}<small>${d.stories.length} ${d.stories.length===1?'story':'stories'}</small></span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></button>`).join('')}</details>`:`<div class="morelink muted">Older stories <small>appear here as new stories publish</small></div>`}
-      ${Object.values(MORE).some(a=>a.length)?'<button class="morelink" data-explore-other>Explore beyond design <span aria-hidden="true">→</span></button>':''}
     </div>
     <p class="fine full" style="text-align:left;font-size:.72rem">AI Signal uses anonymous usage analytics to improve the brief. No sign-up, no personal data.</p>
   </div>`;
@@ -920,18 +858,12 @@ const stack=document.getElementById('stack');
 let slides=[], io, briefDone=false;
 function renderStack(){
   const list=current(), n=list.length;
-  const firstFound=list.findIndex(s=>s.found), nf=list.filter(s=>s.found).length;
-  stack.innerHTML = list.map((s,i)=>(i===firstFound?`
-  <div class="slide"><article class="card divcard"><span class="radar" aria-hidden="true"><i></i><i></i><i></i></span>
-    <span class="mono" style="color:var(--accent)">Beyond the brief</span>
-    <h2>${nf} more ${nf===1?'story':'stories'}${(()=>{const ts=[...new Set(list.filter(x=>x.found).map(x=>x.topic))];return ts.length===1?' on '+esc(ts[0]==='design'?'design':tLabel(ts[0])):''})()}</h2>
-    <p>You asked for these at ${lastSearch}. They stay out of your main feed.</p>
-    <span class="hint2">Keep swiping</span></article></div>`:'')+`
+  stack.innerHTML = list.map((s,i)=>`
   <div class="slide" data-id="${s.id}"><div class="pager" data-pager="${s.id}">
     <div class="pg"><article class="card front">
       ${artHTML(s, `<span class="spec">${i+1} of ${n}</span>`)}
       <div class="cbody">
-        <div class="meta">${chip(s)}<span style="font-size:.8rem">${esc(s.dayLabel||s.date)}</span>${s.found?'<span class="newtag">New · from search</span>':readBefore.has(s.id)?'<span class="readtag">Read</span>':''}${storyNext(s)}</div>
+        <div class="meta">${chip(s)}<span style="font-size:.8rem">${esc(s.dayLabel||s.date)}</span>${readBefore.has(s.id)?'<span class="readtag">Read</span>':''}${storyNext(s)}</div>
         <h2>${ttl(s)}</h2>
         ${implBox(s)}
         <div class="cfoot">${actions(s)}</div>
@@ -993,10 +925,7 @@ daySel.innerHTML = DAYS.map((d,i)=>`<option value="${i}">${d.latest?'Latest':esc
 function renderTopics(){
   topicsEl.innerHTML = TOPICS.map(t=>{const n=topicCount(t.id);return `<button class="tchip" data-topic="${t.id}" aria-pressed="${t.id===topic}" ${n||t.id==='all'?'':'disabled style="opacity:.4"'}>${t.label} <small>${n}</small></button>`}).join('');
 }
-function renderFindBtn(){const b=document.getElementById('find-more');
-  if(topic==='all'){b.innerHTML=ICON_SEARCH+'Find more';b.disabled=false;return}
-  const left=MORE[topic].length-revealed[topic]; b.disabled=!left; b.innerHTML=ICON_SEARCH+(left?'Find more on '+tLabel(topic):'No more new stories');}
-function renderAll(){ renderTopics(); renderFindBtn(); renderStack(); }
+function renderAll(){ renderTopics(); renderStack(); }
 function setDay(i){ dayIdx=i; daySel.value=i; if(topic!=='all'&&!topicCount(topic)) topic='all'; renderAll(); }
 function setTopic(t){ topic=t; renderAll(); }
 daySel.onchange=()=>setDay(+daySel.value);
@@ -1114,27 +1043,8 @@ document.getElementById('start').onclick=closeSplash;
 document.getElementById('replay').onclick=openSplash;
 
 
-/* ---------- search engine UI ---------- */
+/* ---------- pop-up panel (share, bookmark) ---------- */
 const searchEl=document.getElementById('search');
-let searching=false;
-function openPicker(){
-  searchEl.querySelector('.sx-body').innerHTML=`<span class="mono" style="color:var(--splash-muted)">Explore beyond design</span><h2>What do you want to read about?</h2>
-    <p class="sx-sub">We’ll search every source for this topic now. It won’t be added to your daily brief.</p>
-    <div class="sx-pick">${EXPLORE.map(t=>{const left=MORE[t.id].length-revealed[t.id];return `<button data-find="${t.id}" ${left?'':'disabled'}><b>${t.label}</b><small>${SOURCES[t.id].length} sources${left?'':' · all caught up'}</small></button>`}).join('')}</div>
-    <form class="sx-other" id="sx-other"><label for="other-q" class="mono" style="color:var(--splash-muted)">Or type any topic</label>
-      <div><input id="other-q" placeholder="e.g. healthcare, automotive, fintech" autocomplete="off"><button class="btn" type="submit">Search</button></div></form>`;
-  document.getElementById('sx-other').onsubmit=e=>{e.preventDefault();runCustom(document.getElementById('other-q').value)};
-  showSearch();
-}
-function runCustom(q){
-  q=(q||'').trim(); if(!q)return;
-  const map={robot:'robo',humanoid:'robo',aero:'aero',aviation:'aero',space:'aero',flight:'aero',lab:'labs',openai:'labs',anthropic:'labs',gemini:'labs',model:'labs',design:'design'};
-  const hit=Object.keys(map).find(k=>q.toLowerCase().includes(k));
-  if(hit && MORE[map[hit]].length-revealed[map[hit]]>0) return runSearch(map[hit]);
-  searchEl.querySelector('.sx-body').innerHTML=`<span class="mono" style="color:var(--splash-muted)">Explore · ${esc(q)}</span><h2>Nothing to show for “${esc(q)}” in this prototype</h2>
-    <p class="sx-sub">The live engine would search all sources for “${esc(q)}” now and bring back a fresh list. This preview only holds results for AI labs, Robotics and Aerospace.</p>
-    <button class="btn" data-explore-other style="align-self:flex-start">Try another topic</button>`;
-}
 let shareCtx={};
 function openShare(st){
   shareCtx={target:st?'story':'app', story_url:st?.url}; track('share_opened',shareCtx);
@@ -1156,46 +1066,14 @@ function openShare(st){
   showSearch();
 }
 function showSearch(){searchEl.hidden=false;requestAnimationFrame(()=>searchEl.classList.add('open'));searchEl.inert=false;}
-function hideSearch(){searchEl.classList.remove('open');setTimeout(()=>{searchEl.hidden=true},reduce?0:350);searching=false;}
-async function runSearch(t){
-  if(searching)return; searching=true;
-  const src=SOURCES[t], left=MORE[t].length-revealed[t], take=Math.min(left, revealed[t]===0?3:left);
-  const items=120+Math.floor(Math.random()*140);
-  searchEl.querySelector('.sx-body').innerHTML=`<span class="mono" style="color:var(--splash-muted)">Searching · ${esc(tLabel(t))}</span>
-    <h2>Looking beyond today’s brief</h2>
-    <div class="sx-orbit" aria-hidden="true"><span class="core"></span>${src.map((n,i)=>`<span class="dot" style="--a:${i*360/src.length}deg;--d:${i*.08}s"></span>`).join('')}</div>
-    <ul class="sx-src">${src.map((n,i)=>`<li style="--d:${i}">${esc(n)}</li>`).join('')}</ul>
-    <div class="sx-bar"><i></i></div>
-    <div class="sx-stats"><span><b id="sx-s">0</b>/${src.length} sources</span><span><b id="sx-i">0</b> items read</span><span><b id="sx-n">0</b> new for you</span></div>
-    <ol class="sx-steps"><li>Re-scanning sources</li><li>Removing stories already in your feed</li><li>Ranking by relevance to designers</li></ol>
-    <p class="sx-note">Prototype: this replays stories found by a real search on 28 Sep. The live engine would run the search now.</p>`;
-  if(!searchEl.classList.contains('open')) showSearch();
-  const D=reduce?300:3400, t0=performance.now(), steps=[...searchEl.querySelectorAll('.sx-steps li')], lis=[...searchEl.querySelectorAll('.sx-src li')];
-  await new Promise(res=>{const tick=now=>{const p=Math.min(1,(now-t0)/D);
-    searchEl.querySelector('.sx-bar i').style.transform=`scaleX(${p})`;
-    const ns=Math.min(src.length,Math.floor(p*1.4*src.length)); document.getElementById('sx-s').textContent=ns; lis.forEach((l,i)=>l.classList.toggle('done',i<ns));
-    document.getElementById('sx-i').textContent=Math.round(items*Math.min(1,p*1.3));
-    document.getElementById('sx-n').textContent=p>.8?take:p>.55?Math.max(0,take-1):0;
-    steps.forEach((s,i)=>{s.classList.toggle('on',p>=i*.33);s.classList.toggle('done',p>=(i+1)*.33)});
-    p<1?requestAnimationFrame(tick):res()}; requestAnimationFrame(tick)});
-  FOUND.push(...MORE[t].slice(revealed[t],revealed[t]+take)); revealed[t]+=take;
-  lastSearch=new Date().toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'});
-  hideSearch();
-  if(topic!==t && topic!=='all') topic=t;
-  const firstNew=FOUND.length-take;
-  renderAll();
-  // jump to the new results
-  setTimeout(()=>{ const i=slides.findIndex(sl=>sl.dataset.id===FOUND[firstNew].id); go(Math.max(0,i-1)); },80);
-}
-document.getElementById('find-more').onclick=()=>topic==='all'?openPicker():runSearch(topic);
-document.addEventListener('click',e=>{const f=e.target.closest('[data-find]'); if(f&&!f.disabled) runSearch(f.dataset.find);
-  if(e.target.closest('[data-explore-other]')) openPicker();
+function hideSearch(){searchEl.classList.remove('open');setTimeout(()=>{searchEl.hidden=true},reduce?0:350);}
+document.addEventListener('click',e=>{
   if(e.target.closest('[data-share-app]')) openShare(null);
   if(e.target.closest('[data-bookmark-app]')) openBookmark();
   const sh=e.target.closest('[data-share]'); if(sh) openShare(byId(sh.dataset.share));
   if(e.target.closest('.toast-x')) hideToast();
 });
-searchEl.addEventListener('click',e=>{if(e.target===searchEl||e.target.closest('.sx-close')) { if(!searching) hideSearch(); }});
+searchEl.addEventListener('click',e=>{if(e.target===searchEl||e.target.closest('.sx-close')) { hideSearch(); }});
 
 /* ---------- LEARN: levels, courses, basics ---------- */
 const LEVELS = [
