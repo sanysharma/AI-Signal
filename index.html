@@ -35,10 +35,10 @@
   --bg:#ECEDF0; --surface:#FFFFFF; --surface-2:#F6F7F9; --text:#0F1115; --muted:#5B6270;
   --line:#D9DCE2; --accent:#3D5AFE; --accent-soft:#E3E8FF; --redline:#F0442F; --on-accent:#FFFFFF;
   --splash-bg:#0F1115; --splash-text:#F2F3F5; --splash-muted:#8B92A0;
-  --c-iam:#0E7A56; --c-iam-soft:#DCEEE5;
-  --c-cloud:#33538F; --c-cloud-soft:#DFE5F1;
-  --c-ai:#A6701A; --c-ai-soft:#F4E7CE;
-  --c-design:#7C4188; --c-design-soft:#EEDFF0;
+  --c-impact:#0E7A56; --c-impact-soft:#DCEEE5;
+  --c-tools:#33538F; --c-tools-soft:#DFE5F1;
+  --c-trends:#A6701A; --c-trends-soft:#F4E7CE;
+  --c-process:#7C4188; --c-process-soft:#EEDFF0;
   --c-martech:#2F7471; --c-martech-soft:#D8ECEA;
   --c-other:#A6501F; --c-other-soft:#F3E0D2;
   --shadow:0 18px 40px -22px rgba(15,17,21,.35);
@@ -51,10 +51,10 @@
     --bg:#0B0C0F; --surface:#15171C; --surface-2:#1B1E24; --text:#ECEDEF; --muted:#9097A4;
     --line:#262A32; --accent:#8193FF; --accent-soft:#1D2345; --redline:#FF7867; --on-accent:#0B0C0F;
     --splash-bg:#07080A;
-    --c-iam:#3FDBA0; --c-iam-soft:#12291F;
-    --c-cloud:#86A2E6; --c-cloud-soft:#18203A;
-    --c-ai:#E6B458; --c-ai-soft:#2E2412;
-    --c-design:#D29BDC; --c-design-soft:#2B1D30;
+    --c-impact:#3FDBA0; --c-impact-soft:#12291F;
+    --c-tools:#86A2E6; --c-tools-soft:#18203A;
+    --c-trends:#E6B458; --c-trends-soft:#2E2412;
+    --c-process:#D29BDC; --c-process-soft:#2B1D30;
     --c-martech:#6BC7C2; --c-martech-soft:#132B2A;
     --c-other:#E8925A; --c-other-soft:#2D1E14;
     --shadow:0 18px 40px -22px rgba(0,0,0,.8);
@@ -65,10 +65,10 @@
   --bg:#0B0C0F; --surface:#15171C; --surface-2:#1B1E24; --text:#ECEDEF; --muted:#9097A4;
   --line:#262A32; --accent:#8193FF; --accent-soft:#1D2345; --redline:#FF7867; --on-accent:#0B0C0F;
   --splash-bg:#07080A;
-  --c-iam:#3FDBA0; --c-iam-soft:#12291F;
-  --c-cloud:#86A2E6; --c-cloud-soft:#18203A;
-  --c-ai:#E6B458; --c-ai-soft:#2E2412;
-  --c-design:#D29BDC; --c-design-soft:#2B1D30;
+  --c-impact:#3FDBA0; --c-impact-soft:#12291F;
+  --c-tools:#86A2E6; --c-tools-soft:#18203A;
+  --c-trends:#E6B458; --c-trends-soft:#2E2412;
+  --c-process:#D29BDC; --c-process-soft:#2B1D30;
   --c-martech:#6BC7C2; --c-martech-soft:#132B2A;
   --c-other:#E8925A; --c-other-soft:#2D1E14;
   --shadow:0 18px 40px -22px rgba(0,0,0,.8);
@@ -643,10 +643,10 @@ const U = {
 };
 /* category → colour + illustration motif */
 const CAT = {
-  process:{cat:'Design process', k:'design', m:'craft'},
-  tools:{cat:'Design tools', k:'cloud', m:'cloud'},
-  trends:{cat:'Design trends', k:'ai', m:'labs'},
-  impact:{cat:'Design impact', k:'iam', m:'iam'},
+  process:{cat:'Design process', k:'process', m:'craft'},
+  tools:{cat:'Design tools', k:'tools', m:'cloud'},
+  trends:{cat:'Design trends', k:'trends', m:'labs'},
+  impact:{cat:'Design impact', k:'impact', m:'iam'},
 };
 const D = (c, o) => Object.assign({topic:'design'}, CAT[c], o);
 /* ---------- live data: data/index.json + data/YYYY-MM-DD.json (written by the daily GitHub Action) ---------- */
@@ -1286,7 +1286,7 @@ function renderGloss(){
   document.getElementById('gloss').innerHTML = TERMS.filter(t=>gfilter==='all'||t.g===gfilter).map(t=>`
     <article class="term" id="term-${t.id}">
       <button class="tbtn" aria-expanded="false" aria-controls="tp-${t.id}">
-        <span class="mono" style="color:var(--${t.g==='basic'?'c-cloud':'c-design'})">${t.g==='basic'?'Basics':'Going further'}</span>
+        <span class="mono" style="color:var(--${t.g==='basic'?'c-tools':'c-process'})">${t.g==='basic'?'Basics':'Going further'}</span>
         <span class="tname">${esc(t.t)}</span><span class="tfull">${esc(t.full)}</span>
         <span class="tone">${esc(t.one)}</span>
         <span class="more">Know more <span class="chev"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span></span>
