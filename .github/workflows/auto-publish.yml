@@ -1,7 +1,8 @@
 name: Auto-publish unreviewed brief
 
-# Safety net for busy days. If AUTO_PUBLISH is "true" (repo variable), any draft brief
-# still open at 06:43 UTC (12:13 IST) is merged and goes live.
+# Safety net for busy days. If AUTO_PUBLISH is "true" (repo variable), the pipeline's draft brief
+# still open at 06:43 UTC (12:13 IST) is merged and goes live. Pull requests from forks, from
+# anyone but the Actions bot, or that change files outside data/ are never merged here.
 # To keep a draft from auto-publishing, add the label "hold" to its pull request.
 # To turn this off, set AUTO_PUBLISH to "false" or delete the variable.
 
@@ -24,9 +25,21 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
         run: |
-          gh pr list --repo "$REPO" --state open --json number,headRefName,labels \
-            --jq '.[] | select(.headRefName | startswith("digest/")) | select([.labels[].name] | index("hold") | not) | .number' |
+          # Only the pipeline's own drafts: from this repository (not a fork), opened by the
+          # Actions bot, on a digest/ branch, without a "hold" label.
+          gh api "repos/$REPO/pulls?state=open&per_page=100" --jq '.[]
+            | select(.head.ref | startswith("digest/"))
+            | select(.head.repo.full_name == env.REPO)
+            | select(.user.login == "github-actions[bot]")
+            | select([.labels[].name] | index("hold") | not)
+            | .number' |
           while read -r n; do
+            # A draft may change only data/YYYY-MM-DD.json files. Anything else waits for a person.
+            other=$(gh api "repos/$REPO/pulls/$n/files?per_page=100" --jq '.[].filename' | grep -Ev '^data/[0-9]{4}-[0-9]{2}-[0-9]{2}\.json$' || true)
+            if [ -n "$other" ]; then
+              echo "Skipping #$n: it changes files outside data/: $other"
+              continue
+            fi
             echo "Publishing draft #$n"
             gh pr comment "$n" --repo "$REPO" --body "Not reviewed by 12:13 IST, so it was published automatically. Add the label \"hold\" to a draft to stop this."
             gh pr merge "$n" --repo "$REPO" --merge --delete-branch
