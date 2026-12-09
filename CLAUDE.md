@@ -57,7 +57,12 @@ The next audience is **product managers**. The opening screen will later ask a f
 - The analytics ID and the feedback email address
 - Deleting files or branches
 
-## Known leftovers (cleanup candidates; ask before removing)
-- Old card styles that the newer layout overrides (the card v1 rules near the top of the CSS)
-- The topic chips: built in code but always hidden (they sit in a hidden bar with the date picker, Find more and Share)
-- Colour tokens named after old areas (`--c-cloud` is used for Design tools, `--c-iam` for Design impact)
+## Parked on purpose (decided by the owner; don't remove)
+- The hidden filter bar (date dropdown, topic chips, Share): kept for filtering once there are more topics.
+- No light/dark toggle: the site follows the phone's setting. The unused "force light/dark" styles (`data-theme`) can go in a cleanup.
+
+## Known leftovers and open review findings (ask before changing)
+- Old card styles that the newer layout overrides (the card v1 rules near the top of the CSS).
+- The pop-up panel's screen-reader label still says "Find more news"; it now holds the share and bookmark sheets.
+- `package.json` has no lock file, so the pipeline installs the newest `rss-parser` 3.x each day.
+- The Gemini key is sent in the request URL; a header (`x-goog-api-key`) is the standard place.
