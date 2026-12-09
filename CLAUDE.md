@@ -29,6 +29,7 @@ The next audience is **product managers**. The opening screen will later ask a f
 6. **Body:** what it means in a product designer's working life. This is the hero; nothing else on the card front should compete with it.
 7. **Learn tab stays in the top bar** for beginners: course list, roadmap, and a section for new and trending courses.
 8. **Images, in this order of preference:** (1) the source's own image when `sources.json` allows reuse, shown with credit; (2) an openly licensed image with its licence and credit (not built yet; images from a Google search are not automatically free to use); (3) the generated illustration.
+9. **Buttons:** text and a chevron only. No page indicators or decorative marks (removed on purpose, Dec 2026).
 
 ### Build guardrails
 - Colours only through tokens (`--accent`, `--c-*`, `--on-accent`). Never hard-code a hex value in a component.
