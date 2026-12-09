@@ -3,6 +3,7 @@ name: Daily AI Signal
 on:
   schedule:
     - cron: "17 2 * * *"  # 02:17 UTC (07:47 IST). Off the hour: GitHub delays or drops :00 schedules under load
+    - cron: "47 8 * * *"  # 08:47 UTC (14:17 IST): second try, e.g. when Gemini was overloaded. Skips if today's draft exists
   workflow_dispatch: {}    # run by hand from the Actions tab
 
 permissions:
@@ -19,13 +20,27 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # Second try (or a manual run) does nothing if today's draft is already made:
+      # published on main, or waiting as a digest/ branch.
+      - name: Skip if today's draft already exists
+        id: guard
+        run: |
+          DAY=$(date -u +%F)
+          if [ -f "data/$DAY.json" ] || [ -n "$(git ls-remote --heads origin "digest/$DAY")" ]; then
+            echo "Today's draft ($DAY) already exists, so there is nothing to do."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - uses: actions/setup-node@v4
+        if: steps.guard.outputs.skip != 'true'
         with:
           node-version: 22
 
       - run: npm install
+        if: steps.guard.outputs.skip != 'true'
 
       - name: Run Editorial Engine v1
+        if: steps.guard.outputs.skip != 'true'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODELS: ${{ vars.GEMINI_MODELS }}
@@ -37,6 +52,7 @@ jobs:
       # Pilot rule: stories are drafts until the editor approves them.
       # The job opens a pull request; merging it publishes the day's brief.
       - name: Open review pull request
+        if: steps.guard.outputs.skip != 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
