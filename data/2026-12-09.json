@@ -1,0 +1,713 @@
+{
+  "date": "2026-12-09",
+  "engine_version": "editorial-v1",
+  "status": "draft",
+  "stories": [
+    {
+      "id": "2026-12-09-vercel-open-sources-screen-relay-to-stream-remote-sandbox-de",
+      "status": "draft",
+      "category": "design_tools",
+      "tags": [
+        "code-prototyping",
+        "agents-in-tools"
+      ],
+      "title": "Vercel open-sources screen-relay to stream remote sandbox desktops live",
+      "summary": "Vercel Labs launched screen-relay, an open-source tool that streams remote Vercel Sandbox desktops directly to web browsers or chat clients. Users can watch autonomous agents execute actions in software like Blender or terminals and intervene through live remote controls.",
+      "key_facts": [
+        "Streams full sandbox desktops running apps like browsers, Blender, and terminals.",
+        "Allows human operators to inspect, monitor, or co-control agent actions.",
+        "Released as an open-source tool with a dedicated command-line interface."
+      ],
+      "design_implication": "Evaluating autonomous coding and design agents often forces designers to inspect raw log streams or wait for terminal failures. Live visual streaming turns invisible background actions into an interactive canvas where human supervision, shared manipulation, and prompt course-correction happen in real time. Add visual inspection viewports to agent sandbox interfaces so evaluators can intervene before destructive actions execute.",
+      "implication_lens": "pattern",
+      "visual_need": "illustrate",
+      "source_name": "Vercel Blog",
+      "source_url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client",
+      "source_date": "2026-12-07",
+      "evidence": [
+        {
+          "claim": "Screen-relay streams live Vercel Sandbox desktops to browsers or chat clients",
+          "quote": "You can now stream the desktop of a Vercel Sandbox to your browser or chat client with screen-relay, an open-source tool from Vercel Labs."
+        },
+        {
+          "claim": "Users can co-work with or watch agents control applications like Blender",
+          "quote": "watch your agent control it with the screen-relay CLI, or work alongside your agent in the sandbox."
+        }
+      ],
+      "scores": {
+        "relevance": 2,
+        "novelty": 3,
+        "concreteness": 3,
+        "source_quality": 3,
+        "design_leverage": 2,
+        "total": 13
+      },
+      "source_tier": 1,
+      "word_count": 106,
+      "discovered_date": "2026-12-09",
+      "visual_type": "source_image",
+      "visual_url": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/ca9faa861120fafe9dbbcf34/110ee5b5535ccf0bbfd9b5a87b2c5590/og-card.jpg",
+      "visual_credit": "Image: Vercel",
+      "visual_source_url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client",
+      "visual_license": "official_with_credit"
+    },
+    {
+      "id": "2026-12-09-google-adds-nano-banana-3-image-creation-and-editing-to-sear",
+      "status": "draft",
+      "category": "design_tools",
+      "tags": [
+        "generative-media",
+        "multimodal"
+      ],
+      "title": "Google adds Nano Banana 3 image creation and editing to Search",
+      "summary": "Google rolled out its Nano Banana 3 image model in Google Search, enabling step-by-step editing and transparent background generation. The model also launched across the Gemini app and developer platforms with custom style support and upscaling up to 4K.",
+      "key_facts": [
+        "Adds precise step-by-step image editing and transparent backgrounds in Search.",
+        "Supports custom visual styles and upscaling to 2K and 4K.",
+        "Available across Google Search, the Gemini app, and AI Gateway."
+      ],
+      "design_implication": "Sourcing transparent assets and making localized image edits typically sends a designer jumping between search tabs and raster editors. Embedding iterative, layered edits directly into the search engine removes friction from rapid moodboarding and asset production, making quick visual adjustments instantaneous during ideation. Test prompt-assisted background isolation and style matching during early concepting to accelerate art direction sprints.",
+      "implication_lens": "capability",
+      "visual_need": "illustrate",
+      "source_name": "Google AI Blog",
+      "source_url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "source_date": "2026-12-08",
+      "evidence": [
+        {
+          "claim": "Nano Banana 3 enables step-by-step editing and transparent backgrounds in Search",
+          "quote": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds."
+        },
+        {
+          "claim": "The model supports custom styles and image adjustments",
+          "quote": "you can now build a \"custom style\" to use with images and make simple tweaks"
+        }
+      ],
+      "scores": {
+        "relevance": 2,
+        "novelty": 2,
+        "concreteness": 3,
+        "source_quality": 3,
+        "design_leverage": 2,
+        "total": 12
+      },
+      "related_sources": [
+        "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+        "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+        "https://vercel.com/changelog/gemini-nano-banana-3-now-available-on-ai-gateway"
+      ],
+      "source_tier": 1,
+      "word_count": 108,
+      "discovered_date": "2026-12-09",
+      "visual_type": "generated",
+      "visual_url": null,
+      "visual_credit": "Illustration: AI Signal",
+      "visual_source_url": null,
+      "visual_license": "original"
+    },
+    {
+      "id": "2026-12-09-smashing-magazine-details-guidelines-for-making-design-syste",
+      "status": "draft",
+      "category": "design_process",
+      "tags": [
+        "design-systems",
+        "agents-in-tools"
+      ],
+      "title": "Smashing Magazine details guidelines for making design system documentation AI-ready",
+      "summary": "Smashing Magazine published findings from 1,000 AI agent runs analyzing how autonomous agents navigate design system documentation. The research highlights common points of failure when agents consume component guidelines and outlines tactical layout changes for documentation pages.",
+      "key_facts": [
+        "Based on empirical testing across approximately 1,000 agent runs.",
+        "Identifies specific page layouts and structure where agents consistently fail.",
+        "Details tactical on-page adjustments to improve agent comprehension."
+      ],
+      "design_implication": "A design system team typically writes documentation for human developers, relying on implicit context, tabs, and prose guidelines. When AI agents consume these pages to generate UI, narrative formatting triggers hallucinations and component misalignments, requiring documentation structures explicitly optimized for machine parsers. Structure component props, layout rules, and usage constraints into standardized machine-readable tables alongside existing human guidance.",
+      "implication_lens": "workflow",
+      "visual_need": "illustrate",
+      "source_name": "Smashing Magazine",
+      "source_url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+      "source_date": "2026-12-08",
+      "evidence": [
+        {
+          "claim": "Study analyzed agent performance across 1,000 runs on design system docs",
+          "quote": "Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and what you can change on the page."
+        }
+      ],
+      "scores": {
+        "relevance": 3,
+        "novelty": 2,
+        "concreteness": 2,
+        "source_quality": 2,
+        "design_leverage": 3,
+        "total": 12
+      },
+      "source_tier": 2,
+      "word_count": 105,
+      "discovered_date": "2026-12-09",
+      "visual_type": "generated",
+      "visual_url": null,
+      "visual_credit": "Illustration: AI Signal",
+      "visual_source_url": null,
+      "visual_license": "original"
+    },
+    {
+      "id": "2026-12-09-canva-launches-cora-ai-agent-to-generate-designs-across-form",
+      "status": "draft",
+      "category": "design_tools",
+      "tags": [
+        "agents-in-tools",
+        "generative-ui"
+      ],
+      "title": "Canva launches Cora AI agent to generate designs across formats",
+      "summary": "Canva upgraded its platform with Cora, an AI agent that references templates and formats across its creative suite. The agent generates presentations, documents, sheets, websites, social media posts, and videos from user prompts.",
+      "key_facts": [
+        "Generates presentations, docs, sheets, websites, social posts, and videos.",
+        "References templates across Canva's suite to produce unified designs.",
+        "Upgrades Canva's platform with deeper tool and format understanding."
+      ],
+      "design_implication": "When cross-functional teams request marketing collateral, designers often spend hours adapting one core concept across slides, social assets, and landing pages. Cross-suite agents automate format transposition directly from master templates, shifting design effort from manual resizing and layout replication to setting up foundational templates and constraining design tokens. Audit existing template libraries to establish rigid structural hierarchies before rolling out agentic creation.",
+      "implication_lens": "workflow",
+      "visual_need": "illustrate",
+      "source_name": "The Verge (AI)",
+      "source_url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+      "source_date": "2026-12-08",
+      "evidence": [
+        {
+          "claim": "Cora uses Canva's creative suite to generate multi-format content",
+          "quote": "The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more"
+        },
+        {
+          "claim": "Cora references templates across Canva's suite",
+          "quote": "Cora can reference templates from across Canva to generate a design."
+        }
+      ],
+      "scores": {
+        "relevance": 3,
+        "novelty": 2,
+        "concreteness": 2,
+        "source_quality": 2,
+        "design_leverage": 3,
+        "total": 12
+      },
+      "source_tier": 2,
+      "word_count": 105,
+      "discovered_date": "2026-12-09",
+      "visual_type": "generated",
+      "visual_url": null,
+      "visual_credit": "Illustration: AI Signal",
+      "visual_source_url": null,
+      "visual_license": "original"
+    }
+  ],
+  "review": {
+    "model": "gemini-3.8-flash",
+    "candidates_reviewed": 88,
+    "held": [
+      {
+        "source_url": "https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265?source=rss----138adf9c44c---4",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/agnost-ai",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/trigger-dev",
+        "reason": "needs_primary_source"
+      }
+    ],
+    "consolidated": [
+      {
+        "source_url": "https://vercel.com/changelog/gemini-nano-banana-3-now-available-on-ai-gateway",
+        "reason": "duplicate"
+      },
+      {
+        "source_url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+        "reason": "duplicate"
+      },
+      {
+        "source_url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+        "reason": "duplicate"
+      }
+    ],
+    "rejected": [
+      {
+        "source_url": "https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://www.figma.com/blog/australia-team-collaboration-ai-adoption/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://openai.com/index/vulnerability-response-with-ai",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://openai.com/index/millennium-expands-openai-access",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://openai.com/index/expanding-ai-access-california-government",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/rubrics-privileged-information",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/core-contextual-representations",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/hypertransport-amortized-conditioning",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/fastframes-video-generation",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/optimal-hypothesis-selection",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/informative-point-selection",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+        "reason": "duplicate"
+      },
+      {
+        "source_url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://vercel.com/blog/giving-new-grads-tokens-to-build-the-future",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://vercel.com/changelog/vercel-toolbar-now-supports-custom-commands",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://www.nngroup.com/training/march/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-full/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-us-b/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.nngroup.com/articles/usability-testing-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://arxiv.org/abs/2612.12063",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://arxiv.org/abs/2612.12099",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arxiv.org/abs/2612.12247",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arxiv.org/abs/2612.12369",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arxiv.org/abs/2612.12447",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://uxdesign.cc/care-as-a-feature-6755b2e6c29a?source=rss----138adf9c44c---4",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://uxdesign.cc/why-your-design-conversations-with-leadership-need-to-be-brilliant-and-short-ecd0bb8f7cde?source=rss----138adf9c44c---4",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://uxdesign.cc/is-the-way-organisations-think-the-next-frontier-of-design-2da1d84be6d7?source=rss----138adf9c44c---4",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://uxdesign.cc/why-people-ignore-emergency-alerts-writing-for-the-exhausted-870264a09017?source=rss----138adf9c44c---4",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://uxdesign.cc/designing-disagreement-embracing-ai-2026-design-awards-7baedcac8cff?source=rss----138adf9c44c---4",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/prohostai",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/andromeda-surgical",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/shotik",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/concourse-2",
+        "reason": "below_bar"
+      }
+    ],
+    "patterns": [
+      {
+        "id": "agent-ready-design-systems",
+        "name": "Machine-Readable Design Systems for Coding Agents",
+        "description": "Design systems are evolving from human-focused documentation into structured, machine-parsable specifications and automated guardrails to prevent agent code drift.",
+        "source_urls": [
+          "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+          "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
+          "https://www.microsoft.com/en-us/research/blog/formally-verifying-agent-written-full-stack-web-apps-with-pdd-kit/",
+          "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/"
+        ],
+        "confidence": "established"
+      },
+      {
+        "id": "agentic-live-observability",
+        "name": "Interactive Viewports for Autonomous Agent Supervision",
+        "description": "Tool builders are adding shared canvases, live desktop streams, and steering protocols so designers and engineers can visually supervise and intervene in multi-agent execution.",
+        "source_urls": [
+          "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client",
+          "https://vercel.com/blog/introducing-vercel-board",
+          "https://arxiv.org/abs/2611.13287",
+          "https://vercel.com/blog/ai-sdk-7-1"
+        ],
+        "confidence": "emerging"
+      }
+    ],
+    "feed_health": [
+      {
+        "source": "Figma Blog",
+        "ok": true,
+        "items": 785,
+        "fresh": 4
+      },
+      {
+        "source": "OpenAI News",
+        "ok": true,
+        "items": 1450,
+        "fresh": 6
+      },
+      {
+        "source": "Google DeepMind Blog",
+        "ok": false,
+        "error": "Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
+      },
+      {
+        "source": "Google AI Blog",
+        "ok": true,
+        "items": 20,
+        "fresh": 6
+      },
+      {
+        "source": "Microsoft Design",
+        "ok": true,
+        "items": 10,
+        "fresh": 0
+      },
+      {
+        "source": "Microsoft Research Blog",
+        "ok": true,
+        "items": 10,
+        "fresh": 1
+      },
+      {
+        "source": "Apple Machine Learning Research",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "GitHub Blog",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "Vercel Blog",
+        "ok": true,
+        "items": 100,
+        "fresh": 6
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "ok": true,
+        "items": 20,
+        "fresh": 6
+      },
+      {
+        "source": "arXiv cs.HC",
+        "ok": true,
+        "items": 36,
+        "fresh": 5
+      },
+      {
+        "source": "MIT Technology Review",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "The Verge (AI)",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "TechCrunch (AI)",
+        "ok": true,
+        "items": 20,
+        "fresh": 6
+      },
+      {
+        "source": "Wired (AI)",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "Design Week",
+        "ok": false,
+        "error": "Status code 403"
+      },
+      {
+        "source": "Smashing Magazine",
+        "ok": true,
+        "items": 40,
+        "fresh": 3
+      },
+      {
+        "source": "Ars Technica",
+        "ok": true,
+        "items": 20,
+        "fresh": 6
+      },
+      {
+        "source": "UX Collective",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "Product Hunt",
+        "ok": true,
+        "items": 50,
+        "fresh": 6
+      }
+    ],
+    "visual_log": [
+      {
+        "story": "2026-12-09-google-adds-nano-banana-3-image-creation-and-editing-to-sear",
+        "title": "Google adds Nano Banana 3 image creation and editing to Search",
+        "source": "Google AI Blog",
+        "reason": "image host not allowed (storage.googleapis.com). If this is the company's own image server, add \"googleapis.com\" to image_hosts for Google AI Blog in sources.json",
+        "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-1440x810.png"
+      },
+      {
+        "story": "2026-12-09-smashing-magazine-details-guidelines-for-making-design-syste",
+        "title": "Smashing Magazine details guidelines for making design system documentation AI-ready",
+        "source": "Smashing Magazine",
+        "reason": "source policy is \"never\""
+      },
+      {
+        "story": "2026-12-09-canva-launches-cora-ai-agent-to-generate-designs-across-form",
+        "title": "Canva launches Cora AI agent to generate designs across formats",
+        "source": "The Verge (AI)",
+        "reason": "source policy is \"never\""
+      }
+    ]
+  }
+}
