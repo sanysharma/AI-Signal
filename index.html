@@ -610,10 +610,12 @@ function bucket(cat){ const c=(cat||'').toLowerCase();
   return 'impact'; }
 function hashId(str){ let h=5381; for(const ch of String(str)) h=((h<<5)+h+ch.charCodeAt(0))|0; return 'u'+(h>>>0).toString(36); }
 function fmtSrcDate(v){ if(!v) return ''; const d=new Date(v); return isNaN(d)?String(v):d.toLocaleDateString('en-GB',{day:'numeric',month:'short'}); }
+/* Links come from news feeds: accept only https:// web addresses, so a bad feed can't inject a harmful link. */
+const httpsOnly = u => { const v=String(u??'').trim(); return /^https:\/\//i.test(v) ? v : ''; };
 function toStory(x){ const b=bucket(x.category);
   return Object.assign({topic:'design'}, CAT[b], {cat:/^design_/.test(x.category||'')?CAT[b].cat:(x.category||CAT[b].cat), title:x.title, summary:x.summary, facts:Array.isArray(x.key_facts)?x.key_facts.slice(0,3):[],
-    impl:x.design_implication, src:x.source_name, url:x.source_url, date:fmtSrcDate(x.source_date), id:hashId(x.source_url||x.title),
-    visual_type:x.visual_type||'generated', visual_url:x.visual_url, visual_credit:x.visual_credit, visual_source_url:x.visual_source_url}); }
+    impl:x.design_implication, src:x.source_name, url:httpsOnly(x.source_url), date:fmtSrcDate(x.source_date), id:hashId(x.source_url||x.title),
+    visual_type:x.visual_type||'generated', visual_url:httpsOnly(x.visual_url), visual_credit:x.visual_credit, visual_source_url:httpsOnly(x.visual_source_url)}); }
 async function loadBriefs(){
   /* Daily files are data/YYYY-MM-DD.json. Probe the last 30 days (no shared index, so review PRs never conflict),
      plus any days listed in the older data/index.json. Quiet days have no file; the rolling feed carries over. */
@@ -730,7 +732,7 @@ function hideToast(){const t=document.getElementById('toast'); t.classList.remov
 const saveIcon = on => `<svg width="14" height="14" viewBox="0 0 24 24" fill="${on?'currentColor':'none'}" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4z"/></svg>`;
 const actions = s => `<div class="acts"><button class="act" data-save="${s.id}" aria-pressed="${saved.has(s.id)}" aria-label="Save story">${saveIcon(saved.has(s.id))}</button>
   <button class="act" data-share="${s.id}" aria-label="Share story"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></button></div>`;
-const srcLink = (s,label) => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${label} ↗</a>`;
+const srcLink = (s,label) => s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${label} ↗</a>` : esc(label);
 const chip = s => `<span class="chip" style="background:var(--c-${s.k}-soft);color:var(--c-${s.k})">${esc(s.cat)}</span>`;
 const ttl = s => esc(s.title).replace(/(\d)-(\w)/g,'$1&#8209;$2'); /* keeps "30-day" on one line */
 /* the takeaway: why it matters, what changes day to day, what to start doing. No label: it is the card's main text. */
@@ -750,7 +752,7 @@ const storyPage = s => !s.summary ? '' : `
         <p class="full">${esc(s.summary)}</p>
         ${s.facts?.length?`<ul class="facts">${s.facts.map(f=>`<li>${esc(f)}</li>`).join('')}</ul>`:''}
         <div class="srcmeta"><span class="mono">Source</span><b>${esc(s.src)}</b>${s.date?`<span>${esc(s.date)}</span>`:''}</div>
-        <a class="btn readsrc" data-src-link href="${esc(s.url)}" target="_blank" rel="noopener">Read the full story on ${esc(s.src)} ${EXT}</a>
+        ${s.url?`<a class="btn readsrc" data-src-link href="${esc(s.url)}" target="_blank" rel="noopener">Read the full story on ${esc(s.src)} ${EXT}</a>`:''}
         <p class="fine">Summarised by AI Signal from the original article. The source has the full details.</p>
       </div>
     </article></div>`;
@@ -1060,7 +1062,7 @@ function openShare(st){
       <a data-channel="x" href="https://twitter.com/intent/tweet?text=${E(text)}&url=${E(link)}" target="_blank" rel="noopener"><b>X</b>X</a>
       <button type="button" id="sx-copy" data-channel="copy"><b>⧉</b>Copy link</button>
     </div>
-    ${st?`<a class="sx-read" data-sheet-src="${st.id}" href="${esc(st.url)}" target="_blank" rel="noopener">Read the full story on ${esc(st.src)} ${EXT}</a>`:''}`;
+    ${st&&st.url?`<a class="sx-read" data-sheet-src="${st.id}" href="${esc(st.url)}" target="_blank" rel="noopener">Read the full story on ${esc(st.src)} ${EXT}</a>`:''}`;
   document.getElementById('sx-copy').onclick=()=>{const b=document.getElementById('sx-copy');
     (navigator.clipboard?navigator.clipboard.writeText(full):Promise.reject()).then(()=>{b.lastChild.textContent='Copied';}).catch(()=>{b.lastChild.textContent='Couldn’t copy';});};
   showSearch();
