@@ -454,9 +454,6 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 .pnext:hover{border-color:var(--muted)}
 .pnext svg{animation:sideways 1.4s ease-in-out 1s 3}
 @keyframes sideways{50%{transform:translateX(3px)}}
-.dots{display:inline-flex;gap:3px;align-items:center}
-.dots i{width:5px;height:5px;border-radius:3px;background:var(--line);transition:width .3s}
-.dots i.on{width:12px;background:var(--text)}
 .storypg .sp2{flex:1;min-height:0;display:flex;flex-direction:column;gap:14px;padding:18px 20px 20px;overflow:hidden}
 @media (min-width:600px){.storypg .sp2{padding:22px 16px}}
 .pnav{display:flex;justify-content:space-between;align-items:center}
@@ -741,11 +738,11 @@ const CHEV_R='<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke
 const CHEV_L='<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>';
 const EXT='<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg>';
 /* horizontal page 2: what happened, from the source, with a link to read the original */
-const storyNext = s => s.summary ? `<button class="pnext" data-page="1" aria-label="See what happened">The story<span class="dots" aria-hidden="true"><i class="on"></i><i></i></span>${CHEV_R}</button>` : '';
+const storyNext = s => s.summary ? `<button class="pnext" data-page="1" aria-label="See what happened">The story${CHEV_R}</button>` : '';
 const storyPage = s => !s.summary ? '' : `
     <div class="pg"><article class="card storypg" aria-label="What happened">
       <div class="sp2" style="--kc:var(--c-${s.k})">
-        <div class="pnav"><button class="pback" data-page="0" aria-label="Back to why it matters">${CHEV_L}Back</button><span class="dots" aria-hidden="true"><i></i><i class="on"></i></span></div>
+        <div class="pnav"><button class="pback" data-page="0" aria-label="Back to why it matters">${CHEV_L}Back</button></div>
         ${s.visual_type==='none'?'':`<div class="sp-art">${artHTML(s)}</div>`}
         <span class="mono kick">What happened</span>
         <h3>${ttl(s)}</h3>
