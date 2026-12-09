@@ -44,6 +44,8 @@ jobs:
           BRANCH="digest/$DAY"
           git config user.name "ai-signal-bot"
           git config user.email "actions@users.noreply.github.com"
+          # Quiet day: the script writes no file when no story clears the bar. Stop cleanly, no PR.
+          if [ ! -f "data/$DAY.json" ]; then echo "Quiet day: no draft for $DAY, so no pull request."; exit 0; fi
           git checkout -B "$BRANCH"
           git add "data/$DAY.json"
           if git diff --staged --quiet; then echo "Nothing to review today."; exit 0; fi
