@@ -49,6 +49,7 @@ The next audience is **product managers**. The opening screen will later ask a f
 - Before opening a PR, test in a browser at 390×844, 375×667, desktop, and in dark mode. Check for console errors and that no card content scrolls inside.
 - In the PR, say what changed, why, and how it was tested, with screenshots for visual changes.
 - After a merge, the live site can take up to ~10 minutes to update because of caching.
+- Start every PR description with one plain-English line for a non-technical reader: what changes for the reader of the site, or "Nothing visible changes.
 
 ## 7. Don't touch without asking
 - `.github/workflows/*`, GitHub Secrets and repo variables
