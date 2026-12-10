@@ -467,6 +467,17 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 .srcmeta b{color:var(--text);font-weight:600}
 .readsrc{align-self:flex-start;text-decoration:none}
 .sp2 .fine{margin-top:-4px}
+.kickrow{display:flex;align-items:center;justify-content:space-between;gap:12px;min-width:0}
+.trail{display:inline-flex;align-items:center;gap:4px;min-width:0;max-width:62%;padding:13px 0;margin:-13px 0;background:none;border:0;color:var(--kc,var(--accent));font:inherit;font-size:.78rem;font-weight:600;cursor:pointer}
+.trail span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.trail svg{flex:none}
+.trail:hover{text-decoration:underline;text-underline-offset:3px}
+.trail-sub{margin:-4px 0 0;font-size:.86rem;color:var(--splash-muted)}
+.trail-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.trail-list button{width:100%;min-height:44px;display:flex;flex-direction:column;gap:4px;padding:12px 14px;text-align:left;background:none;border:1px solid color-mix(in srgb,var(--splash-text) 18%,transparent);border-radius:14px;color:var(--splash-text);font:inherit;cursor:pointer;transition:border-color .2s}
+.trail-list button:hover{border-color:var(--splash-muted)}
+.trail-list b{font-weight:600;font-size:.92rem;line-height:1.3}
+.trail-list span{font:.72rem var(--mono);color:var(--splash-muted)}
 .sp-art{flex:none;height:clamp(84px,15svh,140px);border-radius:14px;overflow:hidden;position:relative}
 .sp-art .art{position:absolute;inset:0;height:100%!important;margin:0!important;border-radius:0}
 .sp-art .credit{display:none}
@@ -612,7 +623,7 @@ const httpsOnly = u => { const v=String(u??'').trim(); return /^https:\/\//i.tes
 function toStory(x){ const b=bucket(x.category);
   return Object.assign({topic:'design'}, CAT[b], {cat:/^design_/.test(x.category||'')?CAT[b].cat:(x.category||CAT[b].cat), title:x.title, summary:x.summary, facts:Array.isArray(x.key_facts)?x.key_facts.slice(0,3):[],
     impl:x.design_implication, src:x.source_name, url:httpsOnly(x.source_url), date:fmtSrcDate(x.source_date), id:hashId(x.source_url||x.title),
-    visual_type:x.visual_type||'generated', visual_url:httpsOnly(x.visual_url), visual_credit:x.visual_credit, visual_source_url:httpsOnly(x.visual_source_url)}); }
+    tags:Array.isArray(x.tags)?x.tags:[], visual_type:x.visual_type||'generated', visual_url:httpsOnly(x.visual_url), visual_credit:x.visual_credit, visual_source_url:httpsOnly(x.visual_source_url)}); }
 async function loadBriefs(){
   /* Daily files are data/YYYY-MM-DD.json. Probe the last 30 days (no shared index, so review PRs never conflict),
      plus any days listed in the older data/index.json. Quiet days have no file; the rolling feed carries over. */
@@ -646,6 +657,15 @@ const relDay = d => { if(!d) return ''; const t=new Date(), today=Date.UTC(t.get
 const ALL = DAYS.flatMap(d=>d.stories);
 
 const byId = id => ALL.find(s=>s.id===id);
+
+/* ---------- story trails (Dec 2026): stories that share a tag, so readers can connect the dots ----------
+   Phase 1 uses the tags Gemini gives every story. A trail needs at least 3 stories in the loaded days. */
+const TRAIL_MIN = 3;
+const TAG_LABEL = {'agentic-ux':'Agentic UX','conversational-ui':'Conversational UI','embedded-ui':'Embedded UI','generative-ui':'Generative UI','design-ops':'DesignOps'};
+const tagLabel = t => TAG_LABEL[t] || (t.charAt(0).toUpperCase()+t.slice(1)).replace(/-/g,' ').replace(/\b(ui|ux|ai)\b/g,m=>m.toUpperCase());
+const TRAILS = new Map();
+ALL.forEach(s=>s.tags.forEach(t=>{ if(!TRAILS.has(t)) TRAILS.set(t,[]); TRAILS.get(t).push(s); }));
+const trailOf = s => s.tags.filter(t=>(TRAILS.get(t)||[]).length>=TRAIL_MIN).sort((a,b)=>TRAILS.get(b).length-TRAILS.get(a).length)[0] || null;
 
 /* analytics: sends every event to PostHog and Google Analytics 4 when their snippets are on the page; no-op otherwise */
 const track = (event, props={}) => {
@@ -738,13 +758,14 @@ const CHEV_R='<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke
 const CHEV_L='<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>';
 const EXT='<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg>';
 /* horizontal page 2: what happened, from the source, with a link to read the original */
+const trailBtn = s => { const t=trailOf(s); return t ? `<button class="trail" data-trail="${esc(t)}" data-from="${s.id}" aria-label="Trail: ${esc(tagLabel(t))}, ${TRAILS.get(t).length} related stories"><span>Trail: ${esc(tagLabel(t))}</span>${CHEV_R}</button>` : ''; };
 const storyNext = s => s.summary ? `<button class="pnext" data-page="1" aria-label="See what happened">The story${CHEV_R}</button>` : '';
 const storyPage = s => !s.summary ? '' : `
     <div class="pg"><article class="card storypg" aria-label="What happened">
       <div class="sp2" style="--kc:var(--c-${s.k})">
         <div class="pnav"><button class="pback" data-page="0" aria-label="Back to why it matters">${CHEV_L}Back</button></div>
         ${s.visual_type==='none'?'':`<div class="sp-art">${artHTML(s)}</div>`}
-        <span class="mono kick">What happened</span>
+        <div class="kickrow"><span class="mono kick">What happened</span>${trailBtn(s)}</div>
         <h3>${ttl(s)}</h3>
         <p class="full">${esc(s.summary)}</p>
         ${s.facts?.length?`<ul class="facts">${s.facts.map(f=>`<li>${esc(f)}</li>`).join('')}</ul>`:''}
@@ -1064,6 +1085,25 @@ function openShare(st){
     (navigator.clipboard?navigator.clipboard.writeText(full):Promise.reject()).then(()=>{b.lastChild.textContent='Copied';}).catch(()=>{b.lastChild.textContent='Couldn’t copy';});};
   showSearch();
 }
+function openTrail(t, fromId){
+  const all=TRAILS.get(t)||[], list=all.filter(s=>s.id!==fromId).slice(0,5);
+  track('trail_opened',{trail:t, from_story:byId(fromId)?.url});
+  searchEl.querySelector('.sx-body').innerHTML=`<span class="mono" style="color:var(--splash-muted)">Trail</span>
+    <h2>${esc(tagLabel(t))}</h2>
+    <p class="trail-sub">${all.length} stories in the last 30 days. The most recent:</p>
+    <ul class="trail-list">${list.map(s=>`<li><button type="button" data-trail-go="${s.id}" data-trail-name="${esc(t)}"><b>${esc(s.title)}</b><span>${esc(s.dayLabel||s.day)} · ${esc(s.cat)}</span></button></li>`).join('')}</ul>`;
+  showSearch();
+}
+function goToStory(id){
+  const di=DAYS.findIndex(d=>d.stories.some(s=>s.id===id)); if(di<0) return;
+  hideSearch();
+  if(di!==dayIdx||topic!=='all'){ topic='all'; setDay(di); }
+  requestAnimationFrame(()=>{ const i=slides.findIndex(sl=>sl.dataset.id===id); if(i>=0) go(i); });
+}
+document.addEventListener('click',e=>{
+  const tb=e.target.closest('[data-trail]'); if(tb){ openTrail(tb.dataset.trail, tb.dataset.from); return; }
+  const tg=e.target.closest('[data-trail-go]'); if(tg){ track('trail_story_opened',{trail:tg.dataset.trailName, story_url:byId(tg.dataset.trailGo)?.url}); goToStory(tg.dataset.trailGo); }
+});
 function showSearch(){searchEl.hidden=false;requestAnimationFrame(()=>searchEl.classList.add('open'));searchEl.inert=false;}
 function hideSearch(){searchEl.classList.remove('open');setTimeout(()=>{searchEl.hidden=true},reduce?0:350);}
 document.addEventListener('click',e=>{
