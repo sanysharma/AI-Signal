@@ -1,0 +1,600 @@
+{
+  "date": "2026-12-14",
+  "engine_version": "editorial-v1",
+  "status": "draft",
+  "stories": [
+    {
+      "id": "2026-12-14-google-launches-free-gemini-agent-with-continuous-proactive-",
+      "status": "draft",
+      "category": "design_trends",
+      "tags": [
+        "agentic-ux",
+        "conversational-ui"
+      ],
+      "title": "Google launches free Gemini Agent with continuous proactive assistance",
+      "summary": "Google launched Gemini Agent, a free assistant that lives in an ongoing thread and initiates tasks proactively. The release is currently available to users in the United States, Canada, Australia, and South Korea.",
+      "key_facts": [
+        "Free assistant operating within a continuous conversational thread",
+        "Initiates proactive outreach before user prompts are submitted",
+        "Available in the United States, Canada, Australia, and South Korea"
+      ],
+      "design_implication": "Conversational UI has long meant waiting for user input. When an agent proactively initiates actions inside a single persistent thread, interfaces shift from reactive chat boxes to attention management. Review notification boundaries and design explicit interruption rules so ambient agent outreach informs without overwhelming user workflows.",
+      "implication_lens": "pattern",
+      "visual_need": "illustrate",
+      "source_name": "Wired (AI)",
+      "source_url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+      "source_date": "2026-12-14",
+      "evidence": [
+        {
+          "claim": "Gemini Agent is free, persistent in a single thread, and proactively contacts users.",
+          "quote": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask"
+        },
+        {
+          "claim": "The agent is rolling out across four initial countries.",
+          "quote": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea."
+        }
+      ],
+      "scores": {
+        "relevance": 3,
+        "novelty": 3,
+        "concreteness": 2,
+        "source_quality": 2,
+        "design_leverage": 3,
+        "total": 13
+      },
+      "related_sources": [
+        "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+        "https://www.theverge.com/tech/1055733/google-gemini-ai-agent"
+      ],
+      "source_tier": 2,
+      "word_count": 88,
+      "discovered_date": "2026-12-14",
+      "visual_type": "generated",
+      "visual_url": null,
+      "visual_credit": "Illustration: AI Signal",
+      "visual_source_url": null,
+      "visual_license": "original"
+    },
+    {
+      "id": "2026-12-14-vercel-agent-automates-stale-feature-flag-cleanup-via-pull-r",
+      "status": "draft",
+      "category": "design_tools",
+      "tags": [
+        "agents-in-tools",
+        "code-prototyping",
+        "design-ops"
+      ],
+      "title": "Vercel Agent automates stale feature flag cleanup via pull requests",
+      "summary": "Vercel updated its CLI and dashboard to let Vercel Agent locate rolled-out feature flags and automatically open pull requests that remove stale flag logic from code repositories.",
+      "key_facts": [
+        "Scans codebases to list stale, fully rolled-out feature flags",
+        "Vercel Agent generates pull requests removing obsolete flag code",
+        "Triggered directly from dashboard pages or the command line"
+      ],
+      "design_implication": "Feature flag management usually leaves dormant code branches cluttering interfaces and complicating component states. With an agent identifying obsolete flags and opening cleanup pull requests, product surfaces stay synchronized with shipped production code. Audit active feature flags today and attach clear retirement milestones so automated agents can safely deprecate legacy toggles.",
+      "implication_lens": "workflow",
+      "visual_need": "none",
+      "source_name": "Vercel Blog",
+      "source_url": "https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags",
+      "source_date": "2026-12-14",
+      "evidence": [
+        {
+          "claim": "Vercel Agent creates pull requests to eliminate rolled-out feature flags.",
+          "quote": "can now clean up rolled-out flags by opening a pull request that removes the flag from your code.Vercel Agent"
+        },
+        {
+          "claim": "Users can run checks and trigger cleanups via CLI or the dashboard.",
+          "quote": "Then run to check whether a flag is ready to remove, and add to have Vercel Agent open the pull request... You can also start a cleanup from the flag page in the da"
+        }
+      ],
+      "scores": {
+        "relevance": 2,
+        "novelty": 2,
+        "concreteness": 3,
+        "source_quality": 3,
+        "design_leverage": 2,
+        "total": 12
+      },
+      "related_sources": [],
+      "source_tier": 1,
+      "word_count": 88,
+      "discovered_date": "2026-12-14",
+      "visual_type": "source_image",
+      "visual_url": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/1SuKbf2O7nqfZHTALxEW2H/a4f6a1585be7f64a51b04eae2be001c4/vercel_flags_cleanup_6.png",
+      "visual_credit": "Image: Vercel",
+      "visual_source_url": "https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags",
+      "visual_license": "official_with_credit"
+    }
+  ],
+  "review": {
+    "model": "gemini-3.8-flash",
+    "candidates_reviewed": 87,
+    "held": [
+      {
+        "source_url": "https://arxiv.org/abs/2612.17367",
+        "reason": "pattern_watch"
+      },
+      {
+        "source_url": "https://vercel.com/changelog/request-vercel-connect-connectors-for-approval",
+        "reason": "awaiting_ga"
+      }
+    ],
+    "consolidated": [
+      {
+        "source_url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+        "reason": "duplicate"
+      },
+      {
+        "source_url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+        "reason": "duplicate"
+      }
+    ],
+    "rejected": [
+      {
+        "source_url": "https://www.figma.com/blog/how-leaders-are-approaching-ai-adoption-that-endures/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://www.figma.com/blog/australia-team-collaboration-ai-adoption/",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://openai.com/index/norad-tracks-santa-2026",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://openai.com/index/investing-in-san-francisco-housing",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://openai.com/index/honoring-human-rights-defenders",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://openai.com/policies/au-privacy-information",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/unified-framework-probability-estimation",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/knack-sample-efficient-learning",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/astra-bench",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/persistent-awareness-external-memory",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/rubrics-privileged-information",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/core-contextual-representations",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://vercel.com/changelog/two-factor-authentication-required-for-all-vercel-accounts-by-january-20-2027",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://vercel.com/changelog/vercel-passport-python",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.nngroup.com/articles/ai-ux-getting-started/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://www.nngroup.com/articles/top-guides-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.nngroup.com/training/march/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-full/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arxiv.org/abs/2612.17355",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arxiv.org/abs/2612.17360",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arxiv.org/abs/2612.17383",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arxiv.org/abs/2612.17384",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-form-follows-prompt-breaking-the-rules-e595bf902aa5?source=rss----138adf9c44c---4",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://uxdesign.cc/how-to-lose-a-streak-of-loyal-users-13c01c2a93e9?source=rss----138adf9c44c---4",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://uxdesign.cc/every-blocker-is-a-tool-you-havent-built-yet-b29b12b7e5bb?source=rss----138adf9c44c---4",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://uxdesign.cc/how-learning-about-code-changed-the-way-i-design-with-ai-30031194c958?source=rss----138adf9c44c---4",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://uxdesign.cc/an-ever-sharper-tool-e995d832a72b?source=rss----138adf9c44c---4",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://uxdesign.cc/ai-wont-tell-you-what-you-need-to-hear-your-idea-sucks-4266997980ca?source=rss----138adf9c44c---4",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/own-page",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/doc2doodle",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/lumier",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/brandy-6",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/instinct-3",
+        "reason": "needs_primary_source"
+      }
+    ],
+    "patterns": [
+      {
+        "id": "proactive-ambient-agents",
+        "name": "Proactive Ambient Agents in Continuous Threads",
+        "description": "Assistants are transitioning from turn-based chat interfaces to persistent background agents that proactively interrupt users with suggestions and task updates.",
+        "source_urls": [
+          "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+          "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+        ],
+        "confidence": "established"
+      }
+    ],
+    "feed_health": [
+      {
+        "source": "Figma Blog",
+        "ok": true,
+        "items": 786,
+        "fresh": 5
+      },
+      {
+        "source": "OpenAI News",
+        "ok": true,
+        "items": 1460,
+        "fresh": 6
+      },
+      {
+        "source": "Google DeepMind Blog",
+        "ok": false,
+        "error": "Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
+      },
+      {
+        "source": "Google AI Blog",
+        "ok": true,
+        "items": 20,
+        "fresh": 6
+      },
+      {
+        "source": "Microsoft Design",
+        "ok": true,
+        "items": 10,
+        "fresh": 0
+      },
+      {
+        "source": "Microsoft Research Blog",
+        "ok": true,
+        "items": 10,
+        "fresh": 2
+      },
+      {
+        "source": "Apple Machine Learning Research",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "GitHub Blog",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "Vercel Blog",
+        "ok": true,
+        "items": 100,
+        "fresh": 6
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "ok": true,
+        "items": 20,
+        "fresh": 6
+      },
+      {
+        "source": "arXiv cs.HC",
+        "ok": true,
+        "items": 50,
+        "fresh": 5
+      },
+      {
+        "source": "MIT Technology Review",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "The Verge (AI)",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "TechCrunch (AI)",
+        "ok": true,
+        "items": 20,
+        "fresh": 6
+      },
+      {
+        "source": "Wired (AI)",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "Design Week",
+        "ok": false,
+        "error": "Status code 403"
+      },
+      {
+        "source": "Smashing Magazine",
+        "ok": true,
+        "items": 40,
+        "fresh": 4
+      },
+      {
+        "source": "Ars Technica",
+        "ok": true,
+        "items": 20,
+        "fresh": 6
+      },
+      {
+        "source": "UX Collective",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "Product Hunt",
+        "ok": true,
+        "items": 50,
+        "fresh": 5
+      }
+    ],
+    "visual_log": [
+      {
+        "story": "2026-12-14-google-launches-free-gemini-agent-with-continuous-proactive-",
+        "title": "Google launches free Gemini Agent with continuous proactive assistance",
+        "source": "Wired (AI)",
+        "reason": "source policy is \"never\""
+      }
+    ]
+  }
+}
