@@ -467,6 +467,21 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 .srcmeta b{color:var(--text);font-weight:600}
 .readsrc{align-self:flex-start;text-decoration:none}
 .sp2 .fine{margin-top:-4px}
+.kickrow{display:flex;align-items:center;justify-content:space-between;gap:12px;min-width:0}
+.trail{display:inline-flex;align-items:center;gap:4px;min-width:0;max-width:62%;padding:13px 0;margin:-13px 0;background:none;border:0;color:var(--kc,var(--accent));font:inherit;font-size:.78rem;font-weight:600;cursor:pointer}
+.trail span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.trail svg{flex:none}
+#stack-view{display:flex;flex-direction:column}
+#stack-view .stack{flex:1;height:auto;min-height:0}
+.trailbar{display:flex;align-items:center;gap:8px;width:100%;max-width:560px;min-height:34px;margin:0 auto;padding:0 16px;border-bottom:1px solid var(--line);font-size:.86rem;color:var(--text)}
+.trailbar .mono{font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.trailbar b{font-weight:600;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.trail-n{color:var(--muted);white-space:nowrap}
+.trail-x{margin-left:auto;display:inline-flex;align-items:center;gap:6px;padding:12px 2px;margin-top:-5px;margin-bottom:-5px;position:relative;z-index:1;background:none;border:0;color:var(--text);font:inherit;font-weight:600;cursor:pointer}
+.trailend{justify-content:center;align-items:flex-start;gap:14px;padding:28px}
+.trailend h2{font-family:var(--display);font-weight:600;font-size:1.7rem;letter-spacing:-.025em;line-height:1.1;margin:0}
+.trailend p{margin:0;color:var(--muted)}
+.trail:hover{text-decoration:underline;text-underline-offset:3px}
 .sp-art{flex:none;height:clamp(84px,15svh,140px);border-radius:14px;overflow:hidden;position:relative}
 .sp-art .art{position:absolute;inset:0;height:100%!important;margin:0!important;border-radius:0}
 .sp-art .credit{display:none}
@@ -522,7 +537,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
     <button class="sharepill" data-share-app><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7M16 6l-4-4-4 4M12 2v13"/></svg>Share</button>
   </div>
   <main class="view">
-    <section id="stack-view"><div class="stack" id="stack"></div><div class="hint" id="hint" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg><span id="hint-txt">Swipe up for the next story</span></div></section>
+    <section id="stack-view"><div class="trailbar" id="trailbar" hidden><span class="mono">Trail</span><b id="trail-name"></b><span id="trail-n" class="trail-n"></span><button type="button" class="trail-x" data-trail-close aria-label="Close trail and go back">Close<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="stack" id="stack"></div><div class="hint" id="hint" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg><span id="hint-txt">Swipe up for the next story</span></div></section>
     <section id="learn-view" class="off"><div class="learn"><div class="lwrap">
       <div class="lhero">
         <span class="mono" style="color:var(--accent)">Learn</span>
@@ -612,7 +627,7 @@ const httpsOnly = u => { const v=String(u??'').trim(); return /^https:\/\//i.tes
 function toStory(x){ const b=bucket(x.category);
   return Object.assign({topic:'design'}, CAT[b], {cat:/^design_/.test(x.category||'')?CAT[b].cat:(x.category||CAT[b].cat), title:x.title, summary:x.summary, facts:Array.isArray(x.key_facts)?x.key_facts.slice(0,3):[],
     impl:x.design_implication, src:x.source_name, url:httpsOnly(x.source_url), date:fmtSrcDate(x.source_date), id:hashId(x.source_url||x.title),
-    visual_type:x.visual_type||'generated', visual_url:httpsOnly(x.visual_url), visual_credit:x.visual_credit, visual_source_url:httpsOnly(x.visual_source_url)}); }
+    tags:Array.isArray(x.tags)?x.tags:[], visual_type:x.visual_type||'generated', visual_url:httpsOnly(x.visual_url), visual_credit:x.visual_credit, visual_source_url:httpsOnly(x.visual_source_url)}); }
 async function loadBriefs(){
   /* Daily files are data/YYYY-MM-DD.json. Probe the last 30 days (no shared index, so review PRs never conflict),
      plus any days listed in the older data/index.json. Quiet days have no file; the rolling feed carries over. */
@@ -646,6 +661,15 @@ const relDay = d => { if(!d) return ''; const t=new Date(), today=Date.UTC(t.get
 const ALL = DAYS.flatMap(d=>d.stories);
 
 const byId = id => ALL.find(s=>s.id===id);
+
+/* ---------- story trails (Dec 2026): stories that share a tag, so readers can connect the dots ----------
+   Phase 1 uses the tags Gemini gives every story. A trail needs at least 3 stories in the loaded days. */
+const TRAIL_MIN = 3;
+const TAG_LABEL = {'agentic-ux':'Agentic UX','conversational-ui':'Conversational UI','embedded-ui':'Embedded UI','generative-ui':'Generative UI','design-ops':'DesignOps'};
+const tagLabel = t => TAG_LABEL[t] || (t.charAt(0).toUpperCase()+t.slice(1)).replace(/-/g,' ').replace(/\b(ui|ux|ai)\b/g,m=>m.toUpperCase());
+const TRAILS = new Map();
+ALL.forEach(s=>s.tags.forEach(t=>{ if(!TRAILS.has(t)) TRAILS.set(t,[]); TRAILS.get(t).push(s); }));
+const trailOf = s => s.tags.filter(t=>(TRAILS.get(t)||[]).length>=TRAIL_MIN).sort((a,b)=>TRAILS.get(b).length-TRAILS.get(a).length)[0] || null;
 
 /* analytics: sends every event to PostHog and Google Analytics 4 when their snippets are on the page; no-op otherwise */
 const track = (event, props={}) => {
@@ -709,11 +733,11 @@ function illo(s){
 
 const ICON_SHARE='<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7M16 6l-4-4-4 4M12 2v13"/></svg>';
 /* ---------- state ---------- */
-let dayIdx=0, topic='all';
+let dayIdx=0, topic='all', trail=null; /* while a trail is open: {tag, fromDay, fromId (where to return), exclude (story it was opened from), seen} */
 const read=new Set(jget('ain-read',[])), saved=new Set(jget('ain-saved',[]));
 const readBefore=new Set(read); /* stories read on earlier visits get a quiet “Read” tag */
 const feedOpen=()=>{ const sp=document.getElementById('splash'); return !sp || sp.hidden || sp.classList.contains('leave'); };
-const current = () => DAYS[dayIdx].stories.filter(s=>topic==='all'||s.topic===topic);
+const current = () => trail ? (TRAILS.get(trail.tag)||[]).filter(s=>s.id!==trail.exclude) : DAYS[dayIdx].stories.filter(s=>topic==='all'||s.topic===topic);
 const topicCount = t => DAYS[dayIdx].stories.filter(s=>t==='all'||s.topic===t).length;
 
 /* streak: consecutive days with a visit, stored per browser */
@@ -738,13 +762,14 @@ const CHEV_R='<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke
 const CHEV_L='<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>';
 const EXT='<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg>';
 /* horizontal page 2: what happened, from the source, with a link to read the original */
+const trailBtn = s => { const t=trailOf(s); return t ? `<button class="trail" data-trail="${esc(t)}" data-from="${s.id}" aria-label="Trail: ${esc(tagLabel(t))}, ${TRAILS.get(t).length} related stories"><span>Trail: ${esc(tagLabel(t))}</span>${CHEV_R}</button>` : ''; };
 const storyNext = s => s.summary ? `<button class="pnext" data-page="1" aria-label="See what happened">The story${CHEV_R}</button>` : '';
 const storyPage = s => !s.summary ? '' : `
     <div class="pg"><article class="card storypg" aria-label="What happened">
       <div class="sp2" style="--kc:var(--c-${s.k})">
         <div class="pnav"><button class="pback" data-page="0" aria-label="Back to why it matters">${CHEV_L}Back</button></div>
         ${s.visual_type==='none'?'':`<div class="sp-art">${artHTML(s)}</div>`}
-        <span class="mono kick">What happened</span>
+        <div class="kickrow"><span class="mono kick">What happened</span>${trailBtn(s)}</div>
         <h3>${ttl(s)}</h3>
         <p class="full">${esc(s.summary)}</p>
         ${s.facts?.length?`<ul class="facts">${s.facts.map(f=>`<li>${esc(f)}</li>`).join('')}</ul>`:''}
@@ -868,13 +893,16 @@ function renderStack(){
         <div class="cfoot">${actions(s)}</div>
       </div>
     </article></div>${storyPage(s)}
-  </div></div>`).join('') + `<div class="slide" data-end="1"><article class="card endcard">${retainHTML()}</article></div>`;
+  </div></div>`).join('') + (trail
+    ? `<div class="slide" data-end="1"><article class="card endcard trailend"><span class="mono kick">End of trail</span><h2>${esc(tagLabel(trail.tag))}</h2><p>You've seen the latest ${n} related ${n===1?'story':'stories'}.</p><button type="button" class="btn" data-trail-close>Back to the brief</button></article></div>`
+    : `<div class="slide" data-end="1"><article class="card endcard">${retainHTML()}</article></div>`);
   slides=[...stack.querySelectorAll('.slide')];
   io?.disconnect();
   io=new IntersectionObserver(es=>es.forEach(e=>{
     const id=e.target.dataset.id;
     e.target.classList.toggle('away', !e.isIntersecting);
-    if(e.isIntersecting && e.target.dataset.end && !briefDone){ briefDone=true; track('brief_completed',{brief:DAYS[dayIdx].iso, stories:current().length}); }
+    if(e.isIntersecting && id && trail) trail.seen.add(id);
+    if(e.isIntersecting && e.target.dataset.end && !briefDone && !trail){ briefDone=true; track('brief_completed',{brief:DAYS[dayIdx].iso, stories:current().length}); }
     if(e.isIntersecting && id && feedOpen()){ const st=byId(id), pos=current().findIndex(x=>x.id===id)+1; if(document.getElementById('splash').hidden) track('story_viewed',{story_url:st?.url, title:st?.title, category:st?.cat, position:pos, brief:DAYS[dayIdx].iso}); markRead(id); }
     if(e.isIntersecting && e.target!==slides[0]) endNudge();
   }),{root:stack,threshold:.6});
@@ -1064,6 +1092,28 @@ function openShare(st){
     (navigator.clipboard?navigator.clipboard.writeText(full):Promise.reject()).then(()=>{b.lastChild.textContent='Copied';}).catch(()=>{b.lastChild.textContent='Couldn’t copy';});};
   showSearch();
 }
+function openTrail(t, fromId){
+  const origin = trail ? {fromDay:trail.fromDay, fromId:trail.fromId} : {fromDay:dayIdx, fromId}; /* hopping trails keeps the way back to the brief */
+  trail={tag:t, ...origin, exclude:fromId, seen:new Set()};
+  track('trail_opened',{trail:t, from_story:byId(fromId)?.url, stories:current().length});
+  document.getElementById('trail-name').textContent=tagLabel(t);
+  document.getElementById('trail-n').textContent=`· ${current().length} ${current().length===1?'story':'stories'}`;
+  document.getElementById('trailbar').hidden=false;
+  renderStack();
+}
+function closeTrail(){
+  if(!trail) return;
+  const {fromDay, fromId, tag, seen}=trail; trail=null;
+  track('trail_closed',{trail:tag, viewed:seen.size});
+  document.getElementById('trailbar').hidden=true;
+  dayIdx=fromDay; renderAll();
+  requestAnimationFrame(()=>{ const i=slides.findIndex(sl=>sl.dataset.id===fromId); if(i>=0) slides[i].scrollIntoView({behavior:'auto'}); });
+}
+document.addEventListener('click',e=>{
+  const tb=e.target.closest('[data-trail]'); if(tb){ openTrail(tb.dataset.trail, tb.dataset.from); return; }
+  if(e.target.closest('[data-trail-close]')) closeTrail();
+});
+addEventListener('keydown',e=>{ if(e.key==='Escape' && trail && searchEl.hidden) closeTrail(); });
 function showSearch(){searchEl.hidden=false;requestAnimationFrame(()=>searchEl.classList.add('open'));searchEl.inert=false;}
 function hideSearch(){searchEl.classList.remove('open');setTimeout(()=>{searchEl.hidden=true},reduce?0:350);}
 document.addEventListener('click',e=>{
