@@ -1,0 +1,678 @@
+{
+  "date": "2026-12-18",
+  "engine_version": "editorial-v1",
+  "status": "draft",
+  "stories": [
+    {
+      "id": "2026-12-18-agent-plugins-1-1-brings-portable-hooks-to-coding-and-design",
+      "status": "draft",
+      "category": "design_tools",
+      "tags": [
+        "agents-in-tools",
+        "code-prototyping"
+      ],
+      "title": "Agent Plugins 1.1 brings portable hooks to coding and design agents",
+      "summary": "Vercel announced Agent Plugins 1.1, introducing portable hooks that package alongside skills and MCP servers. The update automates context injection and checks across ChatGPT, Codex, GitHub Copilot, Google Antigravity, Grok Build, and Kiro.",
+      "key_facts": [
+        "Bundles hooks alongside skills and Model Context Protocol server configurations.",
+        "Supported across ChatGPT, Codex, GitHub Copilot, Grok Build, Antigravity, and Kiro."
+      ],
+      "design_implication": "Designers building agent extensions often struggle to enforce company standards across fragmented coding environments. By bundling portable lifecycle hooks with tools and context, verification steps can execute automatically regardless of the editor in use. Start packaging design token validations and contextual design system rules directly into agent plugins to catch interface deviations before pull requests.",
+      "implication_lens": "workflow",
+      "visual_need": "illustrate",
+      "source_name": "Vercel Blog",
+      "source_url": "https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents",
+      "source_date": "2026-12-16T21:00:00.000Z",
+      "evidence": [
+        {
+          "claim": "Agent Plugins 1.1 introduces portable hooks that run checks and supply context across clients.",
+          "quote": "1.1 is now available, bringing portable hooks to agents. Plugin authors can package hooks alongside skills and MCP server configurations to run checks, supply context, and automate steps across compatible clients."
+        }
+      ],
+      "scores": {
+        "relevance": 2,
+        "novelty": 3,
+        "concreteness": 3,
+        "source_quality": 3,
+        "design_leverage": 2,
+        "total": 13
+      },
+      "source_tier": 1,
+      "word_count": 99,
+      "discovered_date": "2026-12-18",
+      "visual_type": "source_image",
+      "visual_url": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/6BqNoY3b1vQhGEMxHvCkC2/99293864fd92289c81acca336a7a802b/agent-plugins-1-1-brings-portable-hooks-to-agents.png",
+      "visual_credit": "Image: Vercel",
+      "visual_source_url": "https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents",
+      "visual_license": "official_with_credit"
+    },
+    {
+      "id": "2026-12-18-apple-introduces-photopeel-to-decompose-images-into-editable",
+      "status": "draft",
+      "category": "design_tools",
+      "tags": [
+        "generative-media",
+        "design-tools"
+      ],
+      "title": "Apple introduces PhotoPeel to decompose images into editable layers",
+      "summary": "Apple researchers introduced PhotoPeel, a method that decomposes single images into editable RGBA foreground layers and a background image without requiring specialized RGBA-VAE training or separate alpha decoders.",
+      "key_facts": [
+        "Extracts editable RGBA foreground layers and background images from single photos.",
+        "Adapts diffusion models without separate RGBA-VAE or alpha decoder training stages."
+      ],
+      "design_implication": "Raster generative graphics traditionally force visual designers into tedious manual masking when adjusting layouts. Decomposing images directly into editable RGBA foreground and background layers enables nondestructive asset manipulation directly on a canvas. Try testing layered diffusion pipelines in UI asset exploration to evaluate whether automated separation preserves transparent edge fidelity on complex brand imagery.",
+      "implication_lens": "capability",
+      "visual_need": "illustrate",
+      "source_name": "Apple Machine Learning Research",
+      "source_url": "https://machinelearning.apple.com/research/photopeel-layer-decomposition",
+      "source_date": "2026-12-16T00:00:00.000Z",
+      "evidence": [
+        {
+          "claim": "PhotoPeel decomposes single images into editable RGBA foreground layers.",
+          "quote": "Image layer decomposition converts an image into editable RGBA foreground layers and a background image."
+        },
+        {
+          "claim": "The framework bypasses separate RGBA-VAE training stages.",
+          "quote": "Most decomposition methods therefore train a specialized RGBA-VAE or an additional alpha decoder, which adds a separate training stage before adapting the diffusion backbone. We introduce PhotoPeel, which adapt"
+        }
+      ],
+      "scores": {
+        "relevance": 2,
+        "novelty": 3,
+        "concreteness": 2,
+        "source_quality": 3,
+        "design_leverage": 2,
+        "total": 12
+      },
+      "source_tier": 1,
+      "word_count": 91,
+      "discovered_date": "2026-12-18",
+      "visual_type": "generated",
+      "visual_url": null,
+      "visual_credit": "Illustration: AI Signal",
+      "visual_source_url": null,
+      "visual_license": "original"
+    },
+    {
+      "id": "2026-12-18-claude-quick-write-introduces-direct-voice-dictation-into-de",
+      "status": "draft",
+      "category": "design_trends",
+      "tags": [
+        "conversational-ui",
+        "embedded-ui"
+      ],
+      "title": "Claude quick write introduces direct voice dictation into desktop apps",
+      "summary": "Anthropic introduced a quick write beta feature in the Claude desktop app for Windows, Mac, and Linux. Users click any external text field and hold a keyboard shortcut to dictate text directly without copying between windows.",
+      "key_facts": [
+        "Available in beta on Windows, Mac, and Linux Claude desktop apps.",
+        "Requires enabling quick write in settings and holding a keyboard shortcut."
+      ],
+      "design_implication": "When drafting in separate windows, users constantly toggle between external AI chats and primary text inputs. Injecting synthesized text straight into cursor focus turns dictation into an ambient OS utility, collapsing the gap between AI generation and existing interfaces. Audit input forms for unexpected streaming inputs and add keyboard shortcuts for swift mid-sentence corrections.",
+      "implication_lens": "pattern",
+      "visual_need": "illustrate",
+      "source_name": "The Verge (AI)",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "source_date": "2026-12-17T18:12:25.000Z",
+      "evidence": [
+        {
+          "claim": "Claude quick write allows dictation straight into external application text fields.",
+          "quote": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app."
+        }
+      ],
+      "scores": {
+        "relevance": 2,
+        "novelty": 2,
+        "concreteness": 3,
+        "source_quality": 2,
+        "design_leverage": 2,
+        "total": 11
+      },
+      "source_tier": 2,
+      "word_count": 100,
+      "discovered_date": "2026-12-18",
+      "visual_type": "generated",
+      "visual_url": null,
+      "visual_credit": "Illustration: AI Signal",
+      "visual_source_url": null,
+      "visual_license": "original"
+    }
+  ],
+  "review": {
+    "model": "gemini-3.8-flash",
+    "candidates_reviewed": 95,
+    "held": [
+      {
+        "source_url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+        "reason": "unsupported_claim"
+      },
+      {
+        "source_url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+        "reason": "unsupported_claim"
+      },
+      {
+        "source_url": "https://uxdesign.cc/the-jigglenomics-of-gta-vi-9a09623f65a4?source=rss----138adf9c44c---4",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://uxdesign.cc/the-safe-ai-choice-means-paying-a-premium-to-fall-behind-e933231a3cce?source=rss----138adf9c44c---4",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://uxdesign.cc/keeping-a-conversation-honest-1b4a7708dd29?source=rss----138adf9c44c---4",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://uxdesign.cc/ai-made-our-prototypes-look-finished-before-anyone-decided-anything-32cb185a1139?source=rss----138adf9c44c---4",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://uxdesign.cc/ai-isnt-to-blame-the-people-who-own-it-are-919b53be234f?source=rss----138adf9c44c---4",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://uxdesign.cc/how-a-40-year-old-design-solution-can-help-a-new-ai-problem-c15fd3f0965f?source=rss----138adf9c44c---4",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/stackblaze",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/spitball",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/vaultite",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/ichi-go",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/radiq",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/suzu-transcribe",
+        "reason": "needs_primary_source"
+      }
+    ],
+    "consolidated": [
+      {
+        "source_url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+        "reason": "duplicate"
+      }
+    ],
+    "rejected": [
+      {
+        "source_url": "https://www.figma.com/blog/how-we-built-a-data-ecosystem-for-ai-agents/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.figma.com/blog/how-we-brought-code-to-the-figma-platform/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.figma.com/blog/how-leaders-are-approaching-ai-adoption-that-endures/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://openai.com/index/global-post-election-report/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://openai.com/business/customer-stories/perfectted",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://openai.com/index/the-judgement-bubble",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://openai.com/index/dynamic-weird-machine-programming",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/relevance-gated-personalization",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/unified-framework-probability-estimation",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/knack-sample-efficient-learning",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/astra-bench",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://vercel.com/changelog/muse-realtime-voice-1-0-now-available-on-ai-gateway",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://vercel.com/changelog/mistral-5-flash-and-nano-now-available-on-ai-gateway",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://vercel.com/changelog/vercel-flags-now-shows-sdk-key-usage",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://www.nngroup.com/articles/top-guides-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.nngroup.com/articles/ai-ux-getting-started/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.nngroup.com/training/march/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://arxiv.org/abs/2612.27242",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arxiv.org/abs/2612.27247",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arxiv.org/abs/2612.27256",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arxiv.org/abs/2612.27274",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arxiv.org/abs/2612.27290",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+        "reason": "out_of_scope"
+      }
+    ],
+    "patterns": [
+      {
+        "id": "cross-tool-agent-protocols",
+        "name": "Cross-Tool Agent Protocols and Hooks",
+        "description": "Tool platforms and developer environments are establishing shared protocols and portable hooks to unify agent context, skills, and enforcement across disparate design and coding surfaces.",
+        "source_urls": [
+          "https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents",
+          "https://www.figma.com/blog/workflow-lab-mcp/",
+          "https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/"
+        ],
+        "confidence": "emerging"
+      },
+      {
+        "id": "os-level-ambient-agents",
+        "name": "OS-Level Desktop AI Integration",
+        "description": "Frontier AI providers are integrating assistants directly into desktop operating systems to interact with system inputs, screen context, and external application interfaces.",
+        "source_urls": [
+          "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+          "https://openai.com/index/meet-skydive",
+          "https://www.theverge.com/tech/1037902/google-gemini-macos-ai-computer-use"
+        ],
+        "confidence": "established"
+      }
+    ],
+    "feed_health": [
+      {
+        "source": "Figma Blog",
+        "ok": true,
+        "items": 791,
+        "fresh": 6
+      },
+      {
+        "source": "OpenAI News",
+        "ok": true,
+        "items": 1474,
+        "fresh": 6
+      },
+      {
+        "source": "Google DeepMind Blog",
+        "ok": true,
+        "items": 100,
+        "fresh": 6
+      },
+      {
+        "source": "Google AI Blog",
+        "ok": true,
+        "items": 20,
+        "fresh": 6
+      },
+      {
+        "source": "Microsoft Design",
+        "ok": true,
+        "items": 10,
+        "fresh": 0
+      },
+      {
+        "source": "Microsoft Research Blog",
+        "ok": true,
+        "items": 10,
+        "fresh": 2
+      },
+      {
+        "source": "Apple Machine Learning Research",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "GitHub Blog",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "Vercel Blog",
+        "ok": true,
+        "items": 100,
+        "fresh": 6
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "ok": true,
+        "items": 20,
+        "fresh": 5
+      },
+      {
+        "source": "arXiv cs.HC",
+        "ok": true,
+        "items": 42,
+        "fresh": 5
+      },
+      {
+        "source": "MIT Technology Review",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "The Verge (AI)",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "TechCrunch (AI)",
+        "ok": true,
+        "items": 20,
+        "fresh": 6
+      },
+      {
+        "source": "Wired (AI)",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "Design Week",
+        "ok": false,
+        "error": "Status code 403"
+      },
+      {
+        "source": "Smashing Magazine",
+        "ok": true,
+        "items": 40,
+        "fresh": 5
+      },
+      {
+        "source": "Ars Technica",
+        "ok": true,
+        "items": 20,
+        "fresh": 5
+      },
+      {
+        "source": "UX Collective",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "Product Hunt",
+        "ok": true,
+        "items": 50,
+        "fresh": 6
+      }
+    ],
+    "visual_log": [
+      {
+        "story": "2026-12-18-apple-introduces-photopeel-to-decompose-images-into-editable",
+        "title": "Apple introduces PhotoPeel to decompose images into editable layers",
+        "source": "Apple Machine Learning Research",
+        "reason": "image host not allowed (mlr.cdn-apple.com). If this is the company's own image server, add \"cdn-apple.com\" to image_hosts for Apple Machine Learning Research in sources.json",
+        "image": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png"
+      },
+      {
+        "story": "2026-12-18-claude-quick-write-introduces-direct-voice-dictation-into-de",
+        "title": "Claude quick write introduces direct voice dictation into desktop apps",
+        "source": "The Verge (AI)",
+        "reason": "source policy is \"never\""
+      }
+    ]
+  }
+}
