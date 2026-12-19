@@ -1,0 +1,657 @@
+{
+  "date": "2026-12-19",
+  "engine_version": "editorial-v1",
+  "status": "draft",
+  "stories": [
+    {
+      "id": "2026-12-19-openai-details-intelligent-ui-architecture-powering-dynamic-",
+      "status": "draft",
+      "category": "design_trends",
+      "tags": [
+        "generative-ui",
+        "conversational-ui"
+      ],
+      "title": "OpenAI details Intelligent UI architecture powering dynamic interfaces in ChatGPT",
+      "summary": "OpenAI detailed the technical architecture behind Intelligent UI in ChatGPT. The system uses a dedicated response format, a server-side compiler, a client runtime, and platform-native renderers to generate interactive user interfaces within chat.",
+      "key_facts": [
+        "Uses server-side compilers paired with platform-native client renderers",
+        "Introduces a new response format for conversational interfaces",
+        "Runs directly within ChatGPT as dynamic interface elements"
+      ],
+      "design_implication": "When designing conversational products, interfaces often collapse into plain text responses. With dynamic server-side compilers and native client runtimes rendering component trees on demand, conversations shift from static chat bubbles to interactive widgets tailored to immediate intent. Audit existing chat flows for structured tasks and map where static text should yield to interactive forms or actionable controls.",
+      "implication_lens": "pattern",
+      "visual_need": "illustrate",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source_date": "2026-12-18",
+      "evidence": [
+        {
+          "claim": "OpenAI built Intelligent UI using a compiler, runtime, and native renderers",
+          "quote": "built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers"
+        }
+      ],
+      "scores": {
+        "relevance": 3,
+        "novelty": 3,
+        "concreteness": 3,
+        "source_quality": 3,
+        "design_leverage": 3,
+        "total": 15
+      },
+      "source_tier": 1,
+      "word_count": 100,
+      "discovered_date": "2026-12-19",
+      "visual_type": "generated",
+      "visual_url": null,
+      "visual_credit": "Illustration: AI Signal",
+      "visual_source_url": null,
+      "visual_license": "original"
+    },
+    {
+      "id": "2026-12-19-vercel-sandbox-adds-native-android-16-support-with-browser-s",
+      "status": "draft",
+      "category": "design_tools",
+      "tags": [
+        "code-prototyping",
+        "agents-in-tools"
+      ],
+      "title": "Vercel Sandbox adds native Android 16 support with browser streaming",
+      "summary": "Vercel Labs released a public sandbox image supporting Android 16 on native arm64 architecture. The environment streams the device screen directly to browsers via screen-relay and supports ADB for automated tapping, swiping, and screenshots.",
+      "key_facts": [
+        "Runs Android 16 natively on arm64 Vercel Sandboxes",
+        "Streams screens directly to browsers for mouse and keyboard control",
+        "Includes ADB for automated agent taps, swipes, and captures"
+      ],
+      "design_implication": "Prototyping mobile software for autonomous agents usually requires tethered physical devices or slow local emulators. Running cloud-hosted mobile environments with direct browser streaming and programmatic tap controls allows teams to test interactive agent workflows and mobile UI behaviors instantly in shared web links. Set up an ephemeral sandbox run to audit how agentic tools navigate mobile touch targets and permission prompts.",
+      "implication_lens": "workflow",
+      "visual_need": "illustrate",
+      "source_name": "Vercel Blog",
+      "source_url": "https://vercel.com/changelog/run-android-in-vercel-sandbox",
+      "source_date": "2026-12-18",
+      "evidence": [
+        {
+          "claim": "Vercel Sandboxes support native Android 16 with browser streaming and ADB",
+          "quote": "You can now run Android 16 in with a public image from Vercel Labs. Android runs natively on in , so you don’t need an emulator.Vercel Sandboxarm64 sandboxesiad1 The image uses to stream the phone’s screen to your browser, where you can control it with your mouse and keyboard.screen-relay It also includes (), so you or your agent can install apps, simulate taps and swipes"
+        }
+      ],
+      "scores": {
+        "relevance": 3,
+        "novelty": 3,
+        "concreteness": 3,
+        "source_quality": 3,
+        "design_leverage": 2,
+        "total": 14
+      },
+      "source_tier": 1,
+      "word_count": 105,
+      "discovered_date": "2026-12-19",
+      "visual_type": "source_image",
+      "visual_url": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/62u31lqbEXfcWKqX6Q1Hjl/748cfcf7947ef1c476811a3c38280ee2/run-android-in-vercel-sandbox-og.png",
+      "visual_credit": "Image: Vercel",
+      "visual_source_url": "https://vercel.com/changelog/run-android-in-vercel-sandbox",
+      "visual_license": "official_with_credit"
+    },
+    {
+      "id": "2026-12-19-openai-releases-gpt-live-1-2-with-real-time-full-duplex-vide",
+      "status": "draft",
+      "category": "design_trends",
+      "tags": [
+        "multimodal",
+        "conversational-ui"
+      ],
+      "title": "OpenAI releases GPT-Live-1.2 with real-time full-duplex video",
+      "summary": "OpenAI launched GPT-Live-1.2 in ChatGPT and the OpenAI API. The model supports full-duplex video, enabling it to continuously see camera feeds while listening and responding to spoken user input in real time.",
+      "key_facts": [
+        "Available in ChatGPT and through the OpenAI API",
+        "Streams real-time full-duplex video alongside live audio",
+        "Processes live camera feeds while conversing simultaneously"
+      ],
+      "design_implication": "A user pointing a phone camera at an object needs simultaneous feedback without toggling capture buttons. When multimodal models process ongoing live video and speech together, interface design moves away from discrete camera snaps toward uninterrupted, spatial audio-visual dialogue. Prototype continuous camera overlays that visually confirm model gaze and attention states without cluttering the viewfinder.",
+      "implication_lens": "pattern",
+      "visual_need": "illustrate",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source_date": "2026-12-18",
+      "evidence": [
+        {
+          "claim": "GPT-Live-1.2 enables real-time visual and conversational processing",
+          "quote": "It can see what you share while listening and responding to you in real time."
+        }
+      ],
+      "scores": {
+        "relevance": 3,
+        "novelty": 2,
+        "concreteness": 3,
+        "source_quality": 3,
+        "design_leverage": 2,
+        "total": 13
+      },
+      "related_sources": [
+        "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+      ],
+      "source_tier": 1,
+      "word_count": 94,
+      "discovered_date": "2026-12-19",
+      "visual_type": "generated",
+      "visual_url": null,
+      "visual_credit": "Illustration: AI Signal",
+      "visual_source_url": null,
+      "visual_license": "original"
+    }
+  ],
+  "review": {
+    "model": "gemini-3.8-flash",
+    "candidates_reviewed": 89,
+    "held": [
+      {
+        "source_url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+        "reason": "unsupported_claim"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+        "reason": "awaiting_ga"
+      },
+      {
+        "source_url": "https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980?source=rss----138adf9c44c---4",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://uxdesign.cc/ai-made-our-prototypes-look-finished-before-anyone-decided-anything-32cb185a1139?source=rss----138adf9c44c---4",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/rtrvr-ai",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/aura-50",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/hebbian-rua",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/neural-canvas-3",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/mao-multi-agentic-orchestration-tool",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/space-world-96",
+        "reason": "needs_primary_source"
+      }
+    ],
+    "consolidated": [
+      {
+        "source_url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+        "reason": "duplicate"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+        "reason": "duplicate"
+      }
+    ],
+    "rejected": [
+      {
+        "source_url": "https://www.figma.com/blog/jeetu-patels-10-rules/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.figma.com/blog/how-we-built-a-data-ecosystem-for-ai-agents/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.figma.com/blog/how-we-brought-code-to-the-figma-platform/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://openai.com/index/human-oversight-of-ai-research",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://openai.com/business/customer-stories/qodo",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://openai.com/index/market-beyond-your-means",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/scaling-laws-speech-models",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/relevance-gated-personalization",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/unified-framework-probability-estimation",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/knack-sample-efficient-learning",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.github.com/security/adding-custom-codeQL-queries-to-code-scanning/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://vercel.com/changelog/seedance-2-6-now-available-on-ai-gateway",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://vercel.com/changelog/observability-plus-no-longer-counts-cache-writes-as-cdn-requests",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://vercel.com/changelog/timelines-and-audit-logs-for-vercel-alerts",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.nngroup.com/articles/top-guides-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.nngroup.com/articles/ai-ux-getting-started/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://www.nngroup.com/training/march/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://uxdesign.cc/the-jigglenomics-of-gta-vi-9a09623f65a4?source=rss----138adf9c44c---4",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://uxdesign.cc/the-safe-ai-choice-means-paying-a-premium-to-fall-behind-e933231a3cce?source=rss----138adf9c44c---4",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://uxdesign.cc/keeping-a-conversation-honest-1b4a7708dd29?source=rss----138adf9c44c---4",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://uxdesign.cc/ai-isnt-to-blame-the-people-who-own-it-are-919b53be234f?source=rss----138adf9c44c---4",
+        "reason": "out_of_scope"
+      }
+    ],
+    "patterns": [
+      {
+        "id": "full-duplex-multimodal-interfaces",
+        "name": "Full-Duplex Multimodal Streaming",
+        "description": "Conversational interfaces are transitioning from turn-based text exchanges to continuous, low-latency video and audio streams that perceive and respond concurrently.",
+        "source_urls": [
+          "https://openai.com/index/introducing-gpt-live-1-2",
+          "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+          "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"
+        ],
+        "confidence": "established"
+      },
+      {
+        "id": "streamed-sandboxes-for-agent-execution",
+        "name": "Streamed Sandboxes for Agent Execution",
+        "description": "Platforms are providing sandboxed desktop and mobile runtime environments streamed to browsers to enable autonomous agents to execute and test software directly.",
+        "source_urls": [
+          "https://vercel.com/changelog/run-android-in-vercel-sandbox",
+          "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client",
+          "https://openai.com/index/meet-skydive"
+        ],
+        "confidence": "emerging"
+      }
+    ],
+    "feed_health": [
+      {
+        "source": "Figma Blog",
+        "ok": true,
+        "items": 792,
+        "fresh": 6
+      },
+      {
+        "source": "OpenAI News",
+        "ok": true,
+        "items": 1481,
+        "fresh": 6
+      },
+      {
+        "source": "Google DeepMind Blog",
+        "ok": true,
+        "items": 100,
+        "fresh": 6
+      },
+      {
+        "source": "Google AI Blog",
+        "ok": true,
+        "items": 20,
+        "fresh": 6
+      },
+      {
+        "source": "Microsoft Design",
+        "ok": true,
+        "items": 10,
+        "fresh": 0
+      },
+      {
+        "source": "Microsoft Research Blog",
+        "ok": true,
+        "items": 10,
+        "fresh": 2
+      },
+      {
+        "source": "Apple Machine Learning Research",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "GitHub Blog",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "Vercel Blog",
+        "ok": true,
+        "items": 100,
+        "fresh": 6
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "ok": true,
+        "items": 20,
+        "fresh": 4
+      },
+      {
+        "source": "arXiv cs.HC",
+        "ok": true,
+        "items": 0,
+        "fresh": 0
+      },
+      {
+        "source": "MIT Technology Review",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "The Verge (AI)",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "TechCrunch (AI)",
+        "ok": true,
+        "items": 20,
+        "fresh": 6
+      },
+      {
+        "source": "Wired (AI)",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "Design Week",
+        "ok": false,
+        "error": "Status code 403"
+      },
+      {
+        "source": "Smashing Magazine",
+        "ok": true,
+        "items": 40,
+        "fresh": 5
+      },
+      {
+        "source": "Ars Technica",
+        "ok": true,
+        "items": 20,
+        "fresh": 6
+      },
+      {
+        "source": "UX Collective",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "Product Hunt",
+        "ok": true,
+        "items": 50,
+        "fresh": 6
+      }
+    ],
+    "visual_log": [
+      {
+        "story": "2026-12-19-openai-details-intelligent-ui-architecture-powering-dynamic-",
+        "title": "OpenAI details Intelligent UI architecture powering dynamic interfaces in ChatGPT",
+        "source": "OpenAI News",
+        "reason": "image host not allowed (images.ctfassets.net). If this is the company's own image server, add \"ctfassets.net\" to image_hosts for OpenAI News in sources.json",
+        "image": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&amp;h=900&amp;fit=fill"
+      },
+      {
+        "story": "2026-12-19-openai-releases-gpt-live-1-2-with-real-time-full-duplex-vide",
+        "title": "OpenAI releases GPT-Live-1.2 with real-time full-duplex video",
+        "source": "OpenAI News",
+        "reason": "image host not allowed (images.ctfassets.net). If this is the company's own image server, add \"ctfassets.net\" to image_hosts for OpenAI News in sources.json",
+        "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&amp;h=900&amp;fit=fill"
+      }
+    ]
+  }
+}
