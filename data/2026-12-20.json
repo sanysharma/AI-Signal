@@ -1,0 +1,739 @@
+{
+  "date": "2026-12-20",
+  "engine_version": "editorial-v1",
+  "status": "draft",
+  "stories": [
+    {
+      "id": "2026-12-20-vercel-brings-meta-s-muse-glimmer-1-5-to-ai-gateway-with-nat",
+      "status": "draft",
+      "category": "design_tools",
+      "tags": [
+        "code-prototyping",
+        "design-systems"
+      ],
+      "title": "Vercel brings Meta's Muse Glimmer 1.5 to AI Gateway with native video inputs",
+      "summary": "Meta's Muse Glimmer 1.5 is now available on Vercel AI Gateway. The 30B dense open-weight model improves coding and multi-agentic tasks with shorter reasoning traces and fewer tool calls, a 1M token context window, and native video inputs alongside text and images.",
+      "key_facts": [
+        "30B dense open-weight model from Meta",
+        "Context window expanded from 131K to 1M tokens",
+        "Adds native video input alongside text and images"
+      ],
+      "design_implication": "When a coding model handles multi-minute video clips natively alongside structured code, design system tokens can be validated directly against running implementation recordings. Review shifts from abstract code specs to visual compliance checks against actual UI behavior. Start by attaching key user flow recordings directly to system component prompts so coding agents evaluate layout shifts and transitions against the true visual standard.",
+      "implication_lens": "capability",
+      "visual_need": "illustrate",
+      "source_name": "Vercel Blog",
+      "source_url": "https://vercel.com/changelog/muse-glimmer-1-5-now-available-on-ai-gateway",
+      "source_date": "2026-12-19T00:00:00.000Z",
+      "evidence": [
+        {
+          "claim": "Muse Glimmer 1.5 is now available on AI Gateway as a 30B dense open-weight model.",
+          "quote": "Muse Glimmer 1.5 now available on AI Gateway... It is a 30B dense open-weight model"
+        },
+        {
+          "claim": "Context window grows to 1M tokens with native video input support.",
+          "quote": "The context window grows from 131K to 1M tokens, and video is now a native input alongside text and images."
+        }
+      ],
+      "scores": {
+        "relevance": 3,
+        "novelty": 3,
+        "concreteness": 3,
+        "source_quality": 3,
+        "design_leverage": 3,
+        "total": 15
+      },
+      "source_tier": 1,
+      "word_count": 117,
+      "discovered_date": "2026-12-20",
+      "visual_type": "source_image",
+      "visual_url": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/7A6sXjeRC0lrfnxInP7996/e908500d803496bcb3b0dc8e37de3259/image__65_.png",
+      "visual_credit": "Image: Vercel",
+      "visual_source_url": "https://vercel.com/changelog/muse-glimmer-1-5-now-available-on-ai-gateway",
+      "visual_license": "official_with_credit"
+    },
+    {
+      "id": "2026-12-20-nielsen-norman-group-outlines-six-core-ai-proficiencies-for-",
+      "status": "draft",
+      "category": "design_process",
+      "tags": [
+        "roles-and-skills",
+        "research-synthesis"
+      ],
+      "title": "Nielsen Norman Group outlines six core AI proficiencies for UX professionals",
+      "summary": "Nielsen Norman Group published six core AI proficiencies to help UX professionals move beyond casual use and build practical skills for applying artificial intelligence effectively within their user experience workflows.",
+      "key_facts": [
+        "Focuses on six core AI proficiencies for UX practitioners",
+        "Addresses the gap between frequent AI use and skilled application",
+        "Published by Nielsen Norman Group in December 2026"
+      ],
+      "design_implication": "UX teams often adopt generative assistants without establishing structured evaluation methods, leading to superficial pattern generation in ideation. Building systematic proficiency shifts the role from prompt trial-and-error to rigorous supervision of synthesis outputs. Start by auditing your team's current prompting habits against standardized research synthesis rubrics to separate mechanical text generation from validated user insight.",
+      "implication_lens": "workflow",
+      "visual_need": "none",
+      "source_name": "Nielsen Norman Group",
+      "source_url": "https://www.nngroup.com/articles/ai-ux-getting-started/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "source_date": "2026-12-11T18:00:00.000Z",
+      "evidence": [
+        {
+          "claim": "Nielsen Norman Group released six core proficiencies for AI in UX work.",
+          "quote": "AI for UX: Getting Started with 6 Core Proficiencies... Building these 6 proficiencies will help you get real value from AI in your UX work."
+        }
+      ],
+      "scores": {
+        "relevance": 3,
+        "novelty": 2,
+        "concreteness": 2,
+        "source_quality": 3,
+        "design_leverage": 3,
+        "total": 13
+      },
+      "source_tier": 1,
+      "word_count": 96,
+      "discovered_date": "2026-12-20",
+      "visual_type": "none",
+      "visual_url": null,
+      "visual_credit": null,
+      "visual_source_url": null,
+      "visual_license": null
+    },
+    {
+      "id": "2026-12-20-vercel-adds-kling-4-5-preview-for-text-to-video-generation-o",
+      "status": "draft",
+      "category": "design_tools",
+      "tags": [
+        "generative-media",
+        "design-tools"
+      ],
+      "title": "Vercel adds Kling 4.5 Preview for text-to-video generation on AI Gateway",
+      "summary": "Kling AI's Kling 4.5 Preview is now available on Vercel AI Gateway, enabling generation of 3 to 45-second video clips with native audio from text prompts, first frames, or first and last frames across multiple aspect ratios.",
+      "key_facts": [
+        "Clips run from 3 to 45 seconds at 24 frames per second",
+        "Generates video with native audio from text or keyframes",
+        "Supports 1080p output and low-cost 480p draft modes"
+      ],
+      "design_implication": "Motion design handoff has long relied on static storyboards or disjointed prototyping tools to communicate complex choreography. Integrating native video and audio generation directly into infrastructure layers allows interface designers to test ambient sound and transition timing inside working builds. Start by generating low-cost draft video clips to evaluate loading state narratives before committing high-fidelity assets to production.",
+      "implication_lens": "capability",
+      "visual_need": "illustrate",
+      "source_name": "Vercel Blog",
+      "source_url": "https://vercel.com/changelog/kling-4-5-preview-now-available-on-ai-gateway",
+      "source_date": "2026-12-18T00:00:00.000Z",
+      "evidence": [
+        {
+          "claim": "Kling 4.5 Preview is available on AI Gateway for video generation with native audio.",
+          "quote": "Kling 4.5 Preview from Kling AI is now available on AI Gateway. It is an early release of Kling 4.5 that generates video with native audio from a text prompt"
+        },
+        {
+          "claim": "Generated clips range from 3 to 45 seconds in length.",
+          "quote": "Clips run from 3 to 45 seconds at 24 frames per second, in 1080p or as lower-cost 480p drafts"
+        }
+      ],
+      "scores": {
+        "relevance": 2,
+        "novelty": 2,
+        "concreteness": 3,
+        "source_quality": 3,
+        "design_leverage": 2,
+        "total": 12
+      },
+      "source_tier": 1,
+      "word_count": 106,
+      "discovered_date": "2026-12-20",
+      "visual_type": "source_image",
+      "visual_url": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/1C8cRX3foHZ0LAiua1uO4l/44d1609d307e794b3ff19e8ca532b972/Vercel_x_Kling.png",
+      "visual_credit": "Image: Vercel",
+      "visual_source_url": "https://vercel.com/changelog/kling-4-5-preview-now-available-on-ai-gateway",
+      "visual_license": "official_with_credit"
+    },
+    {
+      "id": "2026-12-20-bytedance-seedance-2-6-arrives-on-vercel-ai-gateway-with-edi",
+      "status": "draft",
+      "category": "design_tools",
+      "tags": [
+        "generative-media",
+        "design-tools"
+      ],
+      "title": "ByteDance Seedance 2.6 arrives on Vercel AI Gateway with editing enhancements",
+      "summary": "ByteDance Seedance 2.6 is now available on Vercel AI Gateway, bringing quality improvements in prompt following, fast-motion stability, visual consistency, video editing, and clip extension using reference images, videos, and audio inputs.",
+      "key_facts": [
+        "Model name identifier is bytedance/seedance-2.6",
+        "Supports reference images, videos, and audio inputs by position",
+        "Improves fast-motion stability and visual consistency"
+      ],
+      "design_implication": "When generative video models accept multi-modal reference assets directly via positional parameters, visual system consistency across animated micro-interactions becomes much easier to maintain. Designers can feed exact brand color profiles and reference clips to anchor generated UI feedback loops. Start by building a reference asset library tagged by coordinate position for rapid video prototyping.",
+      "implication_lens": "workflow",
+      "visual_need": "illustrate",
+      "source_name": "Vercel Blog",
+      "source_url": "https://vercel.com/changelog/seedance-2-6-now-available-on-ai-gateway",
+      "source_date": "2026-12-18T00:00:00.000Z",
+      "evidence": [
+        {
+          "claim": "Seedance 2.6 from ByteDance is available on AI Gateway with editing enhancements.",
+          "quote": "Seedance 2.6 from ByteDance (...) is now available on AI Gateway. Building on Seedance 2.5's capabilities, it brings quality improvements across prompt following, fast-motion stability"
+        },
+        {
+          "claim": "Reference images, videos, and audio can be passed with designated input parameters.",
+          "quote": "Pass reference images, videos, and audio with inputs, and refer to them in the prompt by position"
+        }
+      ],
+      "scores": {
+        "relevance": 2,
+        "novelty": 2,
+        "concreteness": 3,
+        "source_quality": 3,
+        "design_leverage": 2,
+        "total": 12
+      },
+      "source_tier": 1,
+      "word_count": 97,
+      "discovered_date": "2026-12-20",
+      "visual_type": "source_image",
+      "visual_url": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/3PVusyg4GJTngxeJbW91dE/670e505710206670276c64b772a40692/image__21_.png",
+      "visual_credit": "Image: Vercel",
+      "visual_source_url": "https://vercel.com/changelog/seedance-2-6-now-available-on-ai-gateway",
+      "visual_license": "official_with_credit"
+    },
+    {
+      "id": "2026-12-20-vercel-updates-token-pass-pricing-tiers-starting-at-five-dol",
+      "status": "draft",
+      "category": "design_tools",
+      "tags": [
+        "code-prototyping",
+        "design-systems"
+      ],
+      "title": "Vercel updates Token Pass pricing tiers starting at five dollars for open-weight models",
+      "summary": "Vercel announced updated pricing tiers for Token Pass on AI Gateway, now starting at $5 for up to $100 in tokens across Hobby and Pro plans, featuring Zero Data Retention for connected coding agents and apps.",
+      "key_facts": [
+        "Monthly per-team subscription starts at $5 for up to $100 in tokens",
+        "Available on Hobby and Pro plans for featured open-weight models",
+        "Includes Zero Data Retention across all supported AI Gateway requests"
+      ],
+      "design_implication": "Predictable token pricing and strict data privacy guarantees alter how design and engineering teams experiment with sandbox prototypes. Knowing prompts are not retained lowers the barrier for testing internal data sets inside client-side applications. Start by evaluating your team's prototyping budget against these bundled tiers to establish dedicated sandbox environments for exploratory interface generation.",
+      "implication_lens": "business",
+      "visual_need": "none",
+      "source_name": "Vercel Blog",
+      "source_url": "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens",
+      "source_date": "2026-12-18T21:30:00.000Z",
+      "evidence": [
+        {
+          "claim": "Token Pass starts at $5 for up to $100 in tokens across Hobby and Pro tiers.",
+          "quote": "Token Pass now starts at $5 for up to $100 in tokens... It now comes in two tiers, available on Hobby and Pro"
+        },
+        {
+          "claim": "Requests served through Token Pass enforce Zero Data Retention.",
+          "quote": "Every request served through Token Pass has Zero Data Retention."
+        }
+      ],
+      "scores": {
+        "relevance": 2,
+        "novelty": 2,
+        "concreteness": 3,
+        "source_quality": 3,
+        "design_leverage": 2,
+        "total": 12
+      },
+      "source_tier": 1,
+      "word_count": 103,
+      "discovered_date": "2026-12-20",
+      "visual_type": "source_image",
+      "visual_url": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/51iCdU57oY35RZMrqslimi/fc6de15268571ffe42bf5ca3d18185c8/image.png",
+      "visual_credit": "Image: Vercel",
+      "visual_source_url": "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens",
+      "visual_license": "official_with_credit"
+    },
+    {
+      "id": "2026-12-20-smashing-magazine-highlights-accessibility-debt-risks-in-rap",
+      "status": "draft",
+      "category": "design_process",
+      "tags": [
+        "code-prototyping",
+        "design-systems"
+      ],
+      "title": "Smashing Magazine highlights accessibility debt risks in rapid vibe coding",
+      "summary": "Smashing Magazine published an analysis examining how rapid AI vibe coding can accumulate accessibility debt, detailing why automated tools fail to catch certain inaccessible design patterns and how to integrate accessibility checks into workflows.",
+      "key_facts": [
+        "Examines accessibility debt accumulation in AI-accelerated coding workflows",
+        "Identifies limitations of automated testing for inaccessible design patterns",
+        "Published by Smashing Magazine in December 2026"
+      ],
+      "design_implication": "When engineers use coding assistants to prototype interfaces at high speed, standard accessibility patterns are frequently omitted or misapplied under token pressure. Design systems must therefore encode explicit semantic constraints rather than visual styles alone. Start by embedding strict ARIA and keyboard navigation requirements directly into your component description tokens so code generators inherit accessibility guardrails automatically.",
+      "implication_lens": "trust_and_risk",
+      "visual_need": "none",
+      "source_name": "Smashing Magazine",
+      "source_url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+      "source_date": "2026-12-17T08:00:00.000Z",
+      "evidence": [
+        {
+          "claim": "Smashing Magazine published a guide on accessibility debt in AI vibe coding.",
+          "quote": "The Accessibility Debt Of Vibe Coding... As vibe coding speeds up development, accessibility debt can quickly pile up."
+        }
+      ],
+      "scores": {
+        "relevance": 3,
+        "novelty": 2,
+        "concreteness": 2,
+        "source_quality": 2,
+        "design_leverage": 3,
+        "total": 12
+      },
+      "source_tier": 2,
+      "word_count": 101,
+      "discovered_date": "2026-12-20",
+      "visual_type": "none",
+      "visual_url": null,
+      "visual_credit": null,
+      "visual_source_url": null,
+      "visual_license": null
+    }
+  ],
+  "review": {
+    "model": "gemini-3.5-flash-lite",
+    "candidates_reviewed": 80,
+    "held": [
+      {
+        "source_url": "https://www.figma.com/blog/jeetu-patels-10-rules/",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://www.figma.com/blog/how-we-built-a-data-ecosystem-for-ai-agents/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://www.figma.com/blog/how-we-brought-code-to-the-figma-platform/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://openai.com/index/human-oversight-of-ai-research",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://openai.com/business/customer-stories/qodo",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://openai.com/index/market-beyond-your-means",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/scaling-laws-speech-models",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/relevance-gated-personalization",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/unified-framework-probability-estimation",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/knack-sample-efficient-learning",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://www.nngroup.com/articles/top-articles-2026/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://www.nngroup.com/articles/top-guides-2026/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://www.nngroup.com/training/march/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+        "reason": "duplicate"
+      },
+      {
+        "source_url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+        "reason": "duplicate"
+      },
+      {
+        "source_url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+        "reason": "duplicate"
+      },
+      {
+        "source_url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+        "reason": "out_of_scope"
+      }
+    ],
+    "consolidated": [],
+    "rejected": [
+      {
+        "source_url": "https://uxdesign.cc/the-rules-we-cite-but-never-read-7e779d9e3801",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://uxdesign.cc/the-jigglenomics-of-gta-vi-9a09623f65a4",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://uxdesign.cc/the-safe-ai-choice-means-paying-a-premium-to-fall-behind-e933231a3cce",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://uxdesign.cc/keeping-a-conversation-honest-1b4a7708dd29",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://uxdesign.cc/ai-made-our-prototypes-look-finished-before-anyone-decided-anything-32cb185a1139",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/boop-diary",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/aureum-3",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/upwind",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/zizka-ai",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/morgen",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/perch-15",
+        "reason": "out_of_scope"
+      }
+    ],
+    "patterns": [
+      {
+        "id": "gateway-model-expansion",
+        "name": "AI Gateway Model Expansion",
+        "description": "Major platform gateways continue to rapidly integrate high-capacity open-weight and multi-modal models with native video and audio capabilities.",
+        "source_urls": [
+          "https://vercel.com/changelog/muse-glimmer-1-5-now-available-on-ai-gateway",
+          "https://vercel.com/changelog/kling-4-5-preview-now-available-on-ai-gateway",
+          "https://vercel.com/changelog/seedance-2-6-now-available-on-ai-gateway"
+        ],
+        "confidence": "established"
+      }
+    ],
+    "feed_health": [
+      {
+        "source": "Figma Blog",
+        "ok": true,
+        "items": 792,
+        "fresh": 6
+      },
+      {
+        "source": "OpenAI News",
+        "ok": true,
+        "items": 1481,
+        "fresh": 6
+      },
+      {
+        "source": "Google DeepMind Blog",
+        "ok": false,
+        "error": "Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
+      },
+      {
+        "source": "Google AI Blog",
+        "ok": true,
+        "items": 20,
+        "fresh": 6
+      },
+      {
+        "source": "Microsoft Design",
+        "ok": true,
+        "items": 10,
+        "fresh": 0
+      },
+      {
+        "source": "Microsoft Research Blog",
+        "ok": true,
+        "items": 10,
+        "fresh": 2
+      },
+      {
+        "source": "Apple Machine Learning Research",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "GitHub Blog",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "Vercel Blog",
+        "ok": true,
+        "items": 100,
+        "fresh": 6
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "ok": true,
+        "items": 20,
+        "fresh": 4
+      },
+      {
+        "source": "arXiv cs.HC",
+        "ok": true,
+        "items": 0,
+        "fresh": 0
+      },
+      {
+        "source": "MIT Technology Review",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "The Verge (AI)",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "TechCrunch (AI)",
+        "ok": true,
+        "items": 20,
+        "fresh": 6
+      },
+      {
+        "source": "Wired (AI)",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "Design Week",
+        "ok": false,
+        "error": "Status code 403"
+      },
+      {
+        "source": "Smashing Magazine",
+        "ok": true,
+        "items": 40,
+        "fresh": 5
+      },
+      {
+        "source": "Ars Technica",
+        "ok": true,
+        "items": 20,
+        "fresh": 6
+      },
+      {
+        "source": "UX Collective",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "Product Hunt",
+        "ok": true,
+        "items": 50,
+        "fresh": 6
+      }
+    ],
+    "visual_log": [
+      {
+        "story": "2026-12-20-nielsen-norman-group-outlines-six-core-ai-proficiencies-for-",
+        "title": "Nielsen Norman Group outlines six core AI proficiencies for UX professionals",
+        "source": "Nielsen Norman Group",
+        "reason": "source policy is \"never\""
+      },
+      {
+        "story": "2026-12-20-smashing-magazine-highlights-accessibility-debt-risks-in-rap",
+        "title": "Smashing Magazine highlights accessibility debt risks in rapid vibe coding",
+        "source": "Smashing Magazine",
+        "reason": "source policy is \"never\""
+      }
+    ]
+  }
+}
