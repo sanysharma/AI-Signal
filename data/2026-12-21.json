@@ -1,0 +1,743 @@
+{
+  "date": "2026-12-21",
+  "engine_version": "editorial-v1",
+  "status": "draft",
+  "stories": [
+    {
+      "id": "2026-12-21-muse-glimmer-1-5-arrives-on-vercel-ai-gateway-with-1m-contex",
+      "status": "draft",
+      "category": "design_tools",
+      "tags": [
+        "code-prototyping",
+        "agents-in-tools",
+        "design-systems"
+      ],
+      "title": "Muse Glimmer 1.5 arrives on Vercel AI Gateway with 1M context",
+      "summary": "Meta released Muse Glimmer 1.5, a 30B dense open-weight model available now on Vercel AI Gateway. It expands context length from 131K to 1M tokens, adds native video input, and improves coding and multi-step agentic tasks with shorter reasoning traces.",
+      "key_facts": [
+        "30B dense open-weight model by Meta",
+        "Context window expanded from 131K to 1M tokens",
+        "Native video input added alongside text and images"
+      ],
+      "design_implication": "When an agent processes entire codebases and continuous video feeds in a single context, reviewing prototype code shifts from piecemeal validation to system-wide auditing. Designers can feed complete video user flows alongside design system tokens directly into the generation loop to check for edge cases instantly. Start by packaging your core design system specifications and typical user session recordings into a unified context bundle for coding agents.",
+      "implication_lens": "capability",
+      "visual_need": "none",
+      "source_name": "Vercel Blog",
+      "source_url": "https://vercel.com/changelog/muse-glimmer-1-5-now-available-on-ai-gateway",
+      "source_date": "2026-12-19T00:00:00.000Z",
+      "evidence": [
+        {
+          "claim": "Muse Glimmer 1.5 is a 30B dense open-weight model from Meta available on AI Gateway",
+          "quote": "Muse Glimmer 1.5 from Meta is now available on AI Gateway. It is a 30B dense open-weight model that improves on Muse Glimmer 1.0 at coding and multi-step agentic tasks"
+        },
+        {
+          "claim": "The context window grows from 131K to 1M tokens with native video input",
+          "quote": "The context window grows from 131K to 1M tokens, and video is now a native input alongside text and images."
+        }
+      ],
+      "scores": {
+        "relevance": 3,
+        "novelty": 3,
+        "concreteness": 3,
+        "source_quality": 3,
+        "design_leverage": 3,
+        "total": 15
+      },
+      "related_sources": [],
+      "source_tier": 1,
+      "word_count": 118,
+      "discovered_date": "2026-12-21",
+      "visual_type": "source_image",
+      "visual_url": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/7A6sXjeRC0lrfnxInP7996/e908500d803496bcb3b0dc8e37de3259/image__65_.png",
+      "visual_credit": "Image: Vercel",
+      "visual_source_url": "https://vercel.com/changelog/muse-glimmer-1-5-now-available-on-ai-gateway",
+      "visual_license": "official_with_credit"
+    },
+    {
+      "id": "2026-12-21-kling-4-5-preview-brings-native-audio-video-generation-to-ve",
+      "status": "draft",
+      "category": "design_tools",
+      "tags": [
+        "generative-media",
+        "design-tools"
+      ],
+      "title": "Kling 4.5 Preview brings native audio video generation to Vercel",
+      "summary": "Kling AI released an early preview of Kling 4.5 on Vercel AI Gateway. It generates video clips with native audio from text prompts, first frames, or first and last frames, supporting durations between 3 and 45 seconds at 24 frames per second.",
+      "key_facts": [
+        "Generates video with native audio from prompts or frames",
+        "Clip lengths run from 3 to 45 seconds at 24 fps",
+        "Supports multiple aspect ratios and resolutions up to 1080p"
+      ],
+      "design_implication": "Motion prototyping traditionally requires stitching separate audio tracks and video renders in specialized editing software. With native audio-visual generation built into developer gateways, motion and sound design can happen simultaneously during early concept exploration. Start testing synchronized video clips to communicate emotional cadence and micro-interaction feedback directly in concept decks.",
+      "implication_lens": "workflow",
+      "visual_need": "none",
+      "source_name": "Vercel Blog",
+      "source_url": "https://vercel.com/changelog/kling-4-5-preview-now-available-on-ai-gateway",
+      "source_date": "2026-12-18T00:00:00.000Z",
+      "evidence": [
+        {
+          "claim": "Kling 4.5 Preview generates video with native audio from text or frame inputs",
+          "quote": "It is an early release of Kling 4.5 that generates video with native audio from a text prompt, a first frame, or a first and last frame."
+        },
+        {
+          "claim": "Clips run from 3 to 45 seconds at 24 frames per second in 1080p or 480p",
+          "quote": "Clips run from 3 to 45 seconds at 24 frames per second, in 1080p or as lower-cost 480p drafts"
+        }
+      ],
+      "scores": {
+        "relevance": 2,
+        "novelty": 2,
+        "concreteness": 3,
+        "source_quality": 3,
+        "design_leverage": 2,
+        "total": 12
+      },
+      "related_sources": [],
+      "source_tier": 1,
+      "word_count": 102,
+      "discovered_date": "2026-12-21",
+      "visual_type": "source_image",
+      "visual_url": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/1C8cRX3foHZ0LAiua1uO4l/44d1609d307e794b3ff19e8ca532b972/Vercel_x_Kling.png",
+      "visual_credit": "Image: Vercel",
+      "visual_source_url": "https://vercel.com/changelog/kling-4-5-preview-now-available-on-ai-gateway",
+      "visual_license": "official_with_credit"
+    },
+    {
+      "id": "2026-12-21-token-pass-starts-at-5-for-open-weight-models-on-ai-gateway",
+      "status": "draft",
+      "category": "design_tools",
+      "tags": [
+        "agents-in-tools",
+        "code-prototyping"
+      ],
+      "title": "Token Pass starts at $5 for open-weight models on AI Gateway",
+      "summary": "Vercel introduced a monthly per-team Token Pass subscription starting at $5 for up to $100 in tokens, featuring zero data retention across supported open-weight models connected to AI Gateway and coding clients like Cline and Cursor.",
+      "key_facts": [
+        "Starts at $5 for up to $100 in token value",
+        "Includes zero data retention for requests",
+        "Works across coding clients like Cline, Command Code, and AI SDK"
+      ],
+      "design_implication": "Predictable token pricing with strict data privacy guarantees removes financial friction from deploying local coding agents on proprietary design projects. Designers can safely integrate automated coding assistants into everyday workflow tasks without exposing sensitive enterprise design systems to external training sets. Start auditing your team's current tool spend to allocate dedicated token budgets for design engineering experiments.",
+      "implication_lens": "business",
+      "visual_need": "none",
+      "source_name": "Vercel Blog",
+      "source_url": "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens",
+      "source_date": "2026-12-18T21:30:00.000Z",
+      "evidence": [
+        {
+          "claim": "Token Pass is a monthly per-team subscription starting at $5 for up to $100 in tokens",
+          "quote": "Token Pass now starts at $5 for up to $100 in tokens. Vercel Token Pass is a monthly, per-team subscription for featured open-weight models on AI Gateway."
+        },
+        {
+          "claim": "Every request served through Token Pass has zero data retention",
+          "quote": "Every request served through Token Pass has Zero Data Retention."
+        }
+      ],
+      "scores": {
+        "relevance": 2,
+        "novelty": 2,
+        "concreteness": 3,
+        "source_quality": 3,
+        "design_leverage": 2,
+        "total": 12
+      },
+      "related_sources": [],
+      "source_tier": 1,
+      "word_count": 104,
+      "discovered_date": "2026-12-21",
+      "visual_type": "source_image",
+      "visual_url": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/51iCdU57oY35RZMrqslimi/fc6de15268571ffe42bf5ca3d18185c8/image.png",
+      "visual_credit": "Image: Vercel",
+      "visual_source_url": "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens",
+      "visual_license": "official_with_credit"
+    },
+    {
+      "id": "2026-12-21-openai-measures-codex-oversight-and-experiment-design-choice",
+      "status": "draft",
+      "category": "design_process",
+      "tags": [
+        "roles-and-skills",
+        "design-ops"
+      ],
+      "title": "OpenAI measures Codex oversight and experiment design choices",
+      "summary": "OpenAI published research measuring human oversight in AI research, tracking the autonomous decisions Codex makes when designing experiments and evaluating how frequently human researchers can accurately identify them.",
+      "key_facts": [
+        "Tracks autonomous decisions made by Codex during experiment design",
+        "Measures frequency of successful human identification",
+        "Evaluates oversight boundaries in agent-mediated research"
+      ],
+      "design_implication": "When autonomous systems generate research designs and experimental parameters without step-by-step human intervention, verifying structural bias becomes the core oversight duty. Design teams risk inheriting flawed findings if validation checks only focus on final outputs rather than hidden framing choices. Start scheduling explicit review gates for the underlying assumptions of AI-generated research briefs before launching user testing.",
+      "implication_lens": "trust_and_risk",
+      "visual_need": "illustrate",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source_date": "2026-12-18T11:30:00.000Z",
+      "evidence": [
+        {
+          "claim": "OpenAI measures human oversight by tracking Codex experiment design decisions",
+          "quote": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
+        }
+      ],
+      "scores": {
+        "relevance": 2,
+        "novelty": 2,
+        "concreteness": 2,
+        "source_quality": 3,
+        "design_leverage": 2,
+        "total": 11
+      },
+      "related_sources": [],
+      "source_tier": 1,
+      "word_count": 93,
+      "discovered_date": "2026-12-21",
+      "visual_type": "generated",
+      "visual_url": null,
+      "visual_credit": "Illustration: AI Signal",
+      "visual_source_url": null,
+      "visual_license": "original"
+    },
+    {
+      "id": "2026-12-21-google-deepmind-details-gemini-live-1-and-gemini-live-duplex",
+      "status": "draft",
+      "category": "design_trends",
+      "tags": [
+        "conversational-ui",
+        "agentic-ux",
+        "multimodal"
+      ],
+      "title": "Google DeepMind details Gemini Live 1 and Gemini Live Duplex 1",
+      "summary": "Google DeepMind published research on Gemini Live 1 and Gemini Live Duplex 1, detailing technological developments aimed at pushing the frontier of natural, real-time spoken conversations in conversational interfaces.",
+      "key_facts": [
+        "Focuses on advancing natural conversation dynamics",
+        "Introduces Duplex architecture for live spoken interaction",
+        "Published by Google DeepMind research team"
+      ],
+      "design_implication": "Full-duplex spoken interfaces eliminate turn-taking pauses, requiring interaction designers to account for interruption handling and dynamic barge-in states in real time. Standard chat bubble patterns fail when users speak continuously and expect the interface to adapt mid-sentence. Start prototyping conversational flows that handle sudden user interruptions gracefully without losing interface state.",
+      "implication_lens": "pattern",
+      "visual_need": "none",
+      "source_name": "Google DeepMind Blog",
+      "source_url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source_date": "2026-12-16T20:03:38.000Z",
+      "evidence": [
+        {
+          "claim": "Google DeepMind introduces Gemini Live 1 and Gemini Live Duplex 1 for natural conversations",
+          "quote": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
+        }
+      ],
+      "scores": {
+        "relevance": 2,
+        "novelty": 2,
+        "concreteness": 2,
+        "source_quality": 3,
+        "design_leverage": 2,
+        "total": 11
+      },
+      "related_sources": [],
+      "source_tier": 1,
+      "word_count": 91,
+      "discovered_date": "2026-12-21",
+      "visual_type": "none",
+      "visual_url": null,
+      "visual_credit": null,
+      "visual_source_url": null,
+      "visual_license": null
+    }
+  ],
+  "review": {
+    "model": "gemini-3.5-flash-lite",
+    "candidates_reviewed": 91,
+    "held": [
+      {
+        "source_url": "https://www.figma.com/blog/jeetu-patels-10-rules/",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://www.figma.com/blog/how-we-built-a-data-ecosystem-for-ai-agents/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://www.figma.com/blog/how-we-brought-code-to-the-figma-platform/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://openai.com/business/customer-stories/qodo",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://openai.com/index/market-beyond-your-means",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/scaling-laws-speech-models",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/relevance-gated-personalization",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/unified-framework-probability-estimation",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/knack-sample-efficient-learning",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://vercel.com/changelog/seedance-2-6-now-available-on-ai-gateway",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://www.nngroup.com/articles/top-articles-2026/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://www.nngroup.com/articles/top-guides-2026/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://www.nngroup.com/articles/ai-ux-getting-started/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://www.nngroup.com/training/march/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arxiv.org/abs/2612.29480",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arxiv.org/abs/2612.29485",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arxiv.org/abs/2612.29754",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arxiv.org/abs/2612.30217",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arxiv.org/abs/2612.30522",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+        "reason": "duplicate"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+        "reason": "duplicate"
+      },
+      {
+        "source_url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-a-hacker-free-for-all/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://uxdesign.cc/how-to-engineer-brand-visual-design-28827d8fbff5",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://uxdesign.cc/speech-is-the-next-major-frontier-for-ux-and-design-4fd277226e94",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://uxdesign.cc/the-rules-we-cite-but-never-read-7e779d9e3801",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://uxdesign.cc/the-jigglenomics-of-gta-vi-9a09623f65a4",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://uxdesign.cc/the-safe-ai-choice-means-paying-a-premium-to-fall-behind-e933231a3cce",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/take-take-take",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/supabase",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/raycast",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/whatsup",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/a1152-mouse-performance",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/cape-2",
+        "reason": "needs_primary_source"
+      }
+    ],
+    "consolidated": [],
+    "rejected": [],
+    "patterns": [
+      {
+        "id": "gateway-model-expansion",
+        "name": "Developer Gateway Model Expansion",
+        "description": "Major platform gateways continue to rapidly integrate high-capacity open-weight models with expanded context windows and native video capabilities.",
+        "source_urls": [
+          "https://vercel.com/changelog/muse-glimmer-1-5-now-available-on-ai-gateway",
+          "https://vercel.com/changelog/kling-4-5-preview-now-available-on-ai-gateway"
+        ],
+        "confidence": "established"
+      }
+    ],
+    "feed_health": [
+      {
+        "source": "Figma Blog",
+        "ok": true,
+        "items": 792,
+        "fresh": 6
+      },
+      {
+        "source": "OpenAI News",
+        "ok": true,
+        "items": 1481,
+        "fresh": 6
+      },
+      {
+        "source": "Google DeepMind Blog",
+        "ok": true,
+        "items": 100,
+        "fresh": 6
+      },
+      {
+        "source": "Google AI Blog",
+        "ok": true,
+        "items": 20,
+        "fresh": 6
+      },
+      {
+        "source": "Microsoft Design",
+        "ok": true,
+        "items": 10,
+        "fresh": 0
+      },
+      {
+        "source": "Microsoft Research Blog",
+        "ok": true,
+        "items": 10,
+        "fresh": 2
+      },
+      {
+        "source": "Apple Machine Learning Research",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "GitHub Blog",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "Vercel Blog",
+        "ok": true,
+        "items": 100,
+        "fresh": 6
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "ok": true,
+        "items": 20,
+        "fresh": 4
+      },
+      {
+        "source": "arXiv cs.HC",
+        "ok": true,
+        "items": 32,
+        "fresh": 5
+      },
+      {
+        "source": "MIT Technology Review",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "The Verge (AI)",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "TechCrunch (AI)",
+        "ok": true,
+        "items": 20,
+        "fresh": 6
+      },
+      {
+        "source": "Wired (AI)",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "Design Week",
+        "ok": false,
+        "error": "Status code 403"
+      },
+      {
+        "source": "Smashing Magazine",
+        "ok": true,
+        "items": 40,
+        "fresh": 5
+      },
+      {
+        "source": "Ars Technica",
+        "ok": true,
+        "items": 20,
+        "fresh": 6
+      },
+      {
+        "source": "UX Collective",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "Product Hunt",
+        "ok": true,
+        "items": 50,
+        "fresh": 6
+      }
+    ],
+    "visual_log": [
+      {
+        "story": "2026-12-21-openai-measures-codex-oversight-and-experiment-design-choice",
+        "title": "OpenAI measures Codex oversight and experiment design choices",
+        "source": "OpenAI News",
+        "reason": "image host not allowed (images.ctfassets.net). If this is the company's own image server, add \"ctfassets.net\" to image_hosts for OpenAI News in sources.json",
+        "image": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&amp;h=900&amp;fit=fill"
+      },
+      {
+        "story": "2026-12-21-google-deepmind-details-gemini-live-1-and-gemini-live-duplex",
+        "title": "Google DeepMind details Gemini Live 1 and Gemini Live Duplex 1",
+        "source": "Google DeepMind Blog",
+        "reason": "image host not allowed (storage.googleapis.com). If this is the company's own image server, add \"googleapis.com\" to image_hosts for Google DeepMind Blog in sources.json",
+        "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png"
+      }
+    ]
+  }
+}
