@@ -1,0 +1,569 @@
+{
+  "date": "2026-12-22",
+  "engine_version": "editorial-v1",
+  "status": "draft",
+  "stories": [
+    {
+      "id": "2026-12-22-anthropic-releases-new-sonnet-and-opus-models-with-enhanced-",
+      "status": "draft",
+      "category": "design_tools",
+      "tags": [
+        "agents-in-tools",
+        "code-prototyping",
+        "design-systems"
+      ],
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "summary": "Anthropic introduced two new models, Claude Opus 5.6 and Claude Sonnet 5.6, described as smarter models for everyday coding and professional work, featuring enhanced 3D capabilities while pricing remains the same.",
+      "key_facts": [
+        "Includes Claude Opus 5.6 and Claude Sonnet 5.6 models",
+        "Features enhanced 3D skills for professional and coding tasks",
+        "Pricing remains the same for both models"
+      ],
+      "design_implication": "When building spatial interfaces or configuring complex 3D assets in design systems, translating multi-axis positioning into code traditionally requires manual coordinate tuning. With models natively supporting advanced spatial relationships, prototyping immersive components shifts from geometric estimation to semantic prompt refinement. Start by establishing a structured taxonomy for spatial tokens so generated 3D elements conform immediately to system constraints.",
+      "implication_lens": "capability",
+      "visual_need": "illustrate",
+      "source_name": "TechCrunch (AI)",
+      "source_url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "source_date": "2026-12-21T19:30:00.000Z",
+      "evidence": [
+        {
+          "claim": "Anthropic released new Sonnet and Opus models with enhanced 3D skills.",
+          "quote": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills"
+        }
+      ],
+      "scores": {
+        "relevance": 3,
+        "novelty": 3,
+        "concreteness": 2,
+        "source_quality": 2,
+        "design_leverage": 3,
+        "total": 13
+      },
+      "related_sources": [],
+      "source_tier": 2,
+      "word_count": 100,
+      "discovered_date": "2026-12-22",
+      "visual_type": "generated",
+      "visual_url": null,
+      "visual_credit": "Illustration: AI Signal",
+      "visual_source_url": null,
+      "visual_license": "original"
+    },
+    {
+      "id": "2026-12-22-vercel-ci-tasks-can-now-access-aws-google-cloud-and-azure-wi",
+      "status": "draft",
+      "category": "design_tools",
+      "tags": [
+        "agents-in-tools",
+        "code-prototyping"
+      ],
+      "title": "Vercel CI tasks can now access AWS, Google Cloud, and Azure with OIDC",
+      "summary": "Vercel CI tasks can now access AWS, Google Cloud, and Azure using short-lived tokens, eliminating the need to store cloud access keys as CI secrets by exchanging tokens automatically.",
+      "key_facts": [
+        "Supports AWS, Google Cloud, and Azure integrations",
+        "Uses short-lived tokens via OIDC authentication",
+        "Removes the requirement to store static cloud access keys as secrets"
+      ],
+      "design_implication": "Configuring prototype deployment pipelines often requires managing fragmented security credentials across multiple cloud providers. With native OIDC integration directly inside CI tasks, frontend prototyping workflows can inherit secure, short-lived permissions without manual key maintenance. Start by auditing your team's prototype repositories to remove static cloud keys and adopt automated provider token exchange.",
+      "implication_lens": "workflow",
+      "visual_need": "none",
+      "source_name": "Vercel Blog",
+      "source_url": "https://vercel.com/changelog/vercel-ci-tasks-can-now-access-aws-google-cloud-and-azure-with-oidc",
+      "source_date": "2026-12-21T13:00:00.000Z",
+      "evidence": [
+        {
+          "claim": "Vercel CI tasks can now access AWS, Google Cloud, and Azure with OIDC.",
+          "quote": "Vercel CI tasks can now access AWS, Google Cloud, and Azure with OIDC"
+        }
+      ],
+      "scores": {
+        "relevance": 2,
+        "novelty": 2,
+        "concreteness": 3,
+        "source_quality": 3,
+        "design_leverage": 2,
+        "total": 12
+      },
+      "related_sources": [],
+      "source_tier": 1,
+      "word_count": 94,
+      "discovered_date": "2026-12-22",
+      "visual_type": "source_image",
+      "visual_url": "https://vercel.com/api/dynamic-og?title=Vercel%20CI%20tasks%20can%20now%20access%20AWS%2C%20Google%20Cloud%2C%20and%20Azure%20with%20OIDC&amp;format=changelog",
+      "visual_credit": "Image: Vercel",
+      "visual_source_url": "https://vercel.com/changelog/vercel-ci-tasks-can-now-access-aws-google-cloud-and-azure-with-oidc",
+      "visual_license": "official_with_credit"
+    }
+  ],
+  "review": {
+    "model": "gemini-3.5-flash-lite",
+    "candidates_reviewed": 85,
+    "held": [
+      {
+        "source_url": "https://www.figma.com/blog/jeetu-patels-10-rules/",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://www.figma.com/blog/how-we-built-a-data-ecosystem-for-ai-agents/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://www.figma.com/blog/how-we-brought-code-to-the-figma-platform/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://openai.com/index/voyager",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://openai.com/index/gpt-ada-physics",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://openai.com/index/next-generation-game-development",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+        "reason": "duplicate"
+      },
+      {
+        "source_url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+        "reason": "duplicate"
+      },
+      {
+        "source_url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/scaling-laws-speech-models",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/relevance-gated-personalization",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/unified-framework-probability-estimation",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/knack-sample-efficient-learning",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://vercel.com/changelog/vercel-ci-now-supports-grok-origin-repositories",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://vercel.com/changelog/debug-request-latency-with-vercel-httpstat",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://vercel.com/changelog/botid-checks-now-include-reason-categories",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://vercel.com/changelog/vercel-schedules-now-supports-the-container-runtime",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://vercel.com/changelog/gpt-live-1-2-now-available-on-ai-gateway",
+        "reason": "duplicate"
+      },
+      {
+        "source_url": "https://www.nngroup.com/articles/top-articles-2026/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://www.nngroup.com/articles/top-guides-2026/",
+        "reason": "stale"
+      }
+    ],
+    "consolidated": [],
+    "rejected": [
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+        "reason": "duplicate"
+      },
+      {
+        "source_url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://uxdesign.cc/why-fashion-designers-sketch-in-fabric-not-pixels-90d8bdb6640b?source=rss----138adf9c44c---4",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://uxdesign.cc/ego-not-ai-will-be-the-downfall-of-the-designer-25a307e4ca29?source=rss----138adf9c44c---4",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://uxdesign.cc/human-in-the-loop-gta-vi-your-idea-sucks-8583397916e3?source=rss----138adf9c44c---4",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://uxdesign.cc/how-to-engineer-brand-visual-design-28827d8fbff5?source=rss----138adf9c44c---4",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://uxdesign.cc/speech-is-the-next-major-frontier-for-ux-and-design-4fd277226e94?source=rss----138adf9c44c---4",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://uxdesign.cc/the-rules-we-cite-but-never-read-7e779d9e3801?source=rss----138adf9c44c---4",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/matty-2",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/recupra",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/elevencreative-by-elevenlabs",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/lfm2",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/string-3",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/abralo",
+        "reason": "needs_primary_source"
+      }
+    ],
+    "patterns": [],
+    "feed_health": [
+      {
+        "source": "Figma Blog",
+        "ok": true,
+        "items": 792,
+        "fresh": 6
+      },
+      {
+        "source": "OpenAI News",
+        "ok": true,
+        "items": 1487,
+        "fresh": 6
+      },
+      {
+        "source": "Google DeepMind Blog",
+        "ok": true,
+        "items": 100,
+        "fresh": 6
+      },
+      {
+        "source": "Google AI Blog",
+        "ok": true,
+        "items": 20,
+        "fresh": 6
+      },
+      {
+        "source": "Microsoft Design",
+        "ok": true,
+        "items": 10,
+        "fresh": 0
+      },
+      {
+        "source": "Microsoft Research Blog",
+        "ok": true,
+        "items": 10,
+        "fresh": 2
+      },
+      {
+        "source": "Apple Machine Learning Research",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "GitHub Blog",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "Vercel Blog",
+        "ok": true,
+        "items": 100,
+        "fresh": 6
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "ok": true,
+        "items": 20,
+        "fresh": 3
+      },
+      {
+        "source": "arXiv cs.HC",
+        "ok": true,
+        "items": 0,
+        "fresh": 0
+      },
+      {
+        "source": "MIT Technology Review",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "The Verge (AI)",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "TechCrunch (AI)",
+        "ok": true,
+        "items": 20,
+        "fresh": 6
+      },
+      {
+        "source": "Wired (AI)",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "Design Week",
+        "ok": false,
+        "error": "Status code 403"
+      },
+      {
+        "source": "Smashing Magazine",
+        "ok": true,
+        "items": 40,
+        "fresh": 5
+      },
+      {
+        "source": "Ars Technica",
+        "ok": true,
+        "items": 20,
+        "fresh": 6
+      },
+      {
+        "source": "UX Collective",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "Product Hunt",
+        "ok": true,
+        "items": 50,
+        "fresh": 6
+      }
+    ],
+    "visual_log": [
+      {
+        "story": "2026-12-22-anthropic-releases-new-sonnet-and-opus-models-with-enhanced-",
+        "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+        "source": "TechCrunch (AI)",
+        "reason": "source policy is \"never\""
+      }
+    ]
+  }
+}
