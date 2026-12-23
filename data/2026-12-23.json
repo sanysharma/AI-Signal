@@ -1,0 +1,368 @@
+{
+  "date": "2026-12-23",
+  "engine_version": "editorial-v1",
+  "status": "draft",
+  "stories": [
+    {
+      "id": "2026-12-23-vercel-ai-gateway-introduces-batch-processing-in-beta",
+      "status": "draft",
+      "category": "design_tools",
+      "tags": [
+        "code-prototyping",
+        "design-systems"
+      ],
+      "title": "Vercel AI gateway introduces batch processing in beta",
+      "summary": "Batch processing is now available in beta on Vercel AI Gateway for asynchronous text generation jobs like evaluations, classification, and bulk extraction. Batches are processed at each provider's discounted batch prices and finish within 24 hours.",
+      "key_facts": [
+        "Available in beta on Vercel AI Gateway.",
+        "Supports asynchronous text generation jobs like evaluations and classification.",
+        "Processing completes within 24 hours at discounted rates."
+      ],
+      "design_implication": "Moving heavy evaluation tasks from real-time loops to asynchronous batch processing alters how prototyping tools handle feedback loops. In a design system generation workflow, waiting 24 hours for bulk classification means interface states must gracefully handle pending and queued states rather than hanging on spinners. Start by building persistent notification badges and queue status indicators into internal prototyping dashboards so teams can track long-running model evaluations without losing context.",
+      "implication_lens": "workflow",
+      "visual_need": "none",
+      "source_name": "Vercel Blog",
+      "source_url": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
+      "source_date": "2026-12-22T17:00:00.000Z",
+      "evidence": [
+        {
+          "claim": "Batch processing is now available in beta on AI Gateway for asynchronous text generation jobs.",
+          "quote": "Batch processing is now available in beta on AI Gateway for asynchronous text generation jobs like evaluations, classification, and bulk extraction."
+        }
+      ],
+      "scores": {
+        "relevance": 3,
+        "novelty": 2,
+        "concreteness": 3,
+        "source_quality": 3,
+        "design_leverage": 2,
+        "total": 13
+      },
+      "related_sources": [],
+      "source_tier": 1,
+      "word_count": 113,
+      "discovered_date": "2026-12-23",
+      "visual_type": "source_image",
+      "visual_url": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/ca1553a5392b0c412e932541/a4c239eb7212d55f88564c9f40e151c2/batch-processing-og.png",
+      "visual_credit": "Image: Vercel",
+      "visual_source_url": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
+      "visual_license": "official_with_credit"
+    },
+    {
+      "id": "2026-12-23-meta-muses-gain-ability-to-communicate-and-coordinate-on-sha",
+      "status": "draft",
+      "category": "design_trends",
+      "tags": [
+        "agentic-ux",
+        "collaboration"
+      ],
+      "title": "Meta muses gain ability to communicate and coordinate on shared goals",
+      "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets personal Muses connect with those of family, friends, and colleagues, allowing agents to coordinate in the background and exchange information.",
+      "key_facts": [
+        "Muse Network allows personal Muses to connect across users.",
+        "Agents coordinate in the background and exchange information for planning."
+      ],
+      "design_implication": "When a multi-user workflow relies on autonomous agents negotiating behind the scenes, designers face the challenge of making invisible coordination legible. In a shared planning interface, users need clear visibility into what state or parameters agents have exchanged before surfacing finalized options. Start by designing audit logs or timeline inspectors that show background agent handoffs, ensuring humans retain ultimate veto power over automated scheduling.",
+      "implication_lens": "pattern",
+      "visual_need": "illustrate",
+      "source_name": "The Verge (AI)",
+      "source_url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "source_date": "2026-12-22T10:41:22.000Z",
+      "evidence": [
+        {
+          "claim": "Meta's Muse agents can now communicate and collaborate with each other on shared goals.",
+          "quote": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals."
+        }
+      ],
+      "scores": {
+        "relevance": 3,
+        "novelty": 3,
+        "concreteness": 2,
+        "source_quality": 2,
+        "design_leverage": 3,
+        "total": 13
+      },
+      "related_sources": [
+        "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
+      ],
+      "source_tier": 2,
+      "word_count": 119,
+      "discovered_date": "2026-12-23",
+      "visual_type": "generated",
+      "visual_url": null,
+      "visual_credit": "Illustration: AI Signal",
+      "visual_source_url": null,
+      "visual_license": "original"
+    },
+    {
+      "id": "2026-12-23-smashing-magazine-details-diagnostic-framework-for-designing",
+      "status": "draft",
+      "category": "design_process",
+      "tags": [
+        "trust-and-explainability",
+        "research-synthesis"
+      ],
+      "title": "Smashing magazine details diagnostic framework for designing AI recommendations",
+      "summary": "AI recommendations work best when the interface gives people what they need to make informed decisions and take ownership of their next steps. A new five-question diagnostic helps UX practitioners design decision support around evidence, assumptions, impacts, controls, and rationales.",
+      "key_facts": [
+        "Introduces a five-question diagnostic for UX practitioners.",
+        "Centers decision support on evidence, assumptions, impacts, controls, and rationales."
+      ],
+      "design_implication": "When a recommendation engine suggests a complex design token or code patch, treating the output as a black box invites user error and blind acceptance. In a review screen, designers need immediate exposure to the assumptions and evidence behind model suggestions to evaluate risk effectively. Start by adding rationale and evidence expandable drawers to recommendation components, giving users explicit control points to modify underlying parameters before committing changes.",
+      "implication_lens": "trust_and_risk",
+      "visual_need": "illustrate",
+      "source_name": "Smashing Magazine",
+      "source_url": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
+      "source_date": "2026-12-22T13:00:00.000Z",
+      "evidence": [
+        {
+          "claim": "Article introduces a five-question diagnostic to design decision support around evidence, assumptions, impacts, controls, and rationales.",
+          "quote": "This article introduces a five-question diagnostic that helps UX practitioners design decision support around evidence, assumptions, impacts, controls, and rationales."
+        }
+      ],
+      "scores": {
+        "relevance": 3,
+        "novelty": 2,
+        "concreteness": 2,
+        "source_quality": 2,
+        "design_leverage": 3,
+        "total": 12
+      },
+      "related_sources": [],
+      "source_tier": 2,
+      "word_count": 117,
+      "discovered_date": "2026-12-23",
+      "visual_type": "generated",
+      "visual_url": null,
+      "visual_credit": "Illustration: AI Signal",
+      "visual_source_url": null,
+      "visual_license": "original"
+    },
+    {
+      "id": "2026-12-23-grammarly-settles-lawsuit-over-expert-review-ai-feature",
+      "status": "draft",
+      "category": "design_impact",
+      "tags": [
+        "trust-and-risk",
+        "regulation-ux"
+      ],
+      "title": "Grammarly settles lawsuit over expert review ai feature",
+      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its Expert Review AI feature that used the names of staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit.",
+      "key_facts": [
+        "Settlement amount ranges from $3 million to $3.5 million.",
+        "Lawsuit centered on using expert names and likenesses without permission in an AI feature."
+      ],
+      "design_implication": "Using real expert names or personas to validate AI-generated outputs introduces severe legal and ethical liabilities when consent mechanisms are bypassed. In an AI editorial or review interface, attributing automated insights to real individuals without explicit opt-in breaks professional trust and invites litigation. Start by auditing all agent attribution UI elements to ensure any human-in-the-loop personas or expert endorsements are backed by verified consent workflows.",
+      "implication_lens": "trust_and_risk",
+      "visual_need": "none",
+      "source_name": "The Verge (AI)",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "source_date": "2026-12-22T22:54:35.000Z",
+      "evidence": [
+        {
+          "claim": "Grammarly parent company agreed to pay $3 million to $3.5 million to settle a lawsuit over its Expert Review AI feature.",
+          "quote": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission."
+        }
+      ],
+      "scores": {
+        "relevance": 2,
+        "novelty": 2,
+        "concreteness": 3,
+        "source_quality": 2,
+        "design_leverage": 2,
+        "total": 11
+      },
+      "related_sources": [],
+      "source_tier": 2,
+      "word_count": 115,
+      "discovered_date": "2026-12-23",
+      "visual_type": "none",
+      "visual_url": null,
+      "visual_credit": null,
+      "visual_source_url": null,
+      "visual_license": null
+    }
+  ],
+  "review": {
+    "model": "gemini-3.5-flash-lite",
+    "candidates_reviewed": 91,
+    "held": [
+      {
+        "source_url": "https://www.figma.com/blog/jeetu-patels-10-rules/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://openai.com/index/chatgpt-financial-services-updates",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+        "reason": "awaiting_ga"
+      }
+    ],
+    "consolidated": [],
+    "rejected": [
+      {
+        "source_url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+        "reason": "stale"
+      }
+    ],
+    "patterns": [
+      {
+        "id": "multi-agent-collaboration-networks",
+        "name": "Multi-Agent Collaboration Networks",
+        "description": "Platforms are shifting from isolated personal assistants to interconnected networks where user agents communicate and coordinate directly with each other across boundaries.",
+        "source_urls": [
+          "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+          "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
+        ],
+        "confidence": "emerging"
+      }
+    ],
+    "feed_health": [
+      {
+        "source": "Figma Blog",
+        "ok": true,
+        "items": 792,
+        "fresh": 6
+      },
+      {
+        "source": "OpenAI News",
+        "ok": true,
+        "items": 1490,
+        "fresh": 6
+      },
+      {
+        "source": "Google DeepMind Blog",
+        "ok": true,
+        "items": 100,
+        "fresh": 6
+      },
+      {
+        "source": "Google AI Blog",
+        "ok": true,
+        "items": 20,
+        "fresh": 6
+      },
+      {
+        "source": "Microsoft Design",
+        "ok": true,
+        "items": 10,
+        "fresh": 0
+      },
+      {
+        "source": "Microsoft Research Blog",
+        "ok": true,
+        "items": 10,
+        "fresh": 2
+      },
+      {
+        "source": "Apple Machine Learning Research",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "GitHub Blog",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "Vercel Blog",
+        "ok": true,
+        "items": 100,
+        "fresh": 6
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "ok": true,
+        "items": 20,
+        "fresh": 3
+      },
+      {
+        "source": "arXiv cs.HC",
+        "ok": true,
+        "items": 56,
+        "fresh": 5
+      },
+      {
+        "source": "MIT Technology Review",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "The Verge (AI)",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "TechCrunch (AI)",
+        "ok": true,
+        "items": 20,
+        "fresh": 6
+      },
+      {
+        "source": "Wired (AI)",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "Design Week",
+        "ok": false,
+        "error": "Status code 403"
+      },
+      {
+        "source": "Smashing Magazine",
+        "ok": true,
+        "items": 40,
+        "fresh": 5
+      },
+      {
+        "source": "Ars Technica",
+        "ok": true,
+        "items": 20,
+        "fresh": 6
+      },
+      {
+        "source": "UX Collective",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "Product Hunt",
+        "ok": true,
+        "items": 50,
+        "fresh": 6
+      }
+    ],
+    "visual_log": [
+      {
+        "story": "2026-12-23-meta-muses-gain-ability-to-communicate-and-coordinate-on-sha",
+        "title": "Meta muses gain ability to communicate and coordinate on shared goals",
+        "source": "The Verge (AI)",
+        "reason": "source policy is \"never\""
+      },
+      {
+        "story": "2026-12-23-smashing-magazine-details-diagnostic-framework-for-designing",
+        "title": "Smashing magazine details diagnostic framework for designing AI recommendations",
+        "source": "Smashing Magazine",
+        "reason": "source policy is \"never\""
+      },
+      {
+        "story": "2026-12-23-grammarly-settles-lawsuit-over-expert-review-ai-feature",
+        "title": "Grammarly settles lawsuit over expert review ai feature",
+        "source": "The Verge (AI)",
+        "reason": "source policy is \"never\""
+      }
+    ]
+  }
+}
