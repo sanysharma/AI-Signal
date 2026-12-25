@@ -1,0 +1,529 @@
+{
+  "date": "2026-12-25",
+  "engine_version": "editorial-v1",
+  "status": "draft",
+  "stories": [
+    {
+      "id": "2026-12-25-study-reveals-workers-use-continuous-ai-despite-favoring-ind",
+      "status": "draft",
+      "category": "design_process",
+      "tags": [
+        "research-synthesis",
+        "roles-and-skills"
+      ],
+      "title": "Study reveals workers use continuous AI despite favoring independent ideation",
+      "summary": "A study of 251 enterprise workers found that while 65% believe independent ideation before using AI yields superior task results, 81% still integrate AI continuously throughout their workplace workflows, highlighting a distinct belief-behavior tension.",
+      "key_facts": [
+        "Survey analyzed 251 enterprise workers across four AI workflow configurations.",
+        "65% of surveyed workers believe ideating independently before AI yields better outcomes.",
+        "81% of respondents consistently use AI assistance throughout workplace tasks."
+      ],
+      "design_implication": "When designing an AI copilot into a productivity app, default empty states often push users directly into generation before they formulate their own intent. Because workers habitually default to continuous assistance despite knowing early independent thought yields better results, interfaces must actively scaffold reflection. Add deliberate friction before generation, like structured scratchpads or prompt delays, to preserve original worker ideation.",
+      "implication_lens": "workflow",
+      "visual_need": "illustrate",
+      "source_name": "arXiv cs.HC",
+      "source_url": "https://arxiv.org/abs/2612.39877",
+      "source_date": "2026-12-25",
+      "evidence": [
+        {
+          "claim": "65% of enterprise workers believe independent ideation before using AI yields superior outcomes.",
+          "quote": "while 65% believe independent ideation before using AI yields better results"
+        },
+        {
+          "claim": "81% of workers continuously integrate AI assistance throughout workplace tasks.",
+          "quote": "81% still use AI continuously."
+        },
+        {
+          "claim": "The study evaluated 251 enterprise workers across task timing configurations.",
+          "quote": "Surveying 251 enterprise workers, we reveal a belief-behavior tension"
+        }
+      ],
+      "scores": {
+        "relevance": 3,
+        "novelty": 2,
+        "concreteness": 3,
+        "source_quality": 3,
+        "design_leverage": 3,
+        "total": 14
+      },
+      "source_tier": 1,
+      "word_count": 104,
+      "discovered_date": "2026-12-25",
+      "visual_type": "generated",
+      "visual_url": null,
+      "visual_credit": "Illustration: AI Signal",
+      "visual_source_url": null,
+      "visual_license": "original"
+    }
+  ],
+  "review": {
+    "model": "gemini-3.8-flash",
+    "candidates_reviewed": 78,
+    "held": [
+      {
+        "source_url": "https://arxiv.org/abs/2612.39894",
+        "reason": "pattern_watch"
+      },
+      {
+        "source_url": "https://uxdesign.cc/from-glossy-buttons-to-liquid-glass-2ea4569e587d?source=rss----138adf9c44c---4",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://uxdesign.cc/what-happens-when-our-tools-start-thinking-with-us-f18eefa17e6c?source=rss----138adf9c44c---4",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://uxdesign.cc/good-enough-for-whom-bdfeab70dd3a?source=rss----138adf9c44c---4",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://uxdesign.cc/design-wrapped-2026-the-year-ai-made-us-rethink-what-designers-actually-do-90dae56edefe?source=rss----138adf9c44c---4",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://uxdesign.cc/how-to-get-an-design-approved-that-still-holds-two-weeks-later-63ef0e1c92d6?source=rss----138adf9c44c---4",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://uxdesign.cc/how-to-survive-and-thrive-in-content-in-2027-d7825f38724c?source=rss----138adf9c44c---4",
+        "reason": "needs_primary_source"
+      }
+    ],
+    "consolidated": [
+      {
+        "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+        "reason": "duplicate"
+      }
+    ],
+    "rejected": [
+      {
+        "source_url": "https://www.figma.com/blog/jeetu-patels-10-rules/",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://www.figma.com/blog/how-we-built-a-data-ecosystem-for-ai-agents/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.figma.com/blog/how-we-brought-code-to-the-figma-platform/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://openai.com/index/chatgpt-financial-services-updates",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://openai.com/index/openai-safety-cases-update",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://openai.com/index/opening-an-openai-office-in-canada",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://openai.com/index/voyager",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/co-evolving-generative-retriever",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/scaling-laws-speech-models",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/relevance-gated-personalization",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://vercel.com/blog/nitro-v3-on-vercel",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://vercel.com/changelog/monitor-delivery-health-for-vercel-drains",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://vercel.com/changelog/mcp-observability-now-shows-response-sizes",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://www.nngroup.com/articles/top-guides-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://arxiv.org/abs/2612.39778",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arxiv.org/abs/2612.39847",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arxiv.org/abs/2612.39895",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/hunted-space",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/hey-mint",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/fixa-dev",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/comilla",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/vercel",
+        "reason": "duplicate"
+      }
+    ],
+    "patterns": [
+      {
+        "id": "deliberate-ideation-scaffolding",
+        "name": "Deliberate human ideation scaffolding",
+        "description": "Empirical research highlights the risk of continuous AI assistance diluting user intent and diversity, driving demand for structured pre-AI ideation phases.",
+        "source_urls": [
+          "https://arxiv.org/abs/2612.39877",
+          "https://arxiv.org/abs/2611.33192",
+          "https://openai.com/index/human-oversight-of-ai-research"
+        ],
+        "confidence": "emerging"
+      },
+      {
+        "id": "canvas-embedded-agents",
+        "name": "Canvas-embedded creative agents",
+        "description": "Design and whiteboard platforms are embedding autonomous agents directly onto multi-user workspaces to run structured layout and manipulation tasks.",
+        "source_urls": [
+          "https://www.figma.com/blog/introducing-figma-agent-in-figjam-and-slides/",
+          "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+          "https://www.wired.com/story/flora-ai-ivy-agent/"
+        ],
+        "confidence": "established"
+      }
+    ],
+    "feed_health": [
+      {
+        "source": "Figma Blog",
+        "ok": true,
+        "items": 792,
+        "fresh": 6
+      },
+      {
+        "source": "OpenAI News",
+        "ok": true,
+        "items": 1492,
+        "fresh": 6
+      },
+      {
+        "source": "Google DeepMind Blog",
+        "ok": false,
+        "error": "Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
+      },
+      {
+        "source": "Google AI Blog",
+        "ok": true,
+        "items": 20,
+        "fresh": 6
+      },
+      {
+        "source": "Microsoft Design",
+        "ok": true,
+        "items": 10,
+        "fresh": 0
+      },
+      {
+        "source": "Microsoft Research Blog",
+        "ok": true,
+        "items": 10,
+        "fresh": 1
+      },
+      {
+        "source": "Apple Machine Learning Research",
+        "ok": true,
+        "items": 10,
+        "fresh": 5
+      },
+      {
+        "source": "GitHub Blog",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "Vercel Blog",
+        "ok": true,
+        "items": 100,
+        "fresh": 6
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "ok": true,
+        "items": 20,
+        "fresh": 3
+      },
+      {
+        "source": "arXiv cs.HC",
+        "ok": true,
+        "items": 39,
+        "fresh": 5
+      },
+      {
+        "source": "MIT Technology Review",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "The Verge (AI)",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "TechCrunch (AI)",
+        "ok": true,
+        "items": 20,
+        "fresh": 6
+      },
+      {
+        "source": "Wired (AI)",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "Design Week",
+        "ok": false,
+        "error": "Status code 403"
+      },
+      {
+        "source": "Smashing Magazine",
+        "ok": true,
+        "items": 40,
+        "fresh": 3
+      },
+      {
+        "source": "Ars Technica",
+        "ok": true,
+        "items": 20,
+        "fresh": 4
+      },
+      {
+        "source": "UX Collective",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "Product Hunt",
+        "ok": true,
+        "items": 50,
+        "fresh": 5
+      }
+    ],
+    "visual_log": [
+      {
+        "story": "2026-12-25-study-reveals-workers-use-continuous-ai-despite-favoring-ind",
+        "title": "Study reveals workers use continuous AI despite favoring independent ideation",
+        "source": "arXiv cs.HC",
+        "reason": "source policy is \"never\""
+      }
+    ]
+  }
+}
