@@ -1,0 +1,664 @@
+{
+  "date": "2026-12-28",
+  "engine_version": "editorial-v1",
+  "status": "draft",
+  "stories": [
+    {
+      "id": "2026-12-28-vercel-adds-auto-routing-to-ai-gateway-for-model-optimizatio",
+      "status": "draft",
+      "category": "design_tools",
+      "tags": [
+        "code-prototyping",
+        "design-systems",
+        "agents-in-tools"
+      ],
+      "title": "Vercel adds Auto Routing to AI Gateway for model optimization",
+      "summary": "Vercel has launched Auto Routing in public beta on AI Gateway. It automatically routes across a curated, benchmark-scored model lineup that updates as labs ship, preserves warm prompt caches to avoid cache-miss costs, and logs every routing decision.",
+      "key_facts": [
+        "Available in public beta on AI Gateway",
+        "Dynamically routes across a curated, benchmark-scored model lineup",
+        "Preserves warm prompt caches and logs every routing decision"
+      ],
+      "design_implication": "When configuring multi-model workflows in an internal design platform, engineers and product designers often struggle to balance latency against API expenses. With dynamic model routing and preserved prompt caching built into the gateway layer, teams can test experimental UI generation models without manually remapping endpoints or inflating token budgets. Start by auditing your current LLM gateway configuration to enable automated fallback routes for downstream prototyping tasks.",
+      "implication_lens": "workflow",
+      "visual_need": "illustrate",
+      "source_name": "Vercel Blog",
+      "source_url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+      "source_date": "2026-12-26T23:44:00.000Z",
+      "evidence": [
+        {
+          "claim": "Vercel launched Auto Routing in public beta on AI Gateway.",
+          "quote": "Auto Routing is now available in public beta on AI Gateway."
+        },
+        {
+          "claim": "It routes across a benchmark-scored model lineup and preserves warm prompt caches.",
+          "quote": "Auto Routing routes across a curated, benchmark-scored model lineup that updates as labs ship, preserves warm prompt caches to avoid cache-miss costs"
+        }
+      ],
+      "scores": {
+        "relevance": 3,
+        "novelty": 3,
+        "concreteness": 3,
+        "source_quality": 3,
+        "design_leverage": 3,
+        "total": 15
+      },
+      "related_sources": [],
+      "source_tier": 1,
+      "word_count": 114,
+      "discovered_date": "2026-12-28",
+      "visual_type": "source_image",
+      "visual_url": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/Wc7wNlfz5AEp9cvoSpejG/4dd140cb00e8f0d4709a521f1384a50d/ai-gateway-auto-routing-og.png",
+      "visual_credit": "Image: Vercel",
+      "visual_source_url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+      "visual_license": "official_with_credit"
+    },
+    {
+      "id": "2026-12-28-moonshot-ai-brings-kimi-k3-2-flash-to-vercel-ai-gateway",
+      "status": "draft",
+      "category": "design_tools",
+      "tags": [
+        "code-prototyping",
+        "agents-in-tools"
+      ],
+      "title": "Moonshot AI brings Kimi K3.2 Flash to Vercel AI Gateway",
+      "summary": "Moonshot AI's Kimi K3.2 Flash is now available on Vercel AI Gateway. It is Moonshot's first Flash model, built specifically for speed and cost with a 1 million token context window.",
+      "key_facts": [
+        "Moonshot AI's first Flash model released on AI Gateway",
+        "Features a 1M-token context window",
+        "Integrated via Vercel CLI for tools like Claude Code, Codex, and Cursor"
+      ],
+      "design_implication": "Evaluating massive design system repositories inside local coding assistants usually hits strict context limits or slow generation speeds. With ultra-fast smaller models supporting large context windows natively available in development gateways, product teams can feed entire design tokens and component specifications directly into local prototyping loops. Start by swapping your default assistant model to a high-context flash tier when running bulk component migrations.",
+      "implication_lens": "capability",
+      "visual_need": "none",
+      "source_name": "Vercel Blog",
+      "source_url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
+      "source_date": "2026-12-25T00:00:00.000Z",
+      "evidence": [
+        {
+          "claim": "Kimi K3.2 Flash is Moonshot's first Flash model available on AI Gateway.",
+          "quote": "Kimi K3.2 Flash from Moonshot AI is now available on AI Gateway. It is Moonshot's first Flash model: a smaller model in the Kimi K3 family built for speed and cost, with a 1M-token context window."
+        }
+      ],
+      "scores": {
+        "relevance": 2,
+        "novelty": 2,
+        "concreteness": 3,
+        "source_quality": 3,
+        "design_leverage": 2,
+        "total": 12
+      },
+      "related_sources": [],
+      "source_tier": 1,
+      "word_count": 104,
+      "discovered_date": "2026-12-28",
+      "visual_type": "source_image",
+      "visual_url": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/225AWAIWv2RMha71Mbfsw/edfbfcc4a6f9ff01d4be571d03d672f4/Vercel_x_Moonshot.png",
+      "visual_credit": "Image: Vercel",
+      "visual_source_url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
+      "visual_license": "official_with_credit"
+    },
+    {
+      "id": "2026-12-28-z-ai-glm-5-4-arrives-on-vercel-token-pass",
+      "status": "draft",
+      "category": "design_tools",
+      "tags": [
+        "code-prototyping",
+        "agents-in-tools"
+      ],
+      "title": "Z.ai GLM 5.4 arrives on Vercel Token Pass",
+      "summary": "Z.ai's GLM 5.4 is now available on Vercel Token Pass. Built on the Loop Transformer architecture, it supports text and image inputs, a 1-million-token context window, up to 128K output tokens, tool calling, and structured outputs.",
+      "key_facts": [
+        "Flagship coding and agentic model built on Loop Transformer architecture",
+        "Supports text and image inputs with a 1M token context window",
+        "Outputs up to 128K tokens with tool calling and structured output"
+      ],
+      "design_implication": "Design engineers prototyping complex layout generators often experience friction when multimodal inputs fail to map cleanly to structured code outputs. Having access to native image-and-text coding models with extended output limits allows teams to pass wireframe imagery directly into backend generation pipelines. Start by testing multimodal design inputs against structured-output endpoints to verify layout translation accuracy.",
+      "implication_lens": "capability",
+      "visual_need": "none",
+      "source_name": "Vercel Blog",
+      "source_url": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass",
+      "source_date": "2026-12-24T19:00:00.000Z",
+      "evidence": [
+        {
+          "claim": "GLM 5.4 is Z.ai's flagship coding and agentic model on Vercel Token Pass.",
+          "quote": "GLM 5.4 from Z.ai is now available on Vercel Token Pass. It runs as zai/glm-5.4, Z.ai's flagship coding and agentic model built on its Loop Transformer architecture."
+        }
+      ],
+      "scores": {
+        "relevance": 2,
+        "novelty": 2,
+        "concreteness": 3,
+        "source_quality": 3,
+        "design_leverage": 2,
+        "total": 12
+      },
+      "related_sources": [],
+      "source_tier": 1,
+      "word_count": 100,
+      "discovered_date": "2026-12-28",
+      "visual_type": "source_image",
+      "visual_url": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/39MSC5NdQhJHlY4Da0GdXj/002555af18d3e39d7ee3f61e343c037d/image.png",
+      "visual_credit": "Image: Vercel",
+      "visual_source_url": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass",
+      "visual_license": "official_with_credit"
+    },
+    {
+      "id": "2026-12-28-vercel-releases-nitro-v3-built-on-standard-web-apis",
+      "status": "draft",
+      "category": "design_tools",
+      "tags": [
+        "code-prototyping",
+        "design-systems"
+      ],
+      "title": "Vercel releases Nitro v3 built on standard Web APIs",
+      "summary": "Nitro v3 is now stable and in production at Vercel. It is a full rewrite of the open source server framework for APIs, web apps, and agents, built on standard Web APIs with a smaller core and faster builds.",
+      "key_facts": [
+        "Stable full rewrite of the open-source server framework",
+        "Built entirely on standard Web APIs",
+        "Features a smaller core and faster builds than v2"
+      ],
+      "design_implication": "Prototyping full-stack web applications alongside autonomous agents frequently requires maintaining heavy server boilerplate that complicates local testing. Standardized web API frameworks streamline local environment spins for design prototypes without requiring custom server configurations. Start by migrating legacy serverless prototyping setups to web-standard runtime frameworks to improve build speeds.",
+      "implication_lens": "workflow",
+      "visual_need": "none",
+      "source_name": "Vercel Blog",
+      "source_url": "https://vercel.com/blog/nitro-v3-on-vercel",
+      "source_date": "2026-12-24T07:00:00.000Z",
+      "evidence": [
+        {
+          "claim": "Nitro v3 is a full rewrite built on standard Web APIs.",
+          "quote": "Nitro v3 is stable, and already in production at Vercel... v3 is a full rewrite built on standard Web APIs, with a smaller core and faster builds than v2."
+        }
+      ],
+      "scores": {
+        "relevance": 2,
+        "novelty": 2,
+        "concreteness": 3,
+        "source_quality": 3,
+        "design_leverage": 2,
+        "total": 12
+      },
+      "related_sources": [],
+      "source_tier": 1,
+      "word_count": 96,
+      "discovered_date": "2026-12-28",
+      "visual_type": "source_image",
+      "visual_url": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/43zOZrIIZZ32GHKgbuk4Sb/cd112136405d81a1f5e0773966e33344/nitro-v3-silver_4x.png",
+      "visual_credit": "Image: Vercel",
+      "visual_source_url": "https://vercel.com/blog/nitro-v3-on-vercel",
+      "visual_license": "official_with_credit"
+    },
+    {
+      "id": "2026-12-28-vercel-adds-live-delivery-health-monitoring-for-drains-setti",
+      "status": "draft",
+      "category": "design_process",
+      "tags": [
+        "design-ops",
+        "agents-in-tools"
+      ],
+      "title": "Vercel adds live delivery health monitoring for Drains settings",
+      "summary": "Vercel Drains settings now show live status for each drain based on deliveries in the last 24 hours. Each drain features a dedicated details page with configuration history, delivery volume charts, and failure rate tracking.",
+      "key_facts": [
+        "Drains settings show live status based on past 24-hour deliveries",
+        "Dedicated details pages show recent changes and configuration",
+        "Charts display delivery volume and failure rates for up to 7 days"
+      ],
+      "design_implication": "When design systems and automated coding agents stream build telemetry or audit logs to external destinations, silent failures in webhook endpoints can leave teams blind to broken synchronization. Having direct visibility into delivery health metrics and failure rates inside dashboard settings prevents undetected data loss during automated handoffs. Start by auditing your logging drain dashboards to configure active alerts for delivery failure spikes.",
+      "implication_lens": "trust_and_risk",
+      "visual_need": "none",
+      "source_name": "Vercel Blog",
+      "source_url": "https://vercel.com/changelog/monitor-delivery-health-for-vercel-drains",
+      "source_date": "2026-12-24T05:00:00.000Z",
+      "evidence": [
+        {
+          "claim": "Vercel Drains settings show live status based on recent deliveries.",
+          "quote": "Drains settings now show a live status for each drain based on its deliveries in the last 24 hours."
+        }
+      ],
+      "scores": {
+        "relevance": 2,
+        "novelty": 2,
+        "concreteness": 3,
+        "source_quality": 3,
+        "design_leverage": 2,
+        "total": 12
+      },
+      "related_sources": [],
+      "source_tier": 1,
+      "word_count": 107,
+      "discovered_date": "2026-12-28",
+      "visual_type": "source_image",
+      "visual_url": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/V3pUrohB2tZdUdqK2IsZl/2835292771b71969a46600184e933a0d/monitor-delivery-health-for-vercel-drains-og.jpg",
+      "visual_credit": "Image: Vercel",
+      "visual_source_url": "https://vercel.com/changelog/monitor-delivery-health-for-vercel-drains",
+      "visual_license": "official_with_credit"
+    }
+  ],
+  "review": {
+    "model": "gemini-3.5-flash-lite",
+    "candidates_reviewed": 76,
+    "held": [
+      {
+        "source_url": "https://www.figma.com/blog/jeetu-patels-10-rules-for-building-ai-products-at-scale/",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://www.figma.com/blog/how-we-built-a-data-ecosystem-for-ai-agents/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://www.figma.com/blog/how-we-brought-code-to-the-figma-platform/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://openai.com/index/chatgpt-financial-services-updates",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://openai.com/index/openai-safety-cases-update",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://openai.com/index/opening-an-openai-office-in-canada",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://openai.com/index/voyager",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/co-evolving-generative-retriever",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/scaling-laws-speech-models",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/relevance-gated-personalization",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://www.nngroup.com/articles/top-videos-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://uxdesign.cc/the-danger-of-delegating-ux-research-synthesis-to-ai-d743f4f0b51e",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://uxdesign.cc/a-product-managers-24-reflections-on-2026-7f9a01c1eadd",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://uxdesign.cc/from-glossy-buttons-to-liquid-glass-2ea4569e587d",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://uxdesign.cc/what-happens-when-our-tools-start-thinking-with-us-f18eefa17e6c",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://uxdesign.cc/good-enough-for-whom-bdfeab70dd3a",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/grind-4",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/zigzag-28f0d01e-cc3f-4e24-86c9-e98fb61b37df",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/claude",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/gordon-world-model",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
+        "reason": "needs_primary_source"
+      }
+    ],
+    "consolidated": [],
+    "rejected": [
+      {
+        "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+        "reason": "below_bar (10/15)"
+      }
+    ],
+    "patterns": [
+      {
+        "id": "gateway-model-expansion",
+        "name": "Gateway Model Expansion",
+        "description": "API and gateway platforms are rapidly expanding native model support with specialized high-context flash and transformer architectures.",
+        "source_urls": [
+          "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
+          "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass"
+        ],
+        "confidence": "established"
+      }
+    ],
+    "feed_health": [
+      {
+        "source": "Figma Blog",
+        "ok": true,
+        "items": 792,
+        "fresh": 6
+      },
+      {
+        "source": "OpenAI News",
+        "ok": true,
+        "items": 1492,
+        "fresh": 6
+      },
+      {
+        "source": "Google DeepMind Blog",
+        "ok": true,
+        "items": 100,
+        "fresh": 6
+      },
+      {
+        "source": "Google AI Blog",
+        "ok": true,
+        "items": 20,
+        "fresh": 6
+      },
+      {
+        "source": "Microsoft Design",
+        "ok": true,
+        "items": 10,
+        "fresh": 0
+      },
+      {
+        "source": "Microsoft Research Blog",
+        "ok": true,
+        "items": 10,
+        "fresh": 1
+      },
+      {
+        "source": "Apple Machine Learning Research",
+        "ok": true,
+        "items": 10,
+        "fresh": 5
+      },
+      {
+        "source": "GitHub Blog",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "Vercel Blog",
+        "ok": true,
+        "items": 100,
+        "fresh": 6
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "ok": true,
+        "items": 20,
+        "fresh": 2
+      },
+      {
+        "source": "arXiv cs.HC",
+        "ok": true,
+        "items": 0,
+        "fresh": 0
+      },
+      {
+        "source": "MIT Technology Review",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "The Verge (AI)",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "TechCrunch (AI)",
+        "ok": true,
+        "items": 20,
+        "fresh": 6
+      },
+      {
+        "source": "Wired (AI)",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "Design Week",
+        "ok": false,
+        "error": "Status code 403"
+      },
+      {
+        "source": "Smashing Magazine",
+        "ok": true,
+        "items": 40,
+        "fresh": 3
+      },
+      {
+        "source": "Ars Technica",
+        "ok": true,
+        "items": 20,
+        "fresh": 3
+      },
+      {
+        "source": "UX Collective",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "Product Hunt",
+        "ok": true,
+        "items": 50,
+        "fresh": 5
+      }
+    ],
+    "visual_log": []
+  }
+}
