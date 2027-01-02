@@ -1,0 +1,460 @@
+{
+  "date": "2027-01-02",
+  "engine_version": "editorial-v1",
+  "status": "draft",
+  "stories": [
+    {
+      "id": "2027-01-02-river-1-base-brings-open-weight-1m-token-context-to-ai-gatew",
+      "status": "draft",
+      "category": "design_tools",
+      "tags": [
+        "code-prototyping",
+        "design-systems",
+        "agents-in-tools"
+      ],
+      "title": "River-1-base brings open-weight 1M-token context to AI gateway",
+      "summary": "Vercel announced River-1-Base on AI Gateway, an open-weight pretrained base model with 2.66T total parameters, 52.8B active parameters per token, and a native 1M-token context window. The model features no instruction tuning and is available at 50% off through January 8, 2027.",
+      "key_facts": [
+        "Features a native 1M-token context window",
+        "Contains 2.66T total parameters with 52.8B active",
+        "Available at 50% off through January 8, 2027"
+      ],
+      "design_implication": "When an engineering team feeds an entire multi-layered design system documentation and component repository into an open-weight model context, prompting shifts from iterative code snippets to repository-wide architectural queries. Working with un-tuned base models requires explicit system framing to guide style adherence. Start by creating standardized context bundles containing design system tokens and component specs to test local model generation fidelity.",
+      "implication_lens": "capability",
+      "visual_need": "none",
+      "source_name": "Vercel Blog",
+      "source_url": "https://vercel.com/changelog/river-1-base-now-available-on-ai-gateway",
+      "source_date": "2027-01-01T00:00:00.000Z",
+      "evidence": [
+        {
+          "claim": "River-1-Base has a native 1M-token context window and 2.66T total parameters.",
+          "quote": "It is an open-weight pretrained base model with 2.66T total parameters, 52.8B of them active per token, and a native 1M-token context window."
+        }
+      ],
+      "scores": {
+        "relevance": 3,
+        "novelty": 3,
+        "concreteness": 3,
+        "source_quality": 3,
+        "design_leverage": 3,
+        "total": 15
+      },
+      "related_sources": [],
+      "source_tier": 1,
+      "word_count": 111,
+      "discovered_date": "2027-01-02",
+      "visual_type": "source_image",
+      "visual_url": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/4VdvjOOI1azyaXeWnbUUrh/5487eac95db7f7e09894457985ea01ea/image.png",
+      "visual_credit": "Image: Vercel",
+      "visual_source_url": "https://vercel.com/changelog/river-1-base-now-available-on-ai-gateway",
+      "visual_license": "official_with_credit"
+    },
+    {
+      "id": "2027-01-02-kimi-k3-2-flash-adds-audited-zdr-routing-to-ai-gateway",
+      "status": "draft",
+      "category": "design_tools",
+      "tags": [
+        "code-prototyping",
+        "agents-in-tools"
+      ],
+      "title": "Kimi K3.2 flash adds audited ZDR routing to AI gateway",
+      "summary": "Vercel announced that Moonshot AI's Kimi K3.2 Flash is now available on AI Gateway with Audited ZDR. Teams can execute calls in standard and strict modes with requests routed exclusively through audited providers without falling back to non-ZDR endpoints. Pricing is set at $0.30 per 1M input tokens and $1.20 per 1M output tokens.",
+      "key_facts": [
+        "Supports standard and strict ZDR modes",
+        "Routes requests exclusively through audited providers",
+        "Priced at $0.30 per 1M input tokens and $1.20 per 1M output tokens"
+      ],
+      "design_implication": "Configuring enterprise design automation tools requires strict data boundary controls when sending proprietary wireframes or unreleased screen specs to third-party endpoints. Having verifiable ZDR routing allows product teams to adopt external flash models for rapid prototyping without exposing confidential design trees. Start by auditing internal AI tool routing configurations to ensure compliance with enterprise data privacy agreements.",
+      "implication_lens": "trust_and_risk",
+      "visual_need": "none",
+      "source_name": "Vercel Blog",
+      "source_url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway",
+      "source_date": "2026-12-30T23:23:00.000Z",
+      "evidence": [
+        {
+          "claim": "Kimi K3.2 Flash is available on Audited ZDR with strict routing.",
+          "quote": "from Moonshot AI is now available on tier.Kimi K3.2 FlashAI Gateway'sAudited ZDR Teams with Audited ZDR enabled can call in both and modes, and requests will be routed through an audited provider."
+        }
+      ],
+      "scores": {
+        "relevance": 2,
+        "novelty": 2,
+        "concreteness": 3,
+        "source_quality": 3,
+        "design_leverage": 2,
+        "total": 12
+      },
+      "related_sources": [],
+      "source_tier": 1,
+      "word_count": 121,
+      "discovered_date": "2027-01-02",
+      "visual_type": "source_image",
+      "visual_url": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/5MijZGxRiGZhZhuHVC6p30/deab17392d387454667c51a8e0e152fd/kimi-k3-2-flash-audited-zdr-og__1_.png",
+      "visual_credit": "Image: Vercel",
+      "visual_source_url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway",
+      "visual_license": "official_with_credit"
+    }
+  ],
+  "review": {
+    "model": "gemini-3.5-flash-lite",
+    "candidates_reviewed": 60,
+    "held": [
+      {
+        "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://openai.com/index/chatgpt-financial-services-updates",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://openai.com/index/openai-safety-cases-update",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://openai.com/index/opening-an-openai-office-in-canada",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://openai.com/index/voyager",
+        "reason": "below_bar"
+      },
+      {
+        "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+        "reason": "promotional"
+      },
+      {
+        "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://machinelearning.apple.com/research/co-evolving-generative-retriever",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.nngroup.com/articles/ux-quiz/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.nngroup.com/articles/top-videos-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://smashingmagazine.com/2026/12/desktop-wallpaper-calendars-january-2027/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/",
+        "reason": "out_of_scope"
+      },
+      {
+        "source_url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+        "reason": "stale"
+      },
+      {
+        "source_url": "https://uxdesign.cc/authenticity-is-nice-until-it-becomes-inconvenient-e970b829b8d3",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://uxdesign.cc/gems-games-and-guilt-my-year-of-duolingo-dbb677a000bb",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://uxdesign.cc/five-delusional-but-intoxicatingly-liberating-goals-to-set-in-2027-8404ca3e338e",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://uxdesign.cc/designing-for-intentionality-in-the-post-interface-era-3d69110eed15",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://uxdesign.cc/beyond-the-interface-how-ai-is-rewriting-ux-df8110a2cfc0",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://uxdesign.cc/nobody-knows-anything-8e92c9f86b5d",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/memo-20",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/lusor",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/timbrel",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/spotter-7",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/typekite",
+        "reason": "needs_primary_source"
+      },
+      {
+        "source_url": "https://www.producthunt.com/products/repertoire-2",
+        "reason": "needs_primary_source"
+      }
+    ],
+    "consolidated": [],
+    "rejected": [],
+    "patterns": [],
+    "feed_health": [
+      {
+        "source": "Figma Blog",
+        "ok": true,
+        "items": 792,
+        "fresh": 0
+      },
+      {
+        "source": "OpenAI News",
+        "ok": true,
+        "items": 1492,
+        "fresh": 6
+      },
+      {
+        "source": "Google DeepMind Blog",
+        "ok": false,
+        "error": "Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
+      },
+      {
+        "source": "Google AI Blog",
+        "ok": true,
+        "items": 20,
+        "fresh": 4
+      },
+      {
+        "source": "Microsoft Design",
+        "ok": true,
+        "items": 10,
+        "fresh": 0
+      },
+      {
+        "source": "Microsoft Research Blog",
+        "ok": true,
+        "items": 10,
+        "fresh": 0
+      },
+      {
+        "source": "Apple Machine Learning Research",
+        "ok": true,
+        "items": 10,
+        "fresh": 1
+      },
+      {
+        "source": "GitHub Blog",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "Vercel Blog",
+        "ok": true,
+        "items": 100,
+        "fresh": 6
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "ok": true,
+        "items": 20,
+        "fresh": 2
+      },
+      {
+        "source": "arXiv cs.HC",
+        "ok": true,
+        "items": 0,
+        "fresh": 0
+      },
+      {
+        "source": "MIT Technology Review",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "The Verge (AI)",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "TechCrunch (AI)",
+        "ok": true,
+        "items": 20,
+        "fresh": 6
+      },
+      {
+        "source": "Wired (AI)",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "Design Week",
+        "ok": false,
+        "error": "Status code 403"
+      },
+      {
+        "source": "Smashing Magazine",
+        "ok": true,
+        "items": 40,
+        "fresh": 3
+      },
+      {
+        "source": "Ars Technica",
+        "ok": true,
+        "items": 20,
+        "fresh": 1
+      },
+      {
+        "source": "UX Collective",
+        "ok": true,
+        "items": 10,
+        "fresh": 6
+      },
+      {
+        "source": "Product Hunt",
+        "ok": true,
+        "items": 50,
+        "fresh": 6
+      }
+    ],
+    "visual_log": []
+  }
+}
